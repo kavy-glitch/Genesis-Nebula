@@ -1,0 +1,54 @@
+{
+  "id": "dev_06",
+  "image": "dev_06.jpg",
+  "student_id": "S006",
+  "split": "dev",
+  "layout": "A",
+  "tags": [
+    "noise"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Rohan Trivedi",
+    "enrollment_no": "U21CS155",
+    "programme": "B.Tech. Computer Science",
+    "semester": 3,
+    "exam_session": "NOV 2022",
+    "courses": [
+      {
+        "course_code": "MA101",
+        "course_title": "Engineering Mathematics I",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS301",
+        "course_title": "Operating Systems",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "PH191",
+        "course_title": "Physics Laboratory",
+        "credits": 1.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 15.0,
+    "sgpa": 9.0,
+    "cgpa": 8.47
+  }
+}

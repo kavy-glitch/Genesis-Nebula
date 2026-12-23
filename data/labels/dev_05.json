@@ -1,0 +1,66 @@
+{
+  "id": "dev_05",
+  "image": "dev_05.png",
+  "student_id": "S005",
+  "split": "dev",
+  "layout": "B",
+  "tags": [
+    "skew"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Vivek Gupta",
+    "enrollment_no": "U22MC128",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": 1,
+    "exam_session": "NOV 2022",
+    "courses": [
+      {
+        "course_code": "CS-302",
+        "course_title": "Database Systems",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA-102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-108",
+        "course_title": "Applied Calculus",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CH-191",
+        "course_title": "Chemistry Laboratory",
+        "credits": 1.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "CS-305",
+        "course_title": "Software Engineering",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CE-201",
+        "course_title": "Structural Analysis",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "ME-202",
+        "course_title": "Fluid Mechanics",
+        "credits": 4.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 23.0,
+    "sgpa": 8.7,
+    "cgpa": 8.7
+  }
+}

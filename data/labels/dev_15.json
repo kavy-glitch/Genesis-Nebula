@@ -1,0 +1,66 @@
+{
+  "id": "dev_15",
+  "image": "dev_15.png",
+  "student_id": "S015",
+  "split": "dev",
+  "layout": "B",
+  "tags": [
+    "credits_mismatch"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "SNEHA PANDYA",
+    "enrollment_no": "U21CE145",
+    "programme": "B.Tech. Civil Engineering",
+    "semester": 1,
+    "exam_session": "NOV 2021",
+    "courses": [
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS201",
+        "course_title": "Data Structures",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": 1.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "BC"
+      }
+    ],
+    "total_credits": 17.0,
+    "sgpa": 8.5,
+    "cgpa": 8.5
+  }
+}

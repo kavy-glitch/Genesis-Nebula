@@ -1,0 +1,73 @@
+{
+  "id": "test_11",
+  "image": "test_11.png",
+  "student_id": "S029",
+  "split": "test",
+  "layout": "B",
+  "tags": [
+    "low_res",
+    "blur"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Aisha Gupta",
+    "enrollment_no": "U22CE176",
+    "programme": "B.Tech. Civil Engineering",
+    "semester": 1,
+    "exam_session": "NOV 2022",
+    "courses": [
+      {
+        "course_code": "ME-201",
+        "course_title": "Thermodynamics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA-102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS-202",
+        "course_title": "Computer Organization",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "WS-101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS-303",
+        "course_title": "Computer Networks",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS-201",
+        "course_title": "Economics for Engineers",
+        "credits": 2.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "ME-202",
+        "course_title": "Fluid Mechanics",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "PH-101",
+        "course_title": "Engineering Physics",
+        "credits": 3.0,
+        "grade": "BC"
+      }
+    ],
+    "total_credits": 24.0,
+    "sgpa": 8.96,
+    "cgpa": 8.96
+  }
+}

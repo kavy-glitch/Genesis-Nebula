@@ -1,0 +1,73 @@
+{
+  "id": "test_13",
+  "image": "test_13.jpg",
+  "student_id": "S031",
+  "split": "test",
+  "layout": "B",
+  "tags": [
+    "photo",
+    "stamp"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Saanvi Malhotra",
+    "enrollment_no": "U23CE112",
+    "programme": "B.Tech. Civil Engineering",
+    "semester": 1,
+    "exam_session": "NOV 2023",
+    "courses": [
+      {
+        "course_code": "EE201",
+        "course_title": "Electrical Machines",
+        "credits": 4.0,
+        "grade": "CD"
+      },
+      {
+        "course_code": "HSS201",
+        "course_title": "Economics for Engineers",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": 2.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS108",
+        "course_title": "Information Systems",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 22.0,
+    "sgpa": 8.32,
+    "cgpa": 8.32
+  }
+}

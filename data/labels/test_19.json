@@ -1,0 +1,60 @@
+{
+  "id": "test_19",
+  "image": "test_19.png",
+  "student_id": "S037",
+  "split": "test",
+  "layout": "B",
+  "tags": [
+    "sgpa_mismatch"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Vivek Trivedi",
+    "enrollment_no": "U22CE056",
+    "programme": "B.Tech. Civil Engineering",
+    "semester": 1,
+    "exam_session": "NOV 2022",
+    "courses": [
+      {
+        "course_code": "CS-302",
+        "course_title": "Database Systems",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CS-301",
+        "course_title": "Operating Systems",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CS-105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS-304",
+        "course_title": "Design of Algorithms",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS-201",
+        "course_title": "Data Structures",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC-202",
+        "course_title": "Signals and Systems",
+        "credits": 4.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 22.0,
+    "sgpa": 7.9,
+    "cgpa": 8.23
+  }
+}

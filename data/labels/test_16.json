@@ -1,0 +1,72 @@
+{
+  "id": "test_16",
+  "image": "test_16.png",
+  "student_id": "S034",
+  "split": "test",
+  "layout": "B",
+  "tags": [
+    "rotated_90"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Rohan Rao",
+    "enrollment_no": "U23MC007",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": 1,
+    "exam_session": "NOV 2023",
+    "courses": [
+      {
+        "course_code": "CS-301",
+        "course_title": "Operating Systems",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC-201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-205",
+        "course_title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC-203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "EE-101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "PH-191",
+        "course_title": "Physics Laboratory",
+        "credits": 1.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS-105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "DD"
+      },
+      {
+        "course_code": "CS-305",
+        "course_title": "Software Engineering",
+        "credits": 3.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 23.0,
+    "sgpa": 8.26,
+    "cgpa": 8.26
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "test_23",
+  "image": "test_23.png",
+  "student_id": "S040",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "cgpa_history_conflict"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "AARAV PANDYA",
+    "enrollment_no": "U24ME152",
+    "programme": "B.Tech. Mechanical Engineering",
+    "semester": 1,
+    "exam_session": "NOV 2024",
+    "courses": [
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "DD"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "CD"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 15.0,
+    "sgpa": 7.2,
+    "cgpa": 7.2
+  }
+}

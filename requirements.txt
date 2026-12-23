@@ -1,0 +1,13 @@
+# Dependencies. OCR and app libraries are added in the phase that first uses them,
+# and each one's licence is logged in docs/DECISIONS.md (free and open-source only).
+pydantic>=2.6,<3
+PyYAML>=6.0
+Pillow>=10.0
+numpy>=1.26
+pytesseract>=0.3.10
+opencv-python-headless>=4.8
+rapidocr>=3.0
+onnxruntime>=1.17
+pytest>=8.0
+# Installs this project itself (editable), so "python -m nebula..." works from any folder, on any OS.
+-e .

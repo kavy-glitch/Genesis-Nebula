@@ -1,0 +1,60 @@
+{
+  "id": "dev_20",
+  "image": "dev_20.png",
+  "student_id": "S018",
+  "split": "dev",
+  "layout": "B",
+  "tags": [
+    "duplicate_scan"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Meera Kapoor",
+    "enrollment_no": "U23CS126",
+    "programme": "B.Tech. Computer Science",
+    "semester": 3,
+    "exam_session": "NOV 2024",
+    "courses": [
+      {
+        "course_code": "HSS-201",
+        "course_title": "Economics for Engineers",
+        "credits": 2.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA-101",
+        "course_title": "Engineering Mathematics I",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-204",
+        "course_title": "Probability and Statistics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC-203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE-101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS-202",
+        "course_title": "Computer Organization",
+        "credits": 3.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 18.0,
+    "sgpa": 9.44,
+    "cgpa": 8.71
+  }
+}

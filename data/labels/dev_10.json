@@ -1,0 +1,54 @@
+{
+  "id": "dev_10",
+  "image": "dev_10.png",
+  "student_id": "S010",
+  "split": "dev",
+  "layout": "A",
+  "tags": [
+    "stamp"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Vihaan Thakur",
+    "enrollment_no": "U24EC097",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 4,
+    "exam_session": "APR 2026",
+    "courses": [
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA204",
+        "course_title": "Probability and Statistics",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": 1.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 14.0,
+    "sgpa": 8.07,
+    "cgpa": 8.42
+  }
+}

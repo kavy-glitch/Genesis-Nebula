@@ -1,0 +1,21 @@
+# Grading and format rules for the one document family in scope (a semester grade card).
+#
+# These are ASSUMED defaults (see docs/DECISIONS.md, D3 and D4). Compare them with a real
+# grade card and edit this file if they differ. No code change should be needed.
+
+grade_scale:            # letter grade -> grade points
+  AA: 10
+  AB: 9
+  BB: 8
+  BC: 7
+  CC: 6
+  CD: 5
+  DD: 4
+  FF: 0
+
+enrollment_pattern: '^[A-Z]\d{2}[A-Z]{2}\d{3}$'   # shape, e.g. U24CS999
+course_code_pattern: '^[A-Z]{2,4}-?\d{3}$'        # shape, e.g. CS201 or MA-203
+
+semester_range: [1, 10]
+credits_per_course_range: [0, 10]
+gpa_range: [0, 10]

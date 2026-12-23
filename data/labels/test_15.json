@@ -1,0 +1,61 @@
+{
+  "id": "test_15",
+  "image": "test_15.jpg",
+  "student_id": "S033",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "pen_marks",
+    "noise"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Zoya Jain",
+    "enrollment_no": "U24CE130",
+    "programme": "B.Tech. Civil Engineering",
+    "semester": 3,
+    "exam_session": "NOV 2025",
+    "courses": [
+      {
+        "course_code": "CS-108",
+        "course_title": "Information Systems",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "ME-201",
+        "course_title": "Thermodynamics",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CH-101",
+        "course_title": "Engineering Chemistry",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "EC-201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CH-191",
+        "course_title": "Chemistry Laboratory",
+        "credits": 1.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA-204",
+        "course_title": "Probability and Statistics",
+        "credits": 3.0,
+        "grade": "CC"
+      }
+    ],
+    "total_credits": 16.0,
+    "sgpa": 7.44,
+    "cgpa": 7.55
+  }
+}

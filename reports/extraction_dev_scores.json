@@ -1,0 +1,673 @@
+{
+  "split": "dev",
+  "engines": {
+    "tesseract": "5.3.4",
+    "rapidocr": "3.10.1",
+    "onnxruntime": "1.32.0"
+  },
+  "accuracy": {
+    "tesseract": {
+      "samples": 21,
+      "fields": 737,
+      "field_accuracy": 0.9661,
+      "card_exact_match": 0.3333,
+      "auto_accept_rate": 1.0,
+      "review_rate": 0.0,
+      "silent_errors": 25,
+      "silent_error_rate": 0.0339,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "by_group": {
+        "header": 0.9603,
+        "summary": 0.9524,
+        "course": 0.969
+      },
+      "by_field": {
+        "cgpa": 0.9048,
+        "course_code": 0.9489,
+        "course_title": 0.9708,
+        "credits": 1.0,
+        "enrollment_no": 0.8571,
+        "exam_session": 1.0,
+        "grade": 0.9562,
+        "institute_name": 1.0,
+        "programme": 1.0,
+        "semester": 0.9048,
+        "sgpa": 0.9524,
+        "student_name": 1.0,
+        "total_credits": 1.0
+      },
+      "by_tag": {
+        "blur": {
+          "samples": 2,
+          "field_accuracy": 0.9487
+        },
+        "cgpa_history_conflict": {
+          "samples": 2,
+          "field_accuracy": 0.9487
+        },
+        "clean": {
+          "samples": 2,
+          "field_accuracy": 0.9857
+        },
+        "confusable_chars": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "credits_mismatch": {
+          "samples": 1,
+          "field_accuracy": 0.9459
+        },
+        "duplicate_scan": {
+          "samples": 2,
+          "field_accuracy": 0.9697
+        },
+        "low_contrast": {
+          "samples": 2,
+          "field_accuracy": 0.9714
+        },
+        "low_res": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "noise": {
+          "samples": 2,
+          "field_accuracy": 0.9516
+        },
+        "obscured_field": {
+          "samples": 1,
+          "field_accuracy": 0.9091
+        },
+        "pen_marks": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "photo": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "reissue_conflict": {
+          "samples": 2,
+          "field_accuracy": 0.9756
+        },
+        "rotated_90": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "sgpa_mismatch": {
+          "samples": 1,
+          "field_accuracy": 0.9459
+        },
+        "skew": {
+          "samples": 1,
+          "field_accuracy": 0.973
+        },
+        "stamp": {
+          "samples": 1,
+          "field_accuracy": 0.8966
+        }
+      },
+      "by_layout": {
+        "A": {
+          "samples": 10,
+          "field_accuracy": 0.9686
+        },
+        "B": {
+          "samples": 11,
+          "field_accuracy": 0.9638
+        }
+      }
+    },
+    "rapidocr": {
+      "samples": 21,
+      "fields": 737,
+      "field_accuracy": 0.9796,
+      "card_exact_match": 0.5238,
+      "auto_accept_rate": 1.0,
+      "review_rate": 0.0,
+      "silent_errors": 15,
+      "silent_error_rate": 0.0204,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "by_group": {
+        "header": 0.9524,
+        "summary": 0.9365,
+        "course": 0.9909
+      },
+      "by_field": {
+        "cgpa": 0.9048,
+        "course_code": 1.0,
+        "course_title": 1.0,
+        "credits": 1.0,
+        "enrollment_no": 0.8571,
+        "exam_session": 1.0,
+        "grade": 0.9635,
+        "institute_name": 1.0,
+        "programme": 0.9524,
+        "semester": 1.0,
+        "sgpa": 0.9048,
+        "student_name": 0.9048,
+        "total_credits": 1.0
+      },
+      "by_tag": {
+        "blur": {
+          "samples": 2,
+          "field_accuracy": 0.9231
+        },
+        "cgpa_history_conflict": {
+          "samples": 2,
+          "field_accuracy": 1.0
+        },
+        "clean": {
+          "samples": 2,
+          "field_accuracy": 0.9857
+        },
+        "confusable_chars": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "credits_mismatch": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "duplicate_scan": {
+          "samples": 2,
+          "field_accuracy": 0.9848
+        },
+        "low_contrast": {
+          "samples": 2,
+          "field_accuracy": 0.9857
+        },
+        "low_res": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "noise": {
+          "samples": 2,
+          "field_accuracy": 0.9839
+        },
+        "obscured_field": {
+          "samples": 1,
+          "field_accuracy": 0.9697
+        },
+        "pen_marks": {
+          "samples": 1,
+          "field_accuracy": 0.9655
+        },
+        "photo": {
+          "samples": 1,
+          "field_accuracy": 0.9756
+        },
+        "reissue_conflict": {
+          "samples": 2,
+          "field_accuracy": 0.9512
+        },
+        "rotated_90": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "sgpa_mismatch": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "skew": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "stamp": {
+          "samples": 1,
+          "field_accuracy": 0.931
+        }
+      },
+      "by_layout": {
+        "A": {
+          "samples": 10,
+          "field_accuracy": 0.9743
+        },
+        "B": {
+          "samples": 11,
+          "field_accuracy": 0.9845
+        }
+      }
+    },
+    "merged": {
+      "samples": 21,
+      "fields": 737,
+      "field_accuracy": 0.9837,
+      "card_exact_match": 0.619,
+      "auto_accept_rate": 1.0,
+      "review_rate": 0.0,
+      "silent_errors": 12,
+      "silent_error_rate": 0.0163,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "by_group": {
+        "header": 0.9444,
+        "summary": 0.9524,
+        "course": 0.9964
+      },
+      "by_field": {
+        "cgpa": 0.9048,
+        "course_code": 1.0,
+        "course_title": 1.0,
+        "credits": 1.0,
+        "enrollment_no": 0.8571,
+        "exam_session": 1.0,
+        "grade": 0.9854,
+        "institute_name": 1.0,
+        "programme": 0.9524,
+        "semester": 0.9048,
+        "sgpa": 0.9524,
+        "student_name": 0.9524,
+        "total_credits": 1.0
+      },
+      "by_tag": {
+        "blur": {
+          "samples": 2,
+          "field_accuracy": 0.9615
+        },
+        "cgpa_history_conflict": {
+          "samples": 2,
+          "field_accuracy": 1.0
+        },
+        "clean": {
+          "samples": 2,
+          "field_accuracy": 0.9857
+        },
+        "confusable_chars": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "credits_mismatch": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "duplicate_scan": {
+          "samples": 2,
+          "field_accuracy": 0.9848
+        },
+        "low_contrast": {
+          "samples": 2,
+          "field_accuracy": 0.9857
+        },
+        "low_res": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "noise": {
+          "samples": 2,
+          "field_accuracy": 0.9839
+        },
+        "obscured_field": {
+          "samples": 1,
+          "field_accuracy": 0.9697
+        },
+        "pen_marks": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "photo": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "reissue_conflict": {
+          "samples": 2,
+          "field_accuracy": 0.9634
+        },
+        "rotated_90": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "sgpa_mismatch": {
+          "samples": 1,
+          "field_accuracy": 0.973
+        },
+        "skew": {
+          "samples": 1,
+          "field_accuracy": 1.0
+        },
+        "stamp": {
+          "samples": 1,
+          "field_accuracy": 0.8966
+        }
+      },
+      "by_layout": {
+        "A": {
+          "samples": 10,
+          "field_accuracy": 0.9771
+        },
+        "B": {
+          "samples": 11,
+          "field_accuracy": 0.9897
+        }
+      }
+    }
+  },
+  "confidence": {
+    "merged": {
+      "fields": 737,
+      "wrong_fields": 12,
+      "mean_confidence_right": 0.9401,
+      "mean_confidence_wrong": 0.2066,
+      "auroc": 0.9876
+    },
+    "thresholds": [
+      {
+        "threshold": 0.5,
+        "review_rate": 0.0516,
+        "wrong_accepted": 0,
+        "silent_error_rate": 0.0,
+        "wrong_caught": 1.0
+      },
+      {
+        "threshold": 0.6,
+        "review_rate": 0.0516,
+        "wrong_accepted": 0,
+        "silent_error_rate": 0.0,
+        "wrong_caught": 1.0
+      },
+      {
+        "threshold": 0.7,
+        "review_rate": 0.0529,
+        "wrong_accepted": 0,
+        "silent_error_rate": 0.0,
+        "wrong_caught": 1.0
+      },
+      {
+        "threshold": 0.8,
+        "review_rate": 0.0624,
+        "wrong_accepted": 0,
+        "silent_error_rate": 0.0,
+        "wrong_caught": 1.0
+      },
+      {
+        "threshold": 0.9,
+        "review_rate": 0.0991,
+        "wrong_accepted": 0,
+        "silent_error_rate": 0.0,
+        "wrong_caught": 1.0
+      },
+      {
+        "threshold": 0.95,
+        "review_rate": 0.228,
+        "wrong_accepted": 0,
+        "silent_error_rate": 0.0,
+        "wrong_caught": 1.0
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "dev_01",
+      "tags": [
+        "clean"
+      ],
+      "layout": "A",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_02",
+      "tags": [
+        "clean"
+      ],
+      "layout": "B",
+      "field_accuracy": 0.973,
+      "wrong_fields": [
+        {
+          "key": "enrollment_no",
+          "read": "U22Mc003",
+          "truth": "U22MC003",
+          "confidence": 0.4192
+        }
+      ]
+    },
+    {
+      "id": "dev_03",
+      "tags": [
+        "confusable_chars"
+      ],
+      "layout": "A",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_04",
+      "tags": [
+        "blur"
+      ],
+      "layout": "A",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_05",
+      "tags": [
+        "skew"
+      ],
+      "layout": "B",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_06",
+      "tags": [
+        "noise"
+      ],
+      "layout": "A",
+      "field_accuracy": 0.9655,
+      "wrong_fields": [
+        {
+          "key": "student_name",
+          "read": "Rohan 'Trivedi",
+          "truth": "Rohan Trivedi",
+          "confidence": 0.4737
+        }
+      ]
+    },
+    {
+      "id": "dev_07",
+      "tags": [
+        "low_contrast"
+      ],
+      "layout": "B",
+      "field_accuracy": 0.9655,
+      "wrong_fields": [
+        {
+          "key": "enrollment_no",
+          "read": "U23cs020",
+          "truth": "U23CS020",
+          "confidence": 0.3463
+        }
+      ]
+    },
+    {
+      "id": "dev_08",
+      "tags": [
+        "low_res"
+      ],
+      "layout": "A",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_09",
+      "tags": [
+        "photo"
+      ],
+      "layout": "B",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_10",
+      "tags": [
+        "stamp"
+      ],
+      "layout": "A",
+      "field_accuracy": 0.8966,
+      "wrong_fields": [
+        {
+          "key": "semester",
+          "read": "A",
+          "truth": "4",
+          "confidence": 0.0
+        },
+        {
+          "key": "sgpa",
+          "read": "807",
+          "truth": "8.07",
+          "confidence": 0.1322
+        },
+        {
+          "key": "cgpa",
+          "read": "8",
+          "truth": "8.42",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "id": "dev_11",
+      "tags": [
+        "pen_marks"
+      ],
+      "layout": "B",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_12",
+      "tags": [
+        "rotated_90"
+      ],
+      "layout": "A",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_13",
+      "tags": [
+        "obscured_field"
+      ],
+      "layout": "B",
+      "field_accuracy": 0.9697,
+      "wrong_fields": [
+        {
+          "key": "cgpa",
+          "read": null,
+          "truth": "7.37",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "id": "dev_14",
+      "tags": [
+        "sgpa_mismatch"
+      ],
+      "layout": "A",
+      "field_accuracy": 0.973,
+      "wrong_fields": [
+        {
+          "key": "semester",
+          "read": "A",
+          "truth": "4",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "id": "dev_15",
+      "tags": [
+        "credits_mismatch"
+      ],
+      "layout": "B",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_16",
+      "tags": [
+        "reissue_conflict"
+      ],
+      "layout": "A",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_17",
+      "tags": [
+        "reissue_conflict",
+        "blur"
+      ],
+      "layout": "A",
+      "field_accuracy": 0.9268,
+      "wrong_fields": [
+        {
+          "key": "programme",
+          "read": "B.Tech. Electrical Engincering",
+          "truth": "B.Tech. Electrical Engineering",
+          "confidence": 0.4744
+        },
+        {
+          "key": "courses[0].grade",
+          "read": "cc",
+          "truth": "CC",
+          "confidence": 0.0
+        },
+        {
+          "key": "courses[3].grade",
+          "read": "cc",
+          "truth": "CC",
+          "confidence": 0.225
+        }
+      ]
+    },
+    {
+      "id": "dev_18",
+      "tags": [
+        "cgpa_history_conflict"
+      ],
+      "layout": "B",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_19",
+      "tags": [
+        "cgpa_history_conflict",
+        "low_contrast"
+      ],
+      "layout": "B",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_20",
+      "tags": [
+        "duplicate_scan"
+      ],
+      "layout": "B",
+      "field_accuracy": 0.9697,
+      "wrong_fields": [
+        {
+          "key": "enrollment_no",
+          "read": "U23Cs126",
+          "truth": "U23CS126",
+          "confidence": 0.4085
+        }
+      ]
+    },
+    {
+      "id": "dev_21",
+      "tags": [
+        "duplicate_scan",
+        "noise"
+      ],
+      "layout": "B",
+      "field_accuracy": 1.0,
+      "wrong_fields": []
+    }
+  ]
+}

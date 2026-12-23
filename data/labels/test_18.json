@@ -1,0 +1,63 @@
+{
+  "id": "test_18",
+  "image": "test_18.png",
+  "student_id": "S036",
+  "split": "test",
+  "layout": "B",
+  "tags": [
+    "obscured_field",
+    "blur"
+  ],
+  "obscured_fields": [
+    "courses[2].grade"
+  ],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Tanmay Singh",
+    "enrollment_no": "U21CS037",
+    "programme": "B.Tech. Computer Science",
+    "semester": 3,
+    "exam_session": "NOV 2022",
+    "courses": [
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA204",
+        "course_title": "Probability and Statistics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": 2.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": 1.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 15.0,
+    "sgpa": 8.87,
+    "cgpa": 8.37
+  }
+}

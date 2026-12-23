@@ -1,0 +1,66 @@
+{
+  "id": "dev_04",
+  "image": "dev_04.png",
+  "student_id": "S004",
+  "split": "dev",
+  "layout": "A",
+  "tags": [
+    "blur"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Anika Ghosh",
+    "enrollment_no": "U24MC003",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": 1,
+    "exam_session": "NOV 2024",
+    "courses": [
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": 2.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "ME201",
+        "course_title": "Thermodynamics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS202",
+        "course_title": "Computer Organization",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 21.0,
+    "sgpa": 8.14,
+    "cgpa": 8.14
+  }
+}

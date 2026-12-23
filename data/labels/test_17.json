@@ -1,0 +1,62 @@
+{
+  "id": "test_17",
+  "image": "test_17.png",
+  "student_id": "S035",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "obscured_field"
+  ],
+  "obscured_fields": [
+    "sgpa"
+  ],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "RIYA SINGH",
+    "enrollment_no": "U22ME178",
+    "programme": "B.Tech. Mechanical Engineering",
+    "semester": 4,
+    "exam_session": "APR 2024",
+    "courses": [
+      {
+        "course_code": "MA102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS304",
+        "course_title": "Design of Algorithms",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 20.0,
+    "sgpa": 8.6,
+    "cgpa": 8.65
+  }
+}

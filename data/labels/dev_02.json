@@ -1,0 +1,66 @@
+{
+  "id": "dev_02",
+  "image": "dev_02.png",
+  "student_id": "S002",
+  "split": "dev",
+  "layout": "B",
+  "tags": [
+    "clean"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Aarav Mehta",
+    "enrollment_no": "U22MC003",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": 3,
+    "exam_session": "NOV 2023",
+    "courses": [
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": 3.0,
+        "grade": "DD"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": 3.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 19.0,
+    "sgpa": 8.84,
+    "cgpa": 8.49
+  }
+}

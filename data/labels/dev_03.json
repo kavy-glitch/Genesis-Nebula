@@ -1,0 +1,54 @@
+{
+  "id": "dev_03",
+  "image": "dev_03.png",
+  "student_id": "S003",
+  "split": "dev",
+  "layout": "A",
+  "tags": [
+    "confusable_chars"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Anika Bansal",
+    "enrollment_no": "U21CS580",
+    "programme": "B.Tech. Computer Science",
+    "semester": 1,
+    "exam_session": "NOV 2021",
+    "courses": [
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA101",
+        "course_title": "Engineering Mathematics I",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": 3.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 17.0,
+    "sgpa": 9.0,
+    "cgpa": 9.0
+  }
+}
