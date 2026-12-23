@@ -49,7 +49,7 @@ def test_usual_install_folders_are_checked_on_windows_and_mac(monkeypatch):
     monkeypatch.setenv("ProgramFiles", r"C:\Program Files")
     windows = tesseract._candidate_paths("win32")
     assert any(path.name == "tesseract.exe" and "Tesseract-OCR" in str(path) for path in windows)
-    mac = [str(path) for path in tesseract._candidate_paths("darwin")]
+    mac = [path.as_posix() for path in tesseract._candidate_paths("darwin")]
     assert any("/opt/homebrew/bin/tesseract" in path for path in mac)  # Apple Silicon
     assert any("/usr/local/bin/tesseract" in path for path in mac)  # Intel
 
