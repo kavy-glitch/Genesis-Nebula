@@ -1,0 +1,66 @@
+{
+  "id": "test_21",
+  "image": "test_21.png",
+  "student_id": "S039",
+  "split": "test",
+  "layout": "B",
+  "tags": [
+    "reissue_conflict"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Nisha Chauhan",
+    "enrollment_no": "U22EE107",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": 2,
+    "exam_session": "APR 2023",
+    "courses": [
+      {
+        "course_code": "CS108",
+        "course_title": "Information Systems",
+        "credits": 3.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "PH101",
+        "course_title": "Engineering Physics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE201",
+        "course_title": "Electrical Machines",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS305",
+        "course_title": "Software Engineering",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 21.0,
+    "sgpa": 7.81,
+    "cgpa": 8.17
+  }
+}

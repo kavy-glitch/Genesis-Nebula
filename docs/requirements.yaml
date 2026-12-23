@@ -1,0 +1,160 @@
+# Requirement tracker: the single source of truth for "is it done, and what proves it?".
+# Enforced by tests/test_tracker.py:
+#   - status is one of: not_started, in_progress, done
+#   - an item can be "done" only if it lists evidence, and every evidence file exists
+#   - evidence is a file in this repo (code, test or report), never just a claim
+# R1 to R5 are the five requirements of the problem statement, each split into small checkable items.
+
+constraints:
+  - "Python only"
+  - "Free, open-source tools only; no paid or closed APIs"
+  - "English only: all text on the cards is English"
+  - "Must run on macOS and Windows (and Linux): checked by python -m nebula.doctor on each machine and by the GitHub Actions workflow"
+
+requirements:
+  R1:
+    title: "Pipeline of at least three stages"
+    items:
+      - id: R1.1
+        text: "Stage 1 cleans the input"
+        phases: [2]
+        status: done
+        evidence:
+          - src/nebula/cleaning/pipeline.py
+          - src/nebula/cleaning/steps.py
+          - tests/test_cleaning.py
+          - reports/cleaning_notes_dev.json
+          - reports/baseline_dev_cleaned_scores.json
+      - id: R1.2
+        text: "Stage 2 extracts every in-scope field, each with a confidence score"
+        phases: [3]
+        status: done
+        evidence:
+          - src/nebula/extraction/extractor.py
+          - src/nebula/extraction/layout.py
+          - src/nebula/extraction/engines.py
+          - tests/test_extraction.py
+          - reports/extraction_dev_scores.json
+      - id: R1.3
+        text: "Stage 3 validates the fields with independent rules and schemas"
+        phases: [4]
+        status: not_started
+        evidence: []
+      - id: R1.4
+        text: "Confidence is measured and calibrated against real accuracy on labelled data"
+        phases: [5]
+        status: not_started
+        evidence: []
+
+  R2:
+    title: "Conflict detection and an automation boundary"
+    items:
+      - id: R2.1
+        text: "Conflicts inside one card are detected and flagged"
+        phases: [4]
+        status: not_started
+        evidence: []
+      - id: R2.2
+        text: "Conflicts between cards of the same student are detected and flagged (first to be cut if the schedule slips)"
+        phases: [4]
+        status: not_started
+        evidence: []
+      - id: R2.3
+        text: "One clear rule decides what is accepted automatically and what goes to a human"
+        phases: [5]
+        status: not_started
+        evidence: []
+      - id: R2.4
+        text: "The rule is justified with evidence from the labelled test set"
+        phases: [5]
+        status: not_started
+        evidence: []
+
+  R3:
+    title: "Review app (Streamlit or Gradio)"
+    items:
+      - id: R3.1
+        text: "A file can be uploaded in the review app"
+        phases: [6]
+        status: not_started
+        evidence: []
+      - id: R3.2
+        text: "Extracted fields are shown with their confidence scores"
+        phases: [6]
+        status: not_started
+        evidence: []
+      - id: R3.3
+        text: "Flagged cases appear in a review queue"
+        phases: [6]
+        status: not_started
+        evidence: []
+      - id: R3.4
+        text: "A reviewer can resolve a flagged case and the decision is saved"
+        phases: [6]
+        status: not_started
+        evidence: []
+
+  R4:
+    title: "Proof that it works"
+    items:
+      - id: R4.1
+        text: "Own labelled test set of 30 or more samples, including hard edge cases"
+        phases: [1]
+        status: done
+        evidence:
+          - src/nebula/dataset/recipes.py
+          - tests/test_dataset.py
+          - data/labels
+          - data/samples
+      - id: R4.2
+        text: "A simple baseline is defined and runs on the same samples"
+        phases: [1]
+        status: done
+        evidence:
+          - src/nebula/evaluation/baseline.py
+          - src/nebula/evaluation/metrics.py
+          - reports/baseline_dev_scores.json
+          - tests/test_baseline.py
+          - tests/test_metrics.py
+      - id: R4.3
+        text: "Pipeline and baseline are compared using numbers from real runs"
+        phases: [7]
+        status: not_started
+        evidence: []
+      - id: R4.4
+        text: "Error analysis"
+        phases: [7]
+        status: not_started
+        evidence: []
+      - id: R4.5
+        text: 'An honest "What Failed" report'
+        phases: [7]
+        status: not_started
+        evidence: []
+
+  R5:
+    title: "Teammate-checkable and demo-ready"
+    items:
+      - id: R5.1
+        text: "Repo has one package per pipeline stage, a typed target record, and a decision log from day one"
+        phases: [0]
+        status: done
+        evidence:
+          - docs/DECISIONS.md
+          - docs/IMPLEMENTATION_PLAN.md
+          - src/nebula/schema.py
+      - id: R5.2
+        text: "Every module is reviewed by a teammate who did not write it, and the review is recorded"
+        phases: [2, 3, 4, 5, 6]
+        status: not_started
+        evidence: []
+      - id: R5.3
+        text: "The pipeline holds up when another team tries to break it (swap-repos session)"
+        phases: [8]
+        status: not_started
+        evidence: []
+      - id: R5.4
+        text: "A 5-minute demo script and Q and A notes exist, and every member can explain every module"
+        phases: [8]
+        status: not_started
+        evidence: []

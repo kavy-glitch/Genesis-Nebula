@@ -1,0 +1,72 @@
+{
+  "id": "test_06",
+  "image": "test_06.png",
+  "student_id": "S024",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "skew"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Tara Chauhan",
+    "enrollment_no": "U24EC064",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 1,
+    "exam_session": "NOV 2024",
+    "courses": [
+      {
+        "course_code": "ME201",
+        "course_title": "Thermodynamics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": 2.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "FF"
+      },
+      {
+        "course_code": "ME202",
+        "course_title": "Fluid Mechanics",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "PH101",
+        "course_title": "Engineering Physics",
+        "credits": 3.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 24.0,
+    "sgpa": 8.21,
+    "cgpa": 8.21
+  }
+}

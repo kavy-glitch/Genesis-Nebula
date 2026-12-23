@@ -1,0 +1,54 @@
+{
+  "id": "test_12",
+  "image": "test_12.jpg",
+  "student_id": "S030",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "photo"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "KIRAN RAO",
+    "enrollment_no": "U22CS077",
+    "programme": "B.Tech. Computer Science",
+    "semester": 4,
+    "exam_session": "APR 2024",
+    "courses": [
+      {
+        "course_code": "PH191",
+        "course_title": "Physics Laboratory",
+        "credits": 1.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "FF"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "CD"
+      },
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 11.0,
+    "sgpa": 6.0,
+    "cgpa": 7.85
+  }
+}

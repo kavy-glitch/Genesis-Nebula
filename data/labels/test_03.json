@@ -1,0 +1,66 @@
+{
+  "id": "test_03",
+  "image": "test_03.png",
+  "student_id": "S021",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "confusable_chars"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Harsh Bansal",
+    "enrollment_no": "U23CS180",
+    "programme": "B.Tech. Computer Science",
+    "semester": 3,
+    "exam_session": "NOV 2024",
+    "courses": [
+      {
+        "course_code": "PH191",
+        "course_title": "Physics Laboratory",
+        "credits": 1.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS304",
+        "course_title": "Design of Algorithms",
+        "credits": 4.0,
+        "grade": "FF"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS302",
+        "course_title": "Database Systems",
+        "credits": 3.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "MA204",
+        "course_title": "Probability and Statistics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA101",
+        "course_title": "Engineering Mathematics I",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "HSS201",
+        "course_title": "Economics for Engineers",
+        "credits": 2.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 20.0,
+    "sgpa": 6.4,
+    "cgpa": 7.58
+  }
+}

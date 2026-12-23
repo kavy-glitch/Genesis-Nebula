@@ -1,0 +1,62 @@
+{
+  "id": "dev_13",
+  "image": "dev_13.png",
+  "student_id": "S013",
+  "split": "dev",
+  "layout": "B",
+  "tags": [
+    "obscured_field"
+  ],
+  "obscured_fields": [
+    "cgpa"
+  ],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "ANANYA PATEL",
+    "enrollment_no": "U24EC149",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 3,
+    "exam_session": "NOV 2025",
+    "courses": [
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "PH101",
+        "course_title": "Engineering Physics",
+        "credits": 3.0,
+        "grade": "CD"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "CS304",
+        "course_title": "Design of Algorithms",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": 1.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 17.0,
+    "sgpa": 7.29,
+    "cgpa": 7.37
+  }
+}

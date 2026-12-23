@@ -1,0 +1,73 @@
+{
+  "id": "dev_19",
+  "image": "dev_19.png",
+  "student_id": "S017",
+  "split": "dev",
+  "layout": "B",
+  "tags": [
+    "cgpa_history_conflict",
+    "low_contrast"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Yash Mishra",
+    "enrollment_no": "U24EE107",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": 2,
+    "exam_session": "APR 2025",
+    "courses": [
+      {
+        "course_code": "CS305",
+        "course_title": "Software Engineering",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": 2.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": 1.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS302",
+        "course_title": "Database Systems",
+        "credits": 3.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 23.0,
+    "sgpa": 8.7,
+    "cgpa": 7.56
+  }
+}

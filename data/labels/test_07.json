@@ -1,0 +1,66 @@
+{
+  "id": "test_07",
+  "image": "test_07.jpg",
+  "student_id": "S025",
+  "split": "test",
+  "layout": "B",
+  "tags": [
+    "noise"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "VIHAAN VERMA",
+    "enrollment_no": "U23MC174",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": 4,
+    "exam_session": "APR 2025",
+    "courses": [
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": 2.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": 2.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 21.0,
+    "sgpa": 8.29,
+    "cgpa": 7.78
+  }
+}

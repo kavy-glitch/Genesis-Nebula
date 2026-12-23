@@ -1,0 +1,66 @@
+{
+  "id": "dev_14",
+  "image": "dev_14.png",
+  "student_id": "S014",
+  "split": "dev",
+  "layout": "A",
+  "tags": [
+    "sgpa_mismatch"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "NEEL SHARMA",
+    "enrollment_no": "U22EC074",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 4,
+    "exam_session": "APR 2024",
+    "courses": [
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": 3.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "CS304",
+        "course_title": "Design of Algorithms",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS201",
+        "course_title": "Data Structures",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": 4.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 23.0,
+    "sgpa": 7.58,
+    "cgpa": 8.09
+  }
+}

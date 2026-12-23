@@ -1,0 +1,497 @@
+{
+  "baseline": {
+    "engine": "Tesseract 5.3.4",
+    "psm": 6,
+    "cleaning": "Stage 1",
+    "validation": "none",
+    "accepts": "every value"
+  },
+  "split": "dev",
+  "summary": {
+    "samples": 21,
+    "fields": 737,
+    "field_accuracy": 0.9607,
+    "card_exact_match": 0.2857,
+    "auto_accept_rate": 1.0,
+    "review_rate": 0.0,
+    "silent_errors": 29,
+    "silent_error_rate": 0.0393,
+    "missing_rows": 0,
+    "spurious_rows": 0,
+    "by_group": {
+      "header": 0.9286,
+      "summary": 0.9524,
+      "course": 0.969
+    },
+    "by_field": {
+      "cgpa": 0.9048,
+      "course_code": 0.9489,
+      "course_title": 0.9708,
+      "credits": 1.0,
+      "enrollment_no": 0.8571,
+      "exam_session": 0.9524,
+      "grade": 0.9562,
+      "institute_name": 0.8571,
+      "programme": 1.0,
+      "semester": 0.9048,
+      "sgpa": 0.9524,
+      "student_name": 1.0,
+      "total_credits": 1.0
+    },
+    "by_tag": {
+      "blur": {
+        "samples": 2,
+        "field_accuracy": 0.9487
+      },
+      "cgpa_history_conflict": {
+        "samples": 2,
+        "field_accuracy": 0.9487
+      },
+      "clean": {
+        "samples": 2,
+        "field_accuracy": 0.9857
+      },
+      "confusable_chars": {
+        "samples": 1,
+        "field_accuracy": 1.0
+      },
+      "credits_mismatch": {
+        "samples": 1,
+        "field_accuracy": 0.9459
+      },
+      "duplicate_scan": {
+        "samples": 2,
+        "field_accuracy": 0.9545
+      },
+      "low_contrast": {
+        "samples": 2,
+        "field_accuracy": 0.9714
+      },
+      "low_res": {
+        "samples": 1,
+        "field_accuracy": 1.0
+      },
+      "noise": {
+        "samples": 2,
+        "field_accuracy": 0.9194
+      },
+      "obscured_field": {
+        "samples": 1,
+        "field_accuracy": 0.9091
+      },
+      "pen_marks": {
+        "samples": 1,
+        "field_accuracy": 1.0
+      },
+      "photo": {
+        "samples": 1,
+        "field_accuracy": 0.9756
+      },
+      "reissue_conflict": {
+        "samples": 2,
+        "field_accuracy": 0.9756
+      },
+      "rotated_90": {
+        "samples": 1,
+        "field_accuracy": 1.0
+      },
+      "sgpa_mismatch": {
+        "samples": 1,
+        "field_accuracy": 0.9459
+      },
+      "skew": {
+        "samples": 1,
+        "field_accuracy": 0.9459
+      },
+      "stamp": {
+        "samples": 1,
+        "field_accuracy": 0.8966
+      }
+    },
+    "by_layout": {
+      "A": {
+        "samples": 10,
+        "field_accuracy": 0.9657
+      },
+      "B": {
+        "samples": 11,
+        "field_accuracy": 0.9561
+      }
+    }
+  },
+  "samples": [
+    {
+      "id": "dev_01",
+      "tags": [
+        "clean"
+      ],
+      "field_accuracy": 1.0,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_02",
+      "tags": [
+        "clean"
+      ],
+      "field_accuracy": 0.973,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[1].course_code",
+          "predicted": "Wws101",
+          "truth": "WS101"
+        }
+      ]
+    },
+    {
+      "id": "dev_03",
+      "tags": [
+        "confusable_chars"
+      ],
+      "field_accuracy": 1.0,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_04",
+      "tags": [
+        "blur"
+      ],
+      "field_accuracy": 0.9459,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "enrollment_no",
+          "predicted": "U24MCO003",
+          "truth": "U24MC003"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": "Cs101",
+          "truth": "CS101"
+        }
+      ]
+    },
+    {
+      "id": "dev_05",
+      "tags": [
+        "skew"
+      ],
+      "field_accuracy": 0.9459,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Sample National Institute of Engineering Xx]",
+          "truth": "Sample National Institute of Engineering"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": "cc",
+          "truth": "CC"
+        }
+      ]
+    },
+    {
+      "id": "dev_06",
+      "tags": [
+        "noise"
+      ],
+      "field_accuracy": 0.8966,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "enrollment_no",
+          "predicted": "U21C8155",
+          "truth": "U21CS155"
+        },
+        {
+          "key": "exam_session",
+          "predicted": ">: NOV 2022",
+          "truth": "NOV 2022"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": "Engineering Mathematics",
+          "truth": "Engineering Mathematics I"
+        }
+      ]
+    },
+    {
+      "id": "dev_07",
+      "tags": [
+        "low_contrast"
+      ],
+      "field_accuracy": 0.9655,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[0].course_code",
+          "predicted": "ws101",
+          "truth": "WS101"
+        }
+      ]
+    },
+    {
+      "id": "dev_08",
+      "tags": [
+        "low_res"
+      ],
+      "field_accuracy": 1.0,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_09",
+      "tags": [
+        "photo"
+      ],
+      "field_accuracy": 0.9756,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Sample National Institute of Engineering hx]",
+          "truth": "Sample National Institute of Engineering"
+        }
+      ]
+    },
+    {
+      "id": "dev_10",
+      "tags": [
+        "stamp"
+      ],
+      "field_accuracy": 0.8966,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "semester",
+          "predicted": null,
+          "truth": "4"
+        },
+        {
+          "key": "sgpa",
+          "predicted": null,
+          "truth": "8.07"
+        },
+        {
+          "key": "cgpa",
+          "predicted": null,
+          "truth": "8.42"
+        }
+      ]
+    },
+    {
+      "id": "dev_11",
+      "tags": [
+        "pen_marks"
+      ],
+      "field_accuracy": 1.0,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_12",
+      "tags": [
+        "rotated_90"
+      ],
+      "field_accuracy": 1.0,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_13",
+      "tags": [
+        "obscured_field"
+      ],
+      "field_accuracy": 0.9091,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "cgpa",
+          "predicted": null,
+          "truth": "7.37"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": "CsS105",
+          "truth": "CS105"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": "cc",
+          "truth": "CC"
+        }
+      ]
+    },
+    {
+      "id": "dev_14",
+      "tags": [
+        "sgpa_mismatch"
+      ],
+      "field_accuracy": 0.9459,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "enrollment_no",
+          "predicted": "U22ECO74",
+          "truth": "U22EC074"
+        },
+        {
+          "key": "semester",
+          "predicted": null,
+          "truth": "4"
+        }
+      ]
+    },
+    {
+      "id": "dev_15",
+      "tags": [
+        "credits_mismatch"
+      ],
+      "field_accuracy": 0.9459,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[1].course_code",
+          "predicted": "cs201",
+          "truth": "CS201"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": "ws101",
+          "truth": "WS101"
+        }
+      ]
+    },
+    {
+      "id": "dev_16",
+      "tags": [
+        "reissue_conflict"
+      ],
+      "field_accuracy": 1.0,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": []
+    },
+    {
+      "id": "dev_17",
+      "tags": [
+        "reissue_conflict",
+        "blur"
+      ],
+      "field_accuracy": 0.9512,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[0].grade",
+          "predicted": "cc",
+          "truth": "CC"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": "cc",
+          "truth": "CC"
+        }
+      ]
+    },
+    {
+      "id": "dev_18",
+      "tags": [
+        "cgpa_history_conflict"
+      ],
+      "field_accuracy": 0.9189,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[3].course_title",
+          "predicted": "Engineering Mathematics",
+          "truth": "Engineering Mathematics I"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": "cc",
+          "truth": "CC"
+        },
+        {
+          "key": "courses[6].grade",
+          "predicted": "cc",
+          "truth": "CC"
+        }
+      ]
+    },
+    {
+      "id": "dev_19",
+      "tags": [
+        "cgpa_history_conflict",
+        "low_contrast"
+      ],
+      "field_accuracy": 0.9756,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[2].course_code",
+          "predicted": "cs101",
+          "truth": "CS101"
+        }
+      ]
+    },
+    {
+      "id": "dev_20",
+      "tags": [
+        "duplicate_scan"
+      ],
+      "field_accuracy": 0.9697,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[1].course_title",
+          "predicted": "Engineering Mathematics",
+          "truth": "Engineering Mathematics I"
+        }
+      ]
+    },
+    {
+      "id": "dev_21",
+      "tags": [
+        "duplicate_scan",
+        "noise"
+      ],
+      "field_accuracy": 0.9394,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Sample National Institute of Engineering x]",
+          "truth": "Sample National Institute of Engineering"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": "Engineering Mathematics",
+          "truth": "Engineering Mathematics I"
+        }
+      ]
+    }
+  ]
+}

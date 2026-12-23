@@ -1,0 +1,73 @@
+{
+  "id": "test_05",
+  "image": "test_05.png",
+  "student_id": "S023",
+  "split": "test",
+  "layout": "B",
+  "tags": [
+    "blur",
+    "skew"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "TANMAY MALHOTRA",
+    "enrollment_no": "U21EC182",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 2,
+    "exam_session": "APR 2022",
+    "courses": [
+      {
+        "course_code": "EE201",
+        "course_title": "Electrical Machines",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "PH191",
+        "course_title": "Physics Laboratory",
+        "credits": 1.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": 2.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "MA101",
+        "course_title": "Engineering Mathematics I",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": 2.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 21.0,
+    "sgpa": 8.24,
+    "cgpa": 7.46
+  }
+}

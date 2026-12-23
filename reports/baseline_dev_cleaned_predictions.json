@@ -1,0 +1,1097 @@
+{
+  "dev_01": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Zoya Jain",
+    "enrollment_no": "U24EC119",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": "3",
+    "exam_session": "NOV 2025",
+    "total_credits": "17",
+    "sgpa": "7.88",
+    "cgpa": "7.47",
+    "courses": [
+      {
+        "course_code": "MA-205",
+        "course_title": "Linear Algebra",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-101",
+        "course_title": "Engineering Mathematics I",
+        "credits": "4",
+        "grade": "CD"
+      },
+      {
+        "course_code": "CS-108",
+        "course_title": "Information Systems",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "EE-101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "HSS-102",
+        "course_title": "Environmental Studies",
+        "credits": "2",
+        "grade": "CD"
+      },
+      {
+        "course_code": "ME-191",
+        "course_title": "Engineering Graphics",
+        "credits": "2",
+        "grade": "BC"
+      }
+    ]
+  },
+  "dev_02": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Aarav Mehta",
+    "enrollment_no": "U22MC003",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": "3",
+    "exam_session": "NOV 2023",
+    "total_credits": "19",
+    "sgpa": "8.84",
+    "cgpa": "8.49",
+    "courses": [
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": "3",
+        "grade": "DD"
+      },
+      {
+        "course_code": "Wws101",
+        "course_title": "Workshop Practice",
+        "credits": "2",
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": "2",
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": "3",
+        "grade": "AA"
+      }
+    ]
+  },
+  "dev_03": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Anika Bansal",
+    "enrollment_no": "U21CS580",
+    "programme": "B.Tech. Computer Science",
+    "semester": "1",
+    "exam_session": "NOV 2021",
+    "total_credits": "17",
+    "sgpa": "9.00",
+    "cgpa": "9.00",
+    "courses": [
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": "2",
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA101",
+        "course_title": "Engineering Mathematics I",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": "4",
+        "grade": "BC"
+      },
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": "3",
+        "grade": "AB"
+      }
+    ]
+  },
+  "dev_04": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Anika Ghosh",
+    "enrollment_no": "U24MCO003",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": "1",
+    "exam_session": "NOV 2024",
+    "total_credits": "21",
+    "sgpa": "8.14",
+    "cgpa": "8.14",
+    "courses": [
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": "2",
+        "grade": "BC"
+      },
+      {
+        "course_code": "Cs101",
+        "course_title": "Programming Fundamentals",
+        "credits": "4",
+        "grade": "BC"
+      },
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": "3",
+        "grade": "BC"
+      },
+      {
+        "course_code": "ME201",
+        "course_title": "Thermodynamics",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS202",
+        "course_title": "Computer Organization",
+        "credits": "3",
+        "grade": "BC"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "AA"
+      }
+    ]
+  },
+  "dev_05": {
+    "institute_name": "Sample National Institute of Engineering Xx]",
+    "student_name": "Vivek Gupta",
+    "enrollment_no": "U22MC128",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": "1",
+    "exam_session": "NOV 2022",
+    "total_credits": "23",
+    "sgpa": "8.70",
+    "cgpa": "8.70",
+    "courses": [
+      {
+        "course_code": "CS-302",
+        "course_title": "Database Systems",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA-102",
+        "course_title": "Engineering Mathematics II",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-108",
+        "course_title": "Applied Calculus",
+        "credits": "4",
+        "grade": "AB"
+      },
+      {
+        "course_code": "CH-191",
+        "course_title": "Chemistry Laboratory",
+        "credits": "1",
+        "grade": "cc"
+      },
+      {
+        "course_code": "CS-305",
+        "course_title": "Software Engineering",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "CE-201",
+        "course_title": "Structural Analysis",
+        "credits": "4",
+        "grade": "BC"
+      },
+      {
+        "course_code": "ME-202",
+        "course_title": "Fluid Mechanics",
+        "credits": "4",
+        "grade": "AB"
+      }
+    ]
+  },
+  "dev_06": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Rohan Trivedi",
+    "enrollment_no": "U21C8155",
+    "programme": "B.Tech. Computer Science",
+    "semester": "3",
+    "exam_session": ">: NOV 2022",
+    "total_credits": "15",
+    "sgpa": "9.00",
+    "cgpa": "8.47",
+    "courses": [
+      {
+        "course_code": "MA101",
+        "course_title": "Engineering Mathematics",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS301",
+        "course_title": "Operating Systems",
+        "credits": "4",
+        "grade": "BC"
+      },
+      {
+        "course_code": "PH191",
+        "course_title": "Physics Laboratory",
+        "credits": "1",
+        "grade": "AA"
+      }
+    ]
+  },
+  "dev_07": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Rishi Jain",
+    "enrollment_no": "U23CS020",
+    "programme": "B.Tech. Computer Science",
+    "semester": "2",
+    "exam_session": "APR 2024",
+    "total_credits": "14",
+    "sgpa": "8.14",
+    "cgpa": "7.97",
+    "courses": [
+      {
+        "course_code": "ws101",
+        "course_title": "Workshop Practice",
+        "credits": "2",
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": "2",
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS201",
+        "course_title": "Data Structures",
+        "credits": "4",
+        "grade": "BC"
+      }
+    ]
+  },
+  "dev_08": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "KARAN SHAH",
+    "enrollment_no": "U22EC015",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": "4",
+    "exam_session": "APR 2024",
+    "total_credits": "19",
+    "sgpa": "9.05",
+    "cgpa": "8.35",
+    "courses": [
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": "2",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS304",
+        "course_title": "Design of Algorithms",
+        "credits": "4",
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA108",
+        "course_title": "Applied Calculus",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": "2",
+        "grade": "BB"
+      },
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": "4",
+        "grade": "AB"
+      }
+    ]
+  },
+  "dev_09": {
+    "institute_name": "Sample National Institute of Engineering hx]",
+    "student_name": "Aisha Das",
+    "enrollment_no": "U21EE138",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": "4",
+    "exam_session": "APR 2023",
+    "total_credits": "22",
+    "sgpa": "8.86",
+    "cgpa": "7.91",
+    "courses": [
+      {
+        "course_code": "CS-302",
+        "course_title": "Database Systems",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS-108",
+        "course_title": "Information Systems",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS-304",
+        "course_title": "Design of Algorithms",
+        "credits": "4",
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS-202",
+        "course_title": "Computer Organization",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "EC-202",
+        "course_title": "Signals and Systems",
+        "credits": "4",
+        "grade": "BB"
+      },
+      {
+        "course_code": "PH-191",
+        "course_title": "Physics Laboratory",
+        "credits": "1",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CH-191",
+        "course_title": "Chemistry Laboratory",
+        "credits": "1",
+        "grade": "AB"
+      },
+      {
+        "course_code": "ME-101",
+        "course_title": "Engineering Mechanics",
+        "credits": "3",
+        "grade": "AB"
+      }
+    ]
+  },
+  "dev_10": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Vihaan Thakur",
+    "enrollment_no": "U24EC097",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": null,
+    "exam_session": "APR 2026",
+    "total_credits": "14",
+    "sgpa": null,
+    "cgpa": null,
+    "courses": [
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": "4",
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA204",
+        "course_title": "Probability and Statistics",
+        "credits": "3",
+        "grade": "BC"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": "1",
+        "grade": "AB"
+      }
+    ]
+  },
+  "dev_11": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Anika Malhotra",
+    "enrollment_no": "U23CE065",
+    "programme": "B.Tech. Civil Engineering",
+    "semester": "3",
+    "exam_session": "NOV 2024",
+    "total_credits": "17",
+    "sgpa": "9.00",
+    "cgpa": "8.66",
+    "courses": [
+      {
+        "course_code": "HSS-101",
+        "course_title": "Technical Communication",
+        "credits": "2",
+        "grade": "BB"
+      },
+      {
+        "course_code": "EE-101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "BC"
+      },
+      {
+        "course_code": "MA-102",
+        "course_title": "Engineering Mathematics II",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC-202",
+        "course_title": "Signals and Systems",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-108",
+        "course_title": "Applied Calculus",
+        "credits": "4",
+        "grade": "AB"
+      }
+    ]
+  },
+  "dev_12": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Pooja Sharma",
+    "enrollment_no": "U24EC146",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": "1",
+    "exam_session": "NOV 2024",
+    "total_credits": "28",
+    "sgpa": "8.68",
+    "cgpa": "8.68",
+    "courses": [
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": "4",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CH101",
+        "course_title": "Engineering Chemistry",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA108",
+        "course_title": "Applied Calculus",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS302",
+        "course_title": "Database Systems",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": "3",
+        "grade": "BC"
+      },
+      {
+        "course_code": "EE201",
+        "course_title": "Electrical Machines",
+        "credits": "4",
+        "grade": "BB"
+      }
+    ]
+  },
+  "dev_13": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "ANANYA PATEL",
+    "enrollment_no": "U24EC149",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": "3",
+    "exam_session": "NOV 2025",
+    "total_credits": "17",
+    "sgpa": "7.29",
+    "cgpa": null,
+    "courses": [
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "PH101",
+        "course_title": "Engineering Physics",
+        "credits": "3",
+        "grade": "CD"
+      },
+      {
+        "course_code": "CsS105",
+        "course_title": "Computer Graphics",
+        "credits": "3",
+        "grade": "cc"
+      },
+      {
+        "course_code": "CS304",
+        "course_title": "Design of Algorithms",
+        "credits": "4",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": "1",
+        "grade": "BB"
+      }
+    ]
+  },
+  "dev_14": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "NEEL SHARMA",
+    "enrollment_no": "U22ECO74",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": null,
+    "exam_session": "APR 2024",
+    "total_credits": "23",
+    "sgpa": "7.58",
+    "cgpa": "8.09",
+    "courses": [
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": "3",
+        "grade": "CC"
+      },
+      {
+        "course_code": "CS304",
+        "course_title": "Design of Algorithms",
+        "credits": "4",
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS201",
+        "course_title": "Data Structures",
+        "credits": "4",
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": "2",
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": "4",
+        "grade": "BB"
+      }
+    ]
+  },
+  "dev_15": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "SNEHA PANDYA",
+    "enrollment_no": "U21CE145",
+    "programme": "B.Tech. Civil Engineering",
+    "semester": "1",
+    "exam_session": "NOV 2021",
+    "total_credits": "17",
+    "sgpa": "8.50",
+    "cgpa": "8.50",
+    "courses": [
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": "4",
+        "grade": "AB"
+      },
+      {
+        "course_code": "cs201",
+        "course_title": "Data Structures",
+        "credits": "4",
+        "grade": "BB"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": "1",
+        "grade": "BC"
+      },
+      {
+        "course_code": "ws101",
+        "course_title": "Workshop Practice",
+        "credits": "2",
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": "3",
+        "grade": "BC"
+      }
+    ]
+  },
+  "dev_16": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "DIYA JAIN",
+    "enrollment_no": "U23EE010",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": "2",
+    "exam_session": "APR 2024",
+    "total_credits": "23",
+    "sgpa": "7.96",
+    "cgpa": "7.66",
+    "courses": [
+      {
+        "course_code": "MA102",
+        "course_title": "Engineering Mathematics II",
+        "credits": "4",
+        "grade": "CC"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": "2",
+        "grade": "CC"
+      },
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": "3",
+        "grade": "CC"
+      },
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": "2",
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": "3",
+        "grade": "AA"
+      }
+    ]
+  },
+  "dev_17": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "DIYA JAIN",
+    "enrollment_no": "U23EE010",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": "2",
+    "exam_session": "APR 2024",
+    "total_credits": "23",
+    "sgpa": "8.35",
+    "cgpa": "7.85",
+    "courses": [
+      {
+        "course_code": "MA102",
+        "course_title": "Engineering Mathematics II",
+        "credits": "4",
+        "grade": "cc"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": "3",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": "2",
+        "grade": "cc"
+      },
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": "2",
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": "3",
+        "grade": "AA"
+      }
+    ]
+  },
+  "dev_18": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Yash Mishra",
+    "enrollment_no": "U24EE107",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": "1",
+    "exam_session": "NOV 2024",
+    "total_credits": "21",
+    "sgpa": "6.95",
+    "cgpa": "6.95",
+    "courses": [
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": "2",
+        "grade": "BB"
+      },
+      {
+        "course_code": "ME101",
+        "course_title": "Engineering Mechanics",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS301",
+        "course_title": "Operating Systems",
+        "credits": "4",
+        "grade": "CD"
+      },
+      {
+        "course_code": "MA101",
+        "course_title": "Engineering Mathematics",
+        "credits": "4",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": "3",
+        "grade": "cc"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": "3",
+        "grade": "BC"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": "2",
+        "grade": "cc"
+      }
+    ]
+  },
+  "dev_19": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Yash Mishra",
+    "enrollment_no": "U24EE107",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": "2",
+    "exam_session": "APR 2025",
+    "total_credits": "23",
+    "sgpa": "8.70",
+    "cgpa": "7.56",
+    "courses": [
+      {
+        "course_code": "CS305",
+        "course_title": "Software Engineering",
+        "credits": "3",
+        "grade": "BC"
+      },
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "cs101",
+        "course_title": "Programming Fundamentals",
+        "credits": "4",
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "BC"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": "2",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": "1",
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS302",
+        "course_title": "Database Systems",
+        "credits": "3",
+        "grade": "BB"
+      }
+    ]
+  },
+  "dev_20": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Meera Kapoor",
+    "enrollment_no": "U23CS126",
+    "programme": "B.Tech. Computer Science",
+    "semester": "3",
+    "exam_session": "NOV 2024",
+    "total_credits": "18",
+    "sgpa": "9.44",
+    "cgpa": "8.71",
+    "courses": [
+      {
+        "course_code": "HSS-201",
+        "course_title": "Economics for Engineers",
+        "credits": "2",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA-101",
+        "course_title": "Engineering Mathematics",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-204",
+        "course_title": "Probability and Statistics",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC-203",
+        "course_title": "Analog Circuits",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE-101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS-202",
+        "course_title": "Computer Organization",
+        "credits": "3",
+        "grade": "AB"
+      }
+    ]
+  },
+  "dev_21": {
+    "institute_name": "Sample National Institute of Engineering x]",
+    "student_name": "Meera Kapoor",
+    "enrollment_no": "U23CS126",
+    "programme": "B.Tech. Computer Science",
+    "semester": "3",
+    "exam_session": "NOV 2024",
+    "total_credits": "18",
+    "sgpa": "9.44",
+    "cgpa": "8.71",
+    "courses": [
+      {
+        "course_code": "HSS-201",
+        "course_title": "Economics for Engineers",
+        "credits": "2",
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA-101",
+        "course_title": "Engineering Mathematics",
+        "credits": "4",
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-204",
+        "course_title": "Probability and Statistics",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC-203",
+        "course_title": "Analog Circuits",
+        "credits": "3",
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE-101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": "3",
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS-202",
+        "course_title": "Computer Organization",
+        "credits": "3",
+        "grade": "AB"
+      }
+    ]
+  }
+}

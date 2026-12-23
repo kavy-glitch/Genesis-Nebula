@@ -1,0 +1,55 @@
+{
+  "id": "test_24",
+  "image": "test_24.jpg",
+  "student_id": "S040",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "cgpa_history_conflict",
+    "noise"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "AARAV PANDYA",
+    "enrollment_no": "U24ME152",
+    "programme": "B.Tech. Mechanical Engineering",
+    "semester": 2,
+    "exam_session": "APR 2025",
+    "courses": [
+      {
+        "course_code": "ME201",
+        "course_title": "Thermodynamics",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CH101",
+        "course_title": "Engineering Chemistry",
+        "credits": 3.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS302",
+        "course_title": "Database Systems",
+        "credits": 3.0,
+        "grade": "CC"
+      }
+    ],
+    "total_credits": 16.0,
+    "sgpa": 7.5,
+    "cgpa": 6.65
+  }
+}

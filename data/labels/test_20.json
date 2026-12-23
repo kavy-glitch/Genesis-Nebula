@@ -1,0 +1,60 @@
+{
+  "id": "test_20",
+  "image": "test_20.png",
+  "student_id": "S038",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "credits_mismatch"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Neel Sharma",
+    "enrollment_no": "U22CS158",
+    "programme": "B.Tech. Computer Science",
+    "semester": 3,
+    "exam_session": "NOV 2023",
+    "courses": [
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": 4.0,
+        "grade": "DD"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS305",
+        "course_title": "Software Engineering",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "HSS201",
+        "course_title": "Economics for Engineers",
+        "credits": 2.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CS301",
+        "course_title": "Operating Systems",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA204",
+        "course_title": "Probability and Statistics",
+        "credits": 3.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 16.0,
+    "sgpa": 7.21,
+    "cgpa": 7.0
+  }
+}

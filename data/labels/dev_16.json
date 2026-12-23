@@ -1,0 +1,72 @@
+{
+  "id": "dev_16",
+  "image": "dev_16.png",
+  "student_id": "S016",
+  "split": "dev",
+  "layout": "A",
+  "tags": [
+    "reissue_conflict"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "DIYA JAIN",
+    "enrollment_no": "U23EE010",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": 2,
+    "exam_session": "APR 2024",
+    "courses": [
+      {
+        "course_code": "MA102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "CC"
+      },
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": 3.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 23.0,
+    "sgpa": 7.96,
+    "cgpa": 7.66
+  }
+}

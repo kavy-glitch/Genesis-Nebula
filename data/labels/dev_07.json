@@ -1,0 +1,54 @@
+{
+  "id": "dev_07",
+  "image": "dev_07.png",
+  "student_id": "S007",
+  "split": "dev",
+  "layout": "B",
+  "tags": [
+    "low_contrast"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Rishi Jain",
+    "enrollment_no": "U23CS020",
+    "programme": "B.Tech. Computer Science",
+    "semester": 2,
+    "exam_session": "APR 2024",
+    "courses": [
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": 2.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS201",
+        "course_title": "Data Structures",
+        "credits": 4.0,
+        "grade": "BC"
+      }
+    ],
+    "total_credits": 14.0,
+    "sgpa": 8.14,
+    "cgpa": 7.97
+  }
+}

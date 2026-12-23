@@ -1,0 +1,60 @@
+{
+  "id": "dev_08",
+  "image": "dev_08.png",
+  "student_id": "S008",
+  "split": "dev",
+  "layout": "A",
+  "tags": [
+    "low_res"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Example Institute of Technology",
+    "student_name": "KARAN SHAH",
+    "enrollment_no": "U22EC015",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 4,
+    "exam_session": "APR 2024",
+    "courses": [
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": 2.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS304",
+        "course_title": "Design of Algorithms",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA108",
+        "course_title": "Applied Calculus",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": 2.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": 4.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 19.0,
+    "sgpa": 9.05,
+    "cgpa": 8.35
+  }
+}

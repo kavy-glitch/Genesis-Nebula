@@ -1,0 +1,67 @@
+{
+  "id": "test_08",
+  "image": "test_08.jpg",
+  "student_id": "S026",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "noise",
+    "low_contrast"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Rishi Pandya",
+    "enrollment_no": "U21CS194",
+    "programme": "B.Tech. Computer Science",
+    "semester": 2,
+    "exam_session": "APR 2022",
+    "courses": [
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "PH191",
+        "course_title": "Physics Laboratory",
+        "credits": 1.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "HSS102",
+        "course_title": "Environmental Studies",
+        "credits": 2.0,
+        "grade": "CD"
+      }
+    ],
+    "total_credits": 19.0,
+    "sgpa": 8.68,
+    "cgpa": 8.44
+  }
+}

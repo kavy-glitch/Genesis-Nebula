@@ -1,0 +1,66 @@
+{
+  "id": "test_01",
+  "image": "test_01.png",
+  "student_id": "S019",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "clean"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Siddharth Mishra",
+    "enrollment_no": "U23EC111",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 1,
+    "exam_session": "NOV 2023",
+    "courses": [
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "CD"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS305",
+        "course_title": "Software Engineering",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CS202",
+        "course_title": "Computer Organization",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "ME201",
+        "course_title": "Thermodynamics",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "HSS201",
+        "course_title": "Economics for Engineers",
+        "credits": 2.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 20.0,
+    "sgpa": 7.8,
+    "cgpa": 7.8
+  }
+}

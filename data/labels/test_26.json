@@ -1,0 +1,61 @@
+{
+  "id": "test_26",
+  "image": "test_26.png",
+  "student_id": "S041",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "duplicate_scan",
+    "blur"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Saanvi Bansal",
+    "enrollment_no": "U21EE185",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": 4,
+    "exam_session": "APR 2023",
+    "courses": [
+      {
+        "course_code": "HSS-201",
+        "course_title": "Economics for Engineers",
+        "credits": 2.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "ME-201",
+        "course_title": "Thermodynamics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS-105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "MA-203",
+        "course_title": "Discrete Mathematics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-101",
+        "course_title": "Engineering Mathematics I",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "WS-101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 17.0,
+    "sgpa": 8.76,
+    "cgpa": 7.86
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "test_10",
+  "image": "test_10.png",
+  "student_id": "S028",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "low_res"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Isha Mehta",
+    "enrollment_no": "U24EC060",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 4,
+    "exam_session": "APR 2026",
+    "courses": [
+      {
+        "course_code": "MA108",
+        "course_title": "Applied Calculus",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA204",
+        "course_title": "Probability and Statistics",
+        "credits": 3.0,
+        "grade": "CD"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": 4.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 19.0,
+    "sgpa": 7.89,
+    "cgpa": 8.11
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "dev_01",
+  "image": "dev_01.png",
+  "student_id": "S001",
+  "split": "dev",
+  "layout": "A",
+  "tags": [
+    "clean"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Zoya Jain",
+    "enrollment_no": "U24EC119",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 3,
+    "exam_session": "NOV 2025",
+    "courses": [
+      {
+        "course_code": "MA-205",
+        "course_title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA-101",
+        "course_title": "Engineering Mathematics I",
+        "credits": 4.0,
+        "grade": "CD"
+      },
+      {
+        "course_code": "CS-108",
+        "course_title": "Information Systems",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EE-101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "HSS-102",
+        "course_title": "Environmental Studies",
+        "credits": 2.0,
+        "grade": "CD"
+      },
+      {
+        "course_code": "ME-191",
+        "course_title": "Engineering Graphics",
+        "credits": 2.0,
+        "grade": "BC"
+      }
+    ],
+    "total_credits": 17.0,
+    "sgpa": 7.88,
+    "cgpa": 7.47
+  }
+}

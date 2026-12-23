@@ -1,0 +1,54 @@
+{
+  "id": "test_04",
+  "image": "test_04.png",
+  "student_id": "S022",
+  "split": "test",
+  "layout": "A",
+  "tags": [
+    "blur"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Sahil Malhotra",
+    "enrollment_no": "U21ME013",
+    "programme": "B.Tech. Mechanical Engineering",
+    "semester": 4,
+    "exam_session": "APR 2023",
+    "courses": [
+      {
+        "course_code": "CS-305",
+        "course_title": "Software Engineering",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "ME-202",
+        "course_title": "Fluid Mechanics",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "MA-102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EE-101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS-202",
+        "course_title": "Computer Organization",
+        "credits": 3.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 17.0,
+    "sgpa": 8.59,
+    "cgpa": 8.13
+  }
+}

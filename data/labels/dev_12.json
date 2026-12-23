@@ -1,0 +1,72 @@
+{
+  "id": "dev_12",
+  "image": "dev_12.png",
+  "student_id": "S012",
+  "split": "dev",
+  "layout": "A",
+  "tags": [
+    "rotated_90"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Demo University of Technology",
+    "student_name": "Pooja Sharma",
+    "enrollment_no": "U24EC146",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 1,
+    "exam_session": "NOV 2024",
+    "courses": [
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CH101",
+        "course_title": "Engineering Chemistry",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA108",
+        "course_title": "Applied Calculus",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS302",
+        "course_title": "Database Systems",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "EE201",
+        "course_title": "Electrical Machines",
+        "credits": 4.0,
+        "grade": "BB"
+      }
+    ],
+    "total_credits": 28.0,
+    "sgpa": 8.68,
+    "cgpa": 8.68
+  }
+}

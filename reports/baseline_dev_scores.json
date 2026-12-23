@@ -1,0 +1,2098 @@
+{
+  "baseline": {
+    "engine": "Tesseract 5.3.4",
+    "psm": 6,
+    "cleaning": "none",
+    "validation": "none",
+    "accepts": "every value"
+  },
+  "split": "dev",
+  "summary": {
+    "samples": 21,
+    "fields": 737,
+    "field_accuracy": 0.5278,
+    "card_exact_match": 0.0,
+    "auto_accept_rate": 1.0,
+    "review_rate": 0.0,
+    "silent_errors": 348,
+    "silent_error_rate": 0.4722,
+    "missing_rows": 68,
+    "spurious_rows": 0,
+    "by_group": {
+      "header": 0.7063,
+      "summary": 0.7619,
+      "course": 0.4599
+    },
+    "by_field": {
+      "cgpa": 0.8095,
+      "course_code": 0.4015,
+      "course_title": 0.4745,
+      "credits": 0.5036,
+      "enrollment_no": 0.6667,
+      "exam_session": 0.7619,
+      "grade": 0.4599,
+      "institute_name": 0.381,
+      "programme": 0.8571,
+      "semester": 0.7619,
+      "sgpa": 0.6667,
+      "student_name": 0.8095,
+      "total_credits": 0.8095
+    },
+    "by_tag": {
+      "blur": {
+        "samples": 2,
+        "field_accuracy": 0.1026
+      },
+      "cgpa_history_conflict": {
+        "samples": 2,
+        "field_accuracy": 0.7821
+      },
+      "clean": {
+        "samples": 2,
+        "field_accuracy": 0.6143
+      },
+      "confusable_chars": {
+        "samples": 1,
+        "field_accuracy": 0.3103
+      },
+      "credits_mismatch": {
+        "samples": 1,
+        "field_accuracy": 0.9189
+      },
+      "duplicate_scan": {
+        "samples": 2,
+        "field_accuracy": 0.5455
+      },
+      "low_contrast": {
+        "samples": 2,
+        "field_accuracy": 0.8286
+      },
+      "low_res": {
+        "samples": 1,
+        "field_accuracy": 0.9697
+      },
+      "noise": {
+        "samples": 2,
+        "field_accuracy": 0.1452
+      },
+      "obscured_field": {
+        "samples": 1,
+        "field_accuracy": 0.8182
+      },
+      "pen_marks": {
+        "samples": 1,
+        "field_accuracy": 0.7931
+      },
+      "photo": {
+        "samples": 1,
+        "field_accuracy": 0.7805
+      },
+      "reissue_conflict": {
+        "samples": 2,
+        "field_accuracy": 0.1463
+      },
+      "rotated_90": {
+        "samples": 1,
+        "field_accuracy": 0.0
+      },
+      "sgpa_mismatch": {
+        "samples": 1,
+        "field_accuracy": 0.2162
+      },
+      "skew": {
+        "samples": 1,
+        "field_accuracy": 0.8378
+      },
+      "stamp": {
+        "samples": 1,
+        "field_accuracy": 0.1724
+      }
+    },
+    "by_layout": {
+      "A": {
+        "samples": 10,
+        "field_accuracy": 0.24
+      },
+      "B": {
+        "samples": 11,
+        "field_accuracy": 0.7881
+      }
+    }
+  },
+  "samples": [
+    {
+      "id": "dev_01",
+      "tags": [
+        "clean"
+      ],
+      "field_accuracy": 0.2727,
+      "missing_rows": 6,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "MA-205"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Linear Algebra"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "MA-101"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Engineering Mathematics I"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "CD"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "CS-108"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Information Systems"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "EE-101"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Basic Electrical Engineering"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "HSS-102"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Environmental Studies"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "CD"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": null,
+          "truth": "ME-191"
+        },
+        {
+          "key": "courses[5].course_title",
+          "predicted": null,
+          "truth": "Engineering Graphics"
+        },
+        {
+          "key": "courses[5].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[5].grade",
+          "predicted": null,
+          "truth": "BC"
+        }
+      ]
+    },
+    {
+      "id": "dev_02",
+      "tags": [
+        "clean"
+      ],
+      "field_accuracy": 0.9189,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Demo University of Technology Xx",
+          "truth": "Demo University of Technology"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": "ws101",
+          "truth": "WS101"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": "cs105",
+          "truth": "CS105"
+        }
+      ]
+    },
+    {
+      "id": "dev_03",
+      "tags": [
+        "confusable_chars"
+      ],
+      "field_accuracy": 0.3103,
+      "missing_rows": 5,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "HSS102"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Environmental Studies"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "MA101"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Engineering Mathematics I"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "EC202"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Signals and Systems"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "CS101"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Programming Fundamentals"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "BC"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "ME101"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Engineering Mechanics"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "AB"
+        }
+      ]
+    },
+    {
+      "id": "dev_04",
+      "tags": [
+        "blur"
+      ],
+      "field_accuracy": 0.1351,
+      "missing_rows": 7,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "enrollment_no",
+          "predicted": null,
+          "truth": "U24MC003"
+        },
+        {
+          "key": "exam_session",
+          "predicted": "\u00bb NOV 2024",
+          "truth": "NOV 2024"
+        },
+        {
+          "key": "sgpa",
+          "predicted": null,
+          "truth": "8.14"
+        },
+        {
+          "key": "cgpa",
+          "predicted": null,
+          "truth": "8.14"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "ME191"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Engineering Graphics"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "BC"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "CS101"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Programming Fundamentals"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "BC"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "ME101"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Engineering Mechanics"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "MA301"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Numerical Methods"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "BC"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "ME201"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Thermodynamics"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": null,
+          "truth": "CS202"
+        },
+        {
+          "key": "courses[5].course_title",
+          "predicted": null,
+          "truth": "Computer Organization"
+        },
+        {
+          "key": "courses[5].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[5].grade",
+          "predicted": null,
+          "truth": "BC"
+        },
+        {
+          "key": "courses[6].course_code",
+          "predicted": null,
+          "truth": "EE101"
+        },
+        {
+          "key": "courses[6].course_title",
+          "predicted": null,
+          "truth": "Basic Electrical Engineering"
+        },
+        {
+          "key": "courses[6].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[6].grade",
+          "predicted": null,
+          "truth": "AA"
+        }
+      ]
+    },
+    {
+      "id": "dev_05",
+      "tags": [
+        "skew"
+      ],
+      "field_accuracy": 0.8378,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Sample National Institute of Engineering xX",
+          "truth": "Sample National Institute of Engineering"
+        },
+        {
+          "key": "enrollment_no",
+          "predicted": "Uu22MC128",
+          "truth": "U22MC128"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": "cs-302",
+          "truth": "CS-302"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": "Engineering Mathematics ii}",
+          "truth": "Engineering Mathematics II"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": "EE",
+          "truth": "CC"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": "cs-305",
+          "truth": "CS-305"
+        }
+      ]
+    },
+    {
+      "id": "dev_06",
+      "tags": [
+        "noise"
+      ],
+      "field_accuracy": 0.1379,
+      "missing_rows": 4,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "@) Demo University of Technology",
+          "truth": "Demo University of Technology"
+        },
+        {
+          "key": "student_name",
+          "predicted": "\u00bb Rohan Trivedi: -",
+          "truth": "Rohan Trivedi"
+        },
+        {
+          "key": "enrollment_no",
+          "predicted": null,
+          "truth": "U21CS155"
+        },
+        {
+          "key": "programme",
+          "predicted": "2 . B.Tech. Computer Science S",
+          "truth": "B.Tech. Computer Science"
+        },
+        {
+          "key": "semester",
+          "predicted": null,
+          "truth": "3"
+        },
+        {
+          "key": "exam_session",
+          "predicted": "+ NOV 2022 ve ee",
+          "truth": "NOV 2022"
+        },
+        {
+          "key": "total_credits",
+          "predicted": null,
+          "truth": "15.0"
+        },
+        {
+          "key": "sgpa",
+          "predicted": "9005",
+          "truth": "9.0"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": "MATO1",
+          "truth": "MA101"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "MA205"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Linear Algebra"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "ME101"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Engineering Mechanics"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "CS301"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Operating Systems"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "BC"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "PH191"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Physics Laboratory"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "1.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "AA"
+        }
+      ]
+    },
+    {
+      "id": "dev_07",
+      "tags": [
+        "low_contrast"
+      ],
+      "field_accuracy": 0.931,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Demo University of Technology XI",
+          "truth": "Demo University of Technology"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": "ws101",
+          "truth": "WS101"
+        }
+      ]
+    },
+    {
+      "id": "dev_08",
+      "tags": [
+        "low_res"
+      ],
+      "field_accuracy": 0.9697,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[2].course_code",
+          "predicted": "cs304",
+          "truth": "CS304"
+        }
+      ]
+    },
+    {
+      "id": "dev_09",
+      "tags": [
+        "photo"
+      ],
+      "field_accuracy": 0.7805,
+      "missing_rows": 2,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Sample National Institute of Engineering Xx]",
+          "truth": "Sample National Institute of Engineering"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "CS-302"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Database Systems"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "CS-108"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Information Systems"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "AB"
+        }
+      ]
+    },
+    {
+      "id": "dev_10",
+      "tags": [
+        "stamp"
+      ],
+      "field_accuracy": 0.1724,
+      "missing_rows": 5,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "enrollment_no",
+          "predicted": "U2Z4EC097",
+          "truth": "U24EC097"
+        },
+        {
+          "key": "semester",
+          "predicted": "14",
+          "truth": "4"
+        },
+        {
+          "key": "sgpa",
+          "predicted": "07",
+          "truth": "8.07"
+        },
+        {
+          "key": "cgpa",
+          "predicted": ".",
+          "truth": "8.42"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "CE201"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Structural Analysis"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "BB"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "CS105"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Computer Graphics"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "EE101"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Basic Electrical Engineering"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "BB"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "MA204"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Probability and Statistics"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "BC"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "CH191"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Chemistry Laboratory"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "1.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "AB"
+        }
+      ]
+    },
+    {
+      "id": "dev_11",
+      "tags": [
+        "pen_marks"
+      ],
+      "field_accuracy": 0.7931,
+      "missing_rows": 1,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Sample National Institute of Engineering Xx",
+          "truth": "Sample National Institute of Engineering"
+        },
+        {
+          "key": "sgpa",
+          "predicted": null,
+          "truth": "9.0"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "MA-102"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Engineering Mathematics II"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AA"
+        }
+      ]
+    },
+    {
+      "id": "dev_12",
+      "tags": [
+        "rotated_90"
+      ],
+      "field_accuracy": 0.0,
+      "missing_rows": 8,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "PEPE z",
+          "truth": "Demo University of Technology"
+        },
+        {
+          "key": "student_name",
+          "predicted": null,
+          "truth": "Pooja Sharma"
+        },
+        {
+          "key": "enrollment_no",
+          "predicted": null,
+          "truth": "U24EC146"
+        },
+        {
+          "key": "programme",
+          "predicted": null,
+          "truth": "B.Tech. Electronics and Communication"
+        },
+        {
+          "key": "semester",
+          "predicted": null,
+          "truth": "1"
+        },
+        {
+          "key": "exam_session",
+          "predicted": null,
+          "truth": "NOV 2024"
+        },
+        {
+          "key": "total_credits",
+          "predicted": null,
+          "truth": "28.0"
+        },
+        {
+          "key": "sgpa",
+          "predicted": null,
+          "truth": "8.68"
+        },
+        {
+          "key": "cgpa",
+          "predicted": null,
+          "truth": "8.68"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "CS101"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Programming Fundamentals"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "BB"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "MA301"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Numerical Methods"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "CE201"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Structural Analysis"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "CH101"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Engineering Chemistry"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "MA108"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Applied Calculus"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": null,
+          "truth": "CS302"
+        },
+        {
+          "key": "courses[5].course_title",
+          "predicted": null,
+          "truth": "Database Systems"
+        },
+        {
+          "key": "courses[5].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[5].grade",
+          "predicted": null,
+          "truth": "BB"
+        },
+        {
+          "key": "courses[6].course_code",
+          "predicted": null,
+          "truth": "CS105"
+        },
+        {
+          "key": "courses[6].course_title",
+          "predicted": null,
+          "truth": "Computer Graphics"
+        },
+        {
+          "key": "courses[6].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[6].grade",
+          "predicted": null,
+          "truth": "BC"
+        },
+        {
+          "key": "courses[7].course_code",
+          "predicted": null,
+          "truth": "EE201"
+        },
+        {
+          "key": "courses[7].course_title",
+          "predicted": null,
+          "truth": "Electrical Machines"
+        },
+        {
+          "key": "courses[7].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[7].grade",
+          "predicted": null,
+          "truth": "BB"
+        }
+      ]
+    },
+    {
+      "id": "dev_13",
+      "tags": [
+        "obscured_field"
+      ],
+      "field_accuracy": 0.8182,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Example Institute of Technology Xx",
+          "truth": "Example Institute of Technology"
+        },
+        {
+          "key": "cgpa",
+          "predicted": null,
+          "truth": "7.37"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": "cD",
+          "truth": "CD"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": "cs105",
+          "truth": "CS105"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": "cc",
+          "truth": "CC"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": "Cs304",
+          "truth": "CS304"
+        }
+      ]
+    },
+    {
+      "id": "dev_14",
+      "tags": [
+        "sgpa_mismatch"
+      ],
+      "field_accuracy": 0.2162,
+      "missing_rows": 7,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "semester",
+          "predicted": "14",
+          "truth": "4"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "MA203"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Discrete Mathematics"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "CC"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "CS304"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Design of Algorithms"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "BB"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "CS201"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Data Structures"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "HSS101"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Technical Communication"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "EC201"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Digital Electronics"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": null,
+          "truth": "EC203"
+        },
+        {
+          "key": "courses[5].course_title",
+          "predicted": null,
+          "truth": "Analog Circuits"
+        },
+        {
+          "key": "courses[5].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[5].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[6].course_code",
+          "predicted": null,
+          "truth": "CE201"
+        },
+        {
+          "key": "courses[6].course_title",
+          "predicted": null,
+          "truth": "Structural Analysis"
+        },
+        {
+          "key": "courses[6].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[6].grade",
+          "predicted": null,
+          "truth": "BB"
+        }
+      ]
+    },
+    {
+      "id": "dev_15",
+      "tags": [
+        "credits_mismatch"
+      ],
+      "field_accuracy": 0.9189,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Example Institute of Technology Xx",
+          "truth": "Example Institute of Technology"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": "ws101",
+          "truth": "WS101"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": "Cs303",
+          "truth": "CS303"
+        }
+      ]
+    },
+    {
+      "id": "dev_16",
+      "tags": [
+        "reissue_conflict"
+      ],
+      "field_accuracy": 0.2195,
+      "missing_rows": 8,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "MA102"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Engineering Mathematics II"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "CC"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "CS105"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Computer Graphics"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "BB"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "MA205"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Linear Algebra"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "WS101"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Workshop Practice"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "CC"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "EC203"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Analog Circuits"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "CC"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": null,
+          "truth": "ME191"
+        },
+        {
+          "key": "courses[5].course_title",
+          "predicted": null,
+          "truth": "Engineering Graphics"
+        },
+        {
+          "key": "courses[5].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[5].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[6].course_code",
+          "predicted": null,
+          "truth": "EE101"
+        },
+        {
+          "key": "courses[6].course_title",
+          "predicted": null,
+          "truth": "Basic Electrical Engineering"
+        },
+        {
+          "key": "courses[6].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[6].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[7].course_code",
+          "predicted": null,
+          "truth": "MA203"
+        },
+        {
+          "key": "courses[7].course_title",
+          "predicted": null,
+          "truth": "Discrete Mathematics"
+        },
+        {
+          "key": "courses[7].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[7].grade",
+          "predicted": null,
+          "truth": "AA"
+        }
+      ]
+    },
+    {
+      "id": "dev_17",
+      "tags": [
+        "reissue_conflict",
+        "blur"
+      ],
+      "field_accuracy": 0.0732,
+      "missing_rows": 8,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "student_name",
+          "predicted": "\u00bb DIVA JAIN",
+          "truth": "DIYA JAIN"
+        },
+        {
+          "key": "enrollment_no",
+          "predicted": null,
+          "truth": "U23EE010"
+        },
+        {
+          "key": "programme",
+          "predicted": "B.Tech. Blectrical Engineering",
+          "truth": "B.Tech. Electrical Engineering"
+        },
+        {
+          "key": "exam_session",
+          "predicted": ". APR 2024",
+          "truth": "APR 2024"
+        },
+        {
+          "key": "total_credits",
+          "predicted": null,
+          "truth": "23.0"
+        },
+        {
+          "key": "sgpa",
+          "predicted": ".",
+          "truth": "8.35"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "MA102"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Engineering Mathematics II"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "CC"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "CS105"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Computer Graphics"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "BB"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "MA205"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Linear Algebra"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "WS101"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Workshop Practice"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "CC"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "EC203"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Analog Circuits"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": null,
+          "truth": "ME191"
+        },
+        {
+          "key": "courses[5].course_title",
+          "predicted": null,
+          "truth": "Engineering Graphics"
+        },
+        {
+          "key": "courses[5].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[5].grade",
+          "predicted": null,
+          "truth": "AB"
+        },
+        {
+          "key": "courses[6].course_code",
+          "predicted": null,
+          "truth": "EE101"
+        },
+        {
+          "key": "courses[6].course_title",
+          "predicted": null,
+          "truth": "Basic Electrical Engineering"
+        },
+        {
+          "key": "courses[6].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[6].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[7].course_code",
+          "predicted": null,
+          "truth": "MA203"
+        },
+        {
+          "key": "courses[7].course_title",
+          "predicted": null,
+          "truth": "Discrete Mathematics"
+        },
+        {
+          "key": "courses[7].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[7].grade",
+          "predicted": null,
+          "truth": "AA"
+        }
+      ]
+    },
+    {
+      "id": "dev_18",
+      "tags": [
+        "cgpa_history_conflict"
+      ],
+      "field_accuracy": 0.8108,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Demo University of Technology Xx",
+          "truth": "Demo University of Technology"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": "Ccs301",
+          "truth": "CS301"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": "cD",
+          "truth": "CD"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": "Engineering Mathematics",
+          "truth": "Engineering Mathematics I"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": "cc",
+          "truth": "CC"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": "Cs303",
+          "truth": "CS303"
+        },
+        {
+          "key": "courses[6].grade",
+          "predicted": "cc",
+          "truth": "CC"
+        }
+      ]
+    },
+    {
+      "id": "dev_19",
+      "tags": [
+        "cgpa_history_conflict",
+        "low_contrast"
+      ],
+      "field_accuracy": 0.7561,
+      "missing_rows": 2,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Demo University of Technology XI",
+          "truth": "Demo University of Technology"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": "cs101",
+          "truth": "CS101"
+        },
+        {
+          "key": "courses[3].course_code",
+          "predicted": null,
+          "truth": "MA205"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": null,
+          "truth": "Linear Algebra"
+        },
+        {
+          "key": "courses[3].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[3].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[7].course_code",
+          "predicted": null,
+          "truth": "CS302"
+        },
+        {
+          "key": "courses[7].course_title",
+          "predicted": null,
+          "truth": "Database Systems"
+        },
+        {
+          "key": "courses[7].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[7].grade",
+          "predicted": null,
+          "truth": "BB"
+        }
+      ]
+    },
+    {
+      "id": "dev_20",
+      "tags": [
+        "duplicate_scan"
+      ],
+      "field_accuracy": 0.9394,
+      "missing_rows": 0,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Sample National Institute of Engineering Xx",
+          "truth": "Sample National Institute of Engineering"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": "Engineering Mathematics",
+          "truth": "Engineering Mathematics I"
+        }
+      ]
+    },
+    {
+      "id": "dev_21",
+      "tags": [
+        "duplicate_scan",
+        "noise"
+      ],
+      "field_accuracy": 0.1515,
+      "missing_rows": 5,
+      "spurious_rows": 0,
+      "wrong_fields": [
+        {
+          "key": "institute_name",
+          "predicted": "Sample National Institute of Engineering <",
+          "truth": "Sample National Institute of Engineering"
+        },
+        {
+          "key": "student_name",
+          "predicted": "Meera\u2019Kapoor",
+          "truth": "Meera Kapoor"
+        },
+        {
+          "key": "enrollment_no",
+          "predicted": null,
+          "truth": "U23CS126"
+        },
+        {
+          "key": "semester",
+          "predicted": null,
+          "truth": "3"
+        },
+        {
+          "key": "exam_session",
+          "predicted": "NOV:2024",
+          "truth": "NOV 2024"
+        },
+        {
+          "key": "total_credits",
+          "predicted": ".",
+          "truth": "18.0"
+        },
+        {
+          "key": "sgpa",
+          "predicted": "9.44.",
+          "truth": "9.44"
+        },
+        {
+          "key": "courses[0].course_code",
+          "predicted": null,
+          "truth": "HSS-201"
+        },
+        {
+          "key": "courses[0].course_title",
+          "predicted": null,
+          "truth": "Economics for Engineers"
+        },
+        {
+          "key": "courses[0].credits",
+          "predicted": null,
+          "truth": "2.0"
+        },
+        {
+          "key": "courses[0].grade",
+          "predicted": null,
+          "truth": "BB"
+        },
+        {
+          "key": "courses[1].course_code",
+          "predicted": null,
+          "truth": "MA-101"
+        },
+        {
+          "key": "courses[1].course_title",
+          "predicted": null,
+          "truth": "Engineering Mathematics I"
+        },
+        {
+          "key": "courses[1].credits",
+          "predicted": null,
+          "truth": "4.0"
+        },
+        {
+          "key": "courses[1].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[2].course_code",
+          "predicted": null,
+          "truth": "MA-204"
+        },
+        {
+          "key": "courses[2].course_title",
+          "predicted": null,
+          "truth": "Probability and Statistics"
+        },
+        {
+          "key": "courses[2].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[2].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[3].course_title",
+          "predicted": "Analog Circuits :",
+          "truth": "Analog Circuits"
+        },
+        {
+          "key": "courses[4].course_code",
+          "predicted": null,
+          "truth": "EE-101"
+        },
+        {
+          "key": "courses[4].course_title",
+          "predicted": null,
+          "truth": "Basic Electrical Engineering"
+        },
+        {
+          "key": "courses[4].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[4].grade",
+          "predicted": null,
+          "truth": "AA"
+        },
+        {
+          "key": "courses[5].course_code",
+          "predicted": null,
+          "truth": "CS-202"
+        },
+        {
+          "key": "courses[5].course_title",
+          "predicted": null,
+          "truth": "Computer Organization"
+        },
+        {
+          "key": "courses[5].credits",
+          "predicted": null,
+          "truth": "3.0"
+        },
+        {
+          "key": "courses[5].grade",
+          "predicted": null,
+          "truth": "AB"
+        }
+      ]
+    }
+  ]
+}

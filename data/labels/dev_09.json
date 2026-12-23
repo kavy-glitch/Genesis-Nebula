@@ -1,0 +1,72 @@
+{
+  "id": "dev_09",
+  "image": "dev_09.jpg",
+  "student_id": "S009",
+  "split": "dev",
+  "layout": "B",
+  "tags": [
+    "photo"
+  ],
+  "obscured_fields": [],
+  "record": {
+    "institute_name": "Sample National Institute of Engineering",
+    "student_name": "Aisha Das",
+    "enrollment_no": "U21EE138",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": 4,
+    "exam_session": "APR 2023",
+    "courses": [
+      {
+        "course_code": "CS-302",
+        "course_title": "Database Systems",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS-108",
+        "course_title": "Information Systems",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS-304",
+        "course_title": "Design of Algorithms",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS-202",
+        "course_title": "Computer Organization",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "EC-202",
+        "course_title": "Signals and Systems",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "PH-191",
+        "course_title": "Physics Laboratory",
+        "credits": 1.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CH-191",
+        "course_title": "Chemistry Laboratory",
+        "credits": 1.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "ME-101",
+        "course_title": "Engineering Mechanics",
+        "credits": 3.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 22.0,
+    "sgpa": 8.86,
+    "cgpa": 7.91
+  }
+}
