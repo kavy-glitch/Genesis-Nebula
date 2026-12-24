@@ -1,0 +1,106 @@
+{
+  "split": "dev",
+  "cards": 21,
+  "fields": 737,
+  "stage2_accuracy": 0.9837,
+  "stage3_accuracy": 0.9946,
+  "fixed": 8,
+  "broken": 0,
+  "still_wrong": 4,
+  "wrong_after_stage3_flagged": 4,
+  "wrong_after_stage3_unflagged": 0,
+  "right_fields_flagged_unnecessarily": 6,
+  "status": {
+    "ok": {
+      "fields": 701,
+      "right": 701
+    },
+    "normalized": {
+      "fields": 16,
+      "right": 16
+    },
+    "resolved_by_rules": {
+      "fields": 10,
+      "right": 10
+    },
+    "ambiguous": {
+      "fields": 7,
+      "right": 6
+    },
+    "invalid": {
+      "fields": 2,
+      "right": 0
+    },
+    "missing": {
+      "fields": 1,
+      "right": 0
+    }
+  },
+  "cards_with_a_typed_record": 13,
+  "skipped_rules": {
+    "no_duplicate_courses": 2,
+    "sgpa_matches_courses": 1
+  },
+  "conflicts": {
+    "by_tag": {
+      "sgpa_mismatch": {
+        "seeded": 1,
+        "flagged": 1,
+        "rule": "sgpa_matches_courses"
+      },
+      "credits_mismatch": {
+        "seeded": 1,
+        "flagged": 1,
+        "rule": "total_credits_match_courses"
+      },
+      "reissue_conflict": {
+        "seeded": 1,
+        "flagged": 1,
+        "rule": "same_semester_agrees"
+      },
+      "cgpa_history_conflict": {
+        "seeded": 1,
+        "flagged": 1,
+        "rule": "cgpa_follows_history"
+      },
+      "duplicate_scan": {
+        "seeded": 1,
+        "wrongly_flagged": 0,
+        "rule": "none expected"
+      }
+    },
+    "false_alarms": 0,
+    "false_alarm_causes": {},
+    "false_alarm_list": []
+  },
+  "wrong_fields_left": [
+    {
+      "card": "dev_10",
+      "key": "sgpa",
+      "read": "807",
+      "truth": "8.07",
+      "status": "invalid"
+    },
+    {
+      "card": "dev_10",
+      "key": "cgpa",
+      "read": "8",
+      "truth": "8.42",
+      "status": "invalid"
+    },
+    {
+      "card": "dev_13",
+      "key": "cgpa",
+      "read": null,
+      "truth": "7.37",
+      "status": "missing"
+    },
+    {
+      "card": "dev_17",
+      "key": "programme",
+      "read": "B.Tech. Electrical Engincering",
+      "truth": "B.Tech. Electrical Engineering",
+      "status": "ambiguous"
+    }
+  ]
+}

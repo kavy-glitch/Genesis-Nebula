@@ -1,0 +1,7707 @@
+{
+  "dev_01": {
+    "fields": {
+      "institute_name": {
+        "value": "Sample National Institute of Engineering",
+        "status": "ok",
+        "stage2_value": "Sample National Institute of Engineering",
+        "readings": [
+          "Sample National Institute of Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Zoya Jain",
+        "status": "ok",
+        "stage2_value": "Zoya Jain",
+        "readings": [
+          "Zoya Jain"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U24EC119",
+        "status": "ok",
+        "stage2_value": "U24EC119",
+        "readings": [
+          "U24EC119"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electronics and Communication",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electronics and Communication",
+        "readings": [
+          "B.Tech. Electronics and Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2025",
+        "status": "ok",
+        "stage2_value": "NOV 2025",
+        "readings": [
+          "NOV 2025"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "17",
+        "status": "ok",
+        "stage2_value": "17",
+        "readings": [
+          "17"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "7.88",
+        "status": "ok",
+        "stage2_value": "7.88",
+        "readings": [
+          "7.88"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "7.47",
+        "status": "ok",
+        "stage2_value": "7.47",
+        "readings": [
+          "7.47"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "MA-205",
+        "status": "ok",
+        "stage2_value": "MA-205",
+        "readings": [
+          "MA-205"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Linear Algebra",
+        "status": "ok",
+        "stage2_value": "Linear Algebra",
+        "readings": [
+          "Linear Algebra"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "MA-101",
+        "status": "ok",
+        "stage2_value": "MA-101",
+        "readings": [
+          "MA-101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Engineering Mathematics I",
+        "status": "ok",
+        "stage2_value": "Engineering Mathematics I",
+        "readings": [
+          "Engineering Mathematics I"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "CD",
+        "status": "ok",
+        "stage2_value": "CD",
+        "readings": [
+          "CD"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "CS-108",
+        "status": "ok",
+        "stage2_value": "CS-108",
+        "readings": [
+          "CS-108"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Information Systems",
+        "status": "ok",
+        "stage2_value": "Information Systems",
+        "readings": [
+          "Information Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "EE-101",
+        "status": "ok",
+        "stage2_value": "EE-101",
+        "readings": [
+          "EE-101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "HSS-102",
+        "status": "ok",
+        "stage2_value": "HSS-102",
+        "readings": [
+          "HSS-102"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Environmental Studies",
+        "status": "ok",
+        "stage2_value": "Environmental Studies",
+        "readings": [
+          "Environmental Studies"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "CD",
+        "status": "ok",
+        "stage2_value": "CD",
+        "readings": [
+          "CD"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "ME-191",
+        "status": "ok",
+        "stage2_value": "ME-191",
+        "readings": [
+          "ME-191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Engineering Graphics",
+        "status": "ok",
+        "stage2_value": "Engineering Graphics",
+        "readings": [
+          "Engineering Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_02": {
+    "fields": {
+      "institute_name": {
+        "value": "Demo University of Technology",
+        "status": "ok",
+        "stage2_value": "Demo University of Technology",
+        "readings": [
+          "Demo University of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Aarav Mehta",
+        "status": "ok",
+        "stage2_value": "Aarav Mehta",
+        "readings": [
+          "Aarav Mehta"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U22MC003",
+        "status": "normalized",
+        "stage2_value": "U22Mc003",
+        "readings": [
+          "U22MC003",
+          "U22Mc003"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Mathematics and Computing",
+        "status": "ok",
+        "stage2_value": "B.Tech. Mathematics and Computing",
+        "readings": [
+          "B.Tech. Mathematics and Computing"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2023",
+        "status": "ok",
+        "stage2_value": "NOV 2023",
+        "readings": [
+          "NOV 2023"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "19",
+        "status": "ok",
+        "stage2_value": "19",
+        "readings": [
+          "19"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "8.84",
+        "status": "ok",
+        "stage2_value": "8.84",
+        "readings": [
+          "8.84"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.49",
+        "status": "ok",
+        "stage2_value": "8.49",
+        "readings": [
+          "8.49"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "MA203",
+        "status": "ok",
+        "stage2_value": "MA203",
+        "readings": [
+          "MA203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Discrete Mathematics",
+        "status": "ok",
+        "stage2_value": "Discrete Mathematics",
+        "readings": [
+          "Discrete Mathematics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "DD",
+        "status": "ok",
+        "stage2_value": "DD",
+        "readings": [
+          "DD"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "WS101",
+        "status": "ambiguous",
+        "stage2_value": "WS101",
+        "readings": [
+          "Wws101",
+          "WS101"
+        ],
+        "reasons": [
+          "two different valid readings: 'WS101', 'WWS101'"
+        ],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Workshop Practice",
+        "status": "ok",
+        "stage2_value": "Workshop Practice",
+        "readings": [
+          "Workshop Practice"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "MA301",
+        "status": "ok",
+        "stage2_value": "MA301",
+        "readings": [
+          "MA301"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Numerical Methods",
+        "status": "ok",
+        "stage2_value": "Numerical Methods",
+        "readings": [
+          "Numerical Methods"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "HSS101",
+        "status": "ok",
+        "stage2_value": "HSS101",
+        "readings": [
+          "HSS101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Technical Communication",
+        "status": "ok",
+        "stage2_value": "Technical Communication",
+        "readings": [
+          "Technical Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "EE101",
+        "status": "ok",
+        "stage2_value": "EE101",
+        "readings": [
+          "EE101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CS105",
+        "status": "ok",
+        "stage2_value": "CS105",
+        "readings": [
+          "CS105"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Computer Graphics",
+        "status": "ok",
+        "stage2_value": "Computer Graphics",
+        "readings": [
+          "Computer Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "CS303",
+        "status": "ok",
+        "stage2_value": "CS303",
+        "readings": [
+          "CS303"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Computer Networks",
+        "status": "ok",
+        "stage2_value": "Computer Networks",
+        "readings": [
+          "Computer Networks"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [
+      "no_duplicate_courses"
+    ],
+    "has_record": false
+  },
+  "dev_03": {
+    "fields": {
+      "institute_name": {
+        "value": "Demo University of Technology",
+        "status": "ok",
+        "stage2_value": "Demo University of Technology",
+        "readings": [
+          "Demo University of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Anika Bansal",
+        "status": "ok",
+        "stage2_value": "Anika Bansal",
+        "readings": [
+          "Anika Bansal"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U21CS580",
+        "status": "ok",
+        "stage2_value": "U21CS580",
+        "readings": [
+          "U21CS580"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Computer Science",
+        "status": "ok",
+        "stage2_value": "B.Tech. Computer Science",
+        "readings": [
+          "B.Tech. Computer Science"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2021",
+        "status": "ok",
+        "stage2_value": "NOV 2021",
+        "readings": [
+          "NOV 2021"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "17",
+        "status": "ok",
+        "stage2_value": "17",
+        "readings": [
+          "17"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "9.00",
+        "status": "ok",
+        "stage2_value": "9.00",
+        "readings": [
+          "9.00"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "9.00",
+        "status": "ok",
+        "stage2_value": "9.00",
+        "readings": [
+          "9.00"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "HSS102",
+        "status": "ok",
+        "stage2_value": "HSS102",
+        "readings": [
+          "HSS102"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Environmental Studies",
+        "status": "ok",
+        "stage2_value": "Environmental Studies",
+        "readings": [
+          "Environmental Studies"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "MA101",
+        "status": "ok",
+        "stage2_value": "MA101",
+        "readings": [
+          "MA101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Engineering Mathematics I",
+        "status": "ok",
+        "stage2_value": "Engineering Mathematics I",
+        "readings": [
+          "Engineering Mathematics I"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "EC202",
+        "status": "ok",
+        "stage2_value": "EC202",
+        "readings": [
+          "EC202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Signals and Systems",
+        "status": "ok",
+        "stage2_value": "Signals and Systems",
+        "readings": [
+          "Signals and Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "CS101",
+        "status": "ok",
+        "stage2_value": "CS101",
+        "readings": [
+          "CS101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Programming Fundamentals",
+        "status": "ok",
+        "stage2_value": "Programming Fundamentals",
+        "readings": [
+          "Programming Fundamentals"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "ME101",
+        "status": "ok",
+        "stage2_value": "ME101",
+        "readings": [
+          "ME101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Engineering Mechanics",
+        "status": "ok",
+        "stage2_value": "Engineering Mechanics",
+        "readings": [
+          "Engineering Mechanics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_04": {
+    "fields": {
+      "institute_name": {
+        "value": "Demo University of Technology",
+        "status": "ok",
+        "stage2_value": "Demo University of Technology",
+        "readings": [
+          "Demo University of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Anika Ghosh",
+        "status": "ok",
+        "stage2_value": "Anika Ghosh",
+        "readings": [
+          "Anika Ghosh"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U24MC003",
+        "status": "resolved_by_rules",
+        "stage2_value": "U24MC003",
+        "readings": [
+          "U24MCO003",
+          "U24MC003"
+        ],
+        "reasons": [
+          "'U24MCO003': enrollment_no 'U24MCO003' does not match the expected pattern"
+        ],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Mathematics and Computing",
+        "status": "ok",
+        "stage2_value": "B.Tech. Mathematics and Computing",
+        "readings": [
+          "B.Tech. Mathematics and Computing"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2024",
+        "status": "ok",
+        "stage2_value": "NOV 2024",
+        "readings": [
+          "NOV 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "21",
+        "status": "ok",
+        "stage2_value": "21",
+        "readings": [
+          "21"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "8.14",
+        "status": "ok",
+        "stage2_value": "8.14",
+        "readings": [
+          "8.14"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.14",
+        "status": "ok",
+        "stage2_value": "8.14",
+        "readings": [
+          "8.14"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "ME191",
+        "status": "ok",
+        "stage2_value": "ME191",
+        "readings": [
+          "ME191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Engineering Graphics",
+        "status": "ok",
+        "stage2_value": "Engineering Graphics",
+        "readings": [
+          "Engineering Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "CS101",
+        "status": "normalized",
+        "stage2_value": "CS101",
+        "readings": [
+          "Cs101",
+          "CS101"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Programming Fundamentals",
+        "status": "ok",
+        "stage2_value": "Programming Fundamentals",
+        "readings": [
+          "Programming Fundamentals"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "ME101",
+        "status": "ok",
+        "stage2_value": "ME101",
+        "readings": [
+          "ME101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Engineering Mechanics",
+        "status": "ok",
+        "stage2_value": "Engineering Mechanics",
+        "readings": [
+          "Engineering Mechanics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "MA301",
+        "status": "ok",
+        "stage2_value": "MA301",
+        "readings": [
+          "MA301"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Numerical Methods",
+        "status": "ok",
+        "stage2_value": "Numerical Methods",
+        "readings": [
+          "Numerical Methods"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "ME201",
+        "status": "ok",
+        "stage2_value": "ME201",
+        "readings": [
+          "ME201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Thermodynamics",
+        "status": "ok",
+        "stage2_value": "Thermodynamics",
+        "readings": [
+          "Thermodynamics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AA",
+        "status": "resolved_by_rules",
+        "stage2_value": "AA",
+        "readings": [
+          "AA",
+          "MA"
+        ],
+        "reasons": [
+          "'MA': grade 'MA' is not in the grade scale"
+        ],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CS202",
+        "status": "ok",
+        "stage2_value": "CS202",
+        "readings": [
+          "CS202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Computer Organization",
+        "status": "ok",
+        "stage2_value": "Computer Organization",
+        "readings": [
+          "Computer Organization"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "EE101",
+        "status": "ok",
+        "stage2_value": "EE101",
+        "readings": [
+          "EE101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "AA",
+        "status": "resolved_by_rules",
+        "stage2_value": "AA",
+        "readings": [
+          "AA",
+          "MA"
+        ],
+        "reasons": [
+          "'MA': grade 'MA' is not in the grade scale"
+        ],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_05": {
+    "fields": {
+      "institute_name": {
+        "value": "Sample National Institute of Engineering",
+        "status": "ok",
+        "stage2_value": "Sample National Institute of Engineering",
+        "readings": [
+          "Sample National Institute of Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Vivek Gupta",
+        "status": "ok",
+        "stage2_value": "Vivek Gupta",
+        "readings": [
+          "Vivek Gupta"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U22MC128",
+        "status": "ok",
+        "stage2_value": "U22MC128",
+        "readings": [
+          "U22MC128"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Mathematics and Computing",
+        "status": "ok",
+        "stage2_value": "B.Tech. Mathematics and Computing",
+        "readings": [
+          "B.Tech. Mathematics and Computing"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2022",
+        "status": "normalized",
+        "stage2_value": "NoV 2022",
+        "readings": [
+          "NOV 2022",
+          "NoV 2022"
+        ],
+        "reasons": [
+          "the readings differ only in capital letters"
+        ],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "23",
+        "status": "ok",
+        "stage2_value": "23",
+        "readings": [
+          "23"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "8.70",
+        "status": "ok",
+        "stage2_value": "8.70",
+        "readings": [
+          "8.70"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.70",
+        "status": "ok",
+        "stage2_value": "8.70",
+        "readings": [
+          "8.70"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "CS-302",
+        "status": "ok",
+        "stage2_value": "CS-302",
+        "readings": [
+          "CS-302"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Database Systems",
+        "status": "ok",
+        "stage2_value": "Database Systems",
+        "readings": [
+          "Database Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "MA-102",
+        "status": "ok",
+        "stage2_value": "MA-102",
+        "readings": [
+          "MA-102"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Engineering Mathematics II",
+        "status": "ok",
+        "stage2_value": "Engineering Mathematics II",
+        "readings": [
+          "Engineering Mathematics II"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "MA-108",
+        "status": "ok",
+        "stage2_value": "MA-108",
+        "readings": [
+          "MA-108"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Applied Calculus",
+        "status": "ok",
+        "stage2_value": "Applied Calculus",
+        "readings": [
+          "Applied Calculus"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "CH-191",
+        "status": "ok",
+        "stage2_value": "CH-191",
+        "readings": [
+          "CH-191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Chemistry Laboratory",
+        "status": "ok",
+        "stage2_value": "Chemistry Laboratory",
+        "readings": [
+          "Chemistry Laboratory"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "CC",
+        "status": "normalized",
+        "stage2_value": "CC",
+        "readings": [
+          "cc",
+          "CC"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "CS-305",
+        "status": "ok",
+        "stage2_value": "CS-305",
+        "readings": [
+          "CS-305"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Software Engineering",
+        "status": "ok",
+        "stage2_value": "Software Engineering",
+        "readings": [
+          "Software Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CE-201",
+        "status": "ok",
+        "stage2_value": "CE-201",
+        "readings": [
+          "CE-201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Structural Analysis",
+        "status": "ok",
+        "stage2_value": "Structural Analysis",
+        "readings": [
+          "Structural Analysis"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "ME-202",
+        "status": "ok",
+        "stage2_value": "ME-202",
+        "readings": [
+          "ME-202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Fluid Mechanics",
+        "status": "ok",
+        "stage2_value": "Fluid Mechanics",
+        "readings": [
+          "Fluid Mechanics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_06": {
+    "fields": {
+      "institute_name": {
+        "value": "Demo University of Technology",
+        "status": "ok",
+        "stage2_value": "Demo University of Technology",
+        "readings": [
+          "Demo University of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Rohan Trivedi",
+        "status": "resolved_by_rules",
+        "stage2_value": "Rohan 'Trivedi",
+        "readings": [
+          "Rohan Trivedi",
+          "Rohan 'Trivedi"
+        ],
+        "reasons": [
+          "\"Rohan 'Trivedi\": name \"Rohan 'Trivedi\" contains characters or a shape a real name would not have"
+        ],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U21CS155",
+        "status": "resolved_by_rules",
+        "stage2_value": "U21CS155",
+        "readings": [
+          "U21C8155",
+          "U21CS155"
+        ],
+        "reasons": [
+          "'U21C8155': enrollment_no 'U21C8155' does not match the expected pattern"
+        ],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Computer Science",
+        "status": "ok",
+        "stage2_value": "B.Tech. Computer Science",
+        "readings": [
+          "B.Tech. Computer Science"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2022",
+        "status": "ok",
+        "stage2_value": "NOV 2022",
+        "readings": [
+          "NOV 2022"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "15",
+        "status": "ok",
+        "stage2_value": "15",
+        "readings": [
+          "15"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "9.00",
+        "status": "ok",
+        "stage2_value": "9.00",
+        "readings": [
+          "9.00"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.47",
+        "status": "ok",
+        "stage2_value": "8.47",
+        "readings": [
+          "8.47"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "MA101",
+        "status": "ok",
+        "stage2_value": "MA101",
+        "readings": [
+          "MA101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Engineering Mathematics I",
+        "status": "ambiguous",
+        "stage2_value": "Engineering Mathematics I",
+        "readings": [
+          "Engineering Mathematics",
+          "Engineering Mathematics I"
+        ],
+        "reasons": [
+          "two different valid readings: 'Engineering Mathematics I', 'Engineering Mathematics'"
+        ],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "MA205",
+        "status": "ok",
+        "stage2_value": "MA205",
+        "readings": [
+          "MA205"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Linear Algebra",
+        "status": "ok",
+        "stage2_value": "Linear Algebra",
+        "readings": [
+          "Linear Algebra"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "ME101",
+        "status": "ok",
+        "stage2_value": "ME101",
+        "readings": [
+          "ME101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Engineering Mechanics",
+        "status": "ok",
+        "stage2_value": "Engineering Mechanics",
+        "readings": [
+          "Engineering Mechanics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "CS301",
+        "status": "ok",
+        "stage2_value": "CS301",
+        "readings": [
+          "CS301"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Operating Systems",
+        "status": "ok",
+        "stage2_value": "Operating Systems",
+        "readings": [
+          "Operating Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "PH191",
+        "status": "ok",
+        "stage2_value": "PH191",
+        "readings": [
+          "PH191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Physics Laboratory",
+        "status": "ok",
+        "stage2_value": "Physics Laboratory",
+        "readings": [
+          "Physics Laboratory"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": false
+  },
+  "dev_07": {
+    "fields": {
+      "institute_name": {
+        "value": "Demo University of Technology",
+        "status": "ok",
+        "stage2_value": "Demo University of Technology",
+        "readings": [
+          "Demo University of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Rishi Jain",
+        "status": "ok",
+        "stage2_value": "Rishi Jain",
+        "readings": [
+          "Rishi Jain"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U23CS020",
+        "status": "normalized",
+        "stage2_value": "U23cs020",
+        "readings": [
+          "U23CS020",
+          "U23cs020"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Computer Science",
+        "status": "ok",
+        "stage2_value": "B.Tech. Computer Science",
+        "readings": [
+          "B.Tech. Computer Science"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "APR 2024",
+        "status": "ok",
+        "stage2_value": "APR 2024",
+        "readings": [
+          "APR 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "14",
+        "status": "ok",
+        "stage2_value": "14",
+        "readings": [
+          "14"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "8.14",
+        "status": "ok",
+        "stage2_value": "8.14",
+        "readings": [
+          "8.14"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "7.97",
+        "status": "ok",
+        "stage2_value": "7.97",
+        "readings": [
+          "7.97"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "WS101",
+        "status": "normalized",
+        "stage2_value": "WS101",
+        "readings": [
+          "ws101",
+          "WS101"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Workshop Practice",
+        "status": "ok",
+        "stage2_value": "Workshop Practice",
+        "readings": [
+          "Workshop Practice"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "HSS102",
+        "status": "ok",
+        "stage2_value": "HSS102",
+        "readings": [
+          "HSS102"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Environmental Studies",
+        "status": "ok",
+        "stage2_value": "Environmental Studies",
+        "readings": [
+          "Environmental Studies"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "EC201",
+        "status": "ok",
+        "stage2_value": "EC201",
+        "readings": [
+          "EC201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Digital Electronics",
+        "status": "ok",
+        "stage2_value": "Digital Electronics",
+        "readings": [
+          "Digital Electronics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "MA203",
+        "status": "ok",
+        "stage2_value": "MA203",
+        "readings": [
+          "MA203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Discrete Mathematics",
+        "status": "ok",
+        "stage2_value": "Discrete Mathematics",
+        "readings": [
+          "Discrete Mathematics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "CS201",
+        "status": "ok",
+        "stage2_value": "CS201",
+        "readings": [
+          "CS201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Data Structures",
+        "status": "ok",
+        "stage2_value": "Data Structures",
+        "readings": [
+          "Data Structures"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_08": {
+    "fields": {
+      "institute_name": {
+        "value": "Example Institute of Technology",
+        "status": "ok",
+        "stage2_value": "Example Institute of Technology",
+        "readings": [
+          "Example Institute of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "KARAN SHAH",
+        "status": "ok",
+        "stage2_value": "KARAN SHAH",
+        "readings": [
+          "KARAN SHAH"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U22EC015",
+        "status": "ok",
+        "stage2_value": "U22EC015",
+        "readings": [
+          "U22EC015"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electronics and Communication",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electronics and Communication",
+        "readings": [
+          "B.Tech. Electronics and Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "APR 2024",
+        "status": "ok",
+        "stage2_value": "APR 2024",
+        "readings": [
+          "APR 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "19",
+        "status": "ok",
+        "stage2_value": "19",
+        "readings": [
+          "19"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "9.05",
+        "status": "ok",
+        "stage2_value": "9.05",
+        "readings": [
+          "9.05"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.35",
+        "status": "ok",
+        "stage2_value": "8.35",
+        "readings": [
+          "8.35"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "EC203",
+        "status": "ok",
+        "stage2_value": "EC203",
+        "readings": [
+          "EC203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Analog Circuits",
+        "status": "ok",
+        "stage2_value": "Analog Circuits",
+        "readings": [
+          "Analog Circuits"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "HSS102",
+        "status": "ok",
+        "stage2_value": "HSS102",
+        "readings": [
+          "HSS102"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Environmental Studies",
+        "status": "ok",
+        "stage2_value": "Environmental Studies",
+        "readings": [
+          "Environmental Studies"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "CS304",
+        "status": "ok",
+        "stage2_value": "CS304",
+        "readings": [
+          "CS304"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Design of Algorithms",
+        "status": "ok",
+        "stage2_value": "Design of Algorithms",
+        "readings": [
+          "Design of Algorithms"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "MA108",
+        "status": "ok",
+        "stage2_value": "MA108",
+        "readings": [
+          "MA108"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Applied Calculus",
+        "status": "ok",
+        "stage2_value": "Applied Calculus",
+        "readings": [
+          "Applied Calculus"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "HSS101",
+        "status": "ok",
+        "stage2_value": "HSS101",
+        "readings": [
+          "HSS101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Technical Communication",
+        "status": "ok",
+        "stage2_value": "Technical Communication",
+        "readings": [
+          "Technical Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CE201",
+        "status": "ok",
+        "stage2_value": "CE201",
+        "readings": [
+          "CE201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Structural Analysis",
+        "status": "ok",
+        "stage2_value": "Structural Analysis",
+        "readings": [
+          "Structural Analysis"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_09": {
+    "fields": {
+      "institute_name": {
+        "value": "Sample National Institute of Engineering",
+        "status": "ok",
+        "stage2_value": "Sample National Institute of Engineering",
+        "readings": [
+          "Sample National Institute of Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Aisha Das",
+        "status": "ok",
+        "stage2_value": "Aisha Das",
+        "readings": [
+          "Aisha Das"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U21EE138",
+        "status": "ok",
+        "stage2_value": "U21EE138",
+        "readings": [
+          "U21EE138"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electrical Engineering",
+        "readings": [
+          "B.Tech. Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "APR 2023",
+        "status": "ok",
+        "stage2_value": "APR 2023",
+        "readings": [
+          "APR 2023"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "22",
+        "status": "ok",
+        "stage2_value": "22",
+        "readings": [
+          "22"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "8.86",
+        "status": "ok",
+        "stage2_value": "8.86",
+        "readings": [
+          "8.86"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "7.91",
+        "status": "ok",
+        "stage2_value": "7.91",
+        "readings": [
+          "7.91"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "CS-302",
+        "status": "ok",
+        "stage2_value": "CS-302",
+        "readings": [
+          "CS-302"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Database Systems",
+        "status": "ok",
+        "stage2_value": "Database Systems",
+        "readings": [
+          "Database Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "CS-108",
+        "status": "ok",
+        "stage2_value": "CS-108",
+        "readings": [
+          "CS-108"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Information Systems",
+        "status": "ok",
+        "stage2_value": "Information Systems",
+        "readings": [
+          "Information Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "CS-304",
+        "status": "ok",
+        "stage2_value": "CS-304",
+        "readings": [
+          "CS-304"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Design of Algorithms",
+        "status": "ok",
+        "stage2_value": "Design of Algorithms",
+        "readings": [
+          "Design of Algorithms"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "CS-202",
+        "status": "ok",
+        "stage2_value": "CS-202",
+        "readings": [
+          "CS-202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Computer Organization",
+        "status": "ok",
+        "stage2_value": "Computer Organization",
+        "readings": [
+          "Computer Organization"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "EC-202",
+        "status": "ok",
+        "stage2_value": "EC-202",
+        "readings": [
+          "EC-202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Signals and Systems",
+        "status": "ok",
+        "stage2_value": "Signals and Systems",
+        "readings": [
+          "Signals and Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "PH-191",
+        "status": "ok",
+        "stage2_value": "PH-191",
+        "readings": [
+          "PH-191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Physics Laboratory",
+        "status": "ok",
+        "stage2_value": "Physics Laboratory",
+        "readings": [
+          "Physics Laboratory"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "CH-191",
+        "status": "ok",
+        "stage2_value": "CH-191",
+        "readings": [
+          "CH-191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Chemistry Laboratory",
+        "status": "ok",
+        "stage2_value": "Chemistry Laboratory",
+        "readings": [
+          "Chemistry Laboratory"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].course_code": {
+        "value": "ME-101",
+        "status": "ok",
+        "stage2_value": "ME-101",
+        "readings": [
+          "ME-101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].course_title": {
+        "value": "Engineering Mechanics",
+        "status": "ok",
+        "stage2_value": "Engineering Mechanics",
+        "readings": [
+          "Engineering Mechanics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_10": {
+    "fields": {
+      "institute_name": {
+        "value": "Demo University of Technology",
+        "status": "ok",
+        "stage2_value": "Demo University of Technology",
+        "readings": [
+          "Demo University of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Vihaan Thakur",
+        "status": "ok",
+        "stage2_value": "Vihaan Thakur",
+        "readings": [
+          "Vihaan Thakur"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U24EC097",
+        "status": "ok",
+        "stage2_value": "U24EC097",
+        "readings": [
+          "U24EC097"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electronics and Communication",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electronics and Communication",
+        "readings": [
+          "B.Tech. Electronics and Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "4",
+        "status": "resolved_by_rules",
+        "stage2_value": "A",
+        "readings": [
+          "A",
+          "4"
+        ],
+        "reasons": [
+          "'A': Input should be a valid integer, unable to parse string as an integer"
+        ],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "APR 2026",
+        "status": "ok",
+        "stage2_value": "APR 2026",
+        "readings": [
+          "APR 2026"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "14",
+        "status": "ok",
+        "stage2_value": "14",
+        "readings": [
+          "14"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "807",
+        "status": "invalid",
+        "stage2_value": "807",
+        "readings": [
+          "\u20ac.97",
+          "807"
+        ],
+        "reasons": [
+          "'807': sgpa '807' is not written with exactly 2 decimal places, as GPAs are on the card",
+          "'\u20ac.97': sgpa '\u20ac.97' is not written with exactly 2 decimal places, as GPAs are on the card",
+          "recomputed from the courses; a person must confirm it"
+        ],
+        "suggestion": "8.07"
+      },
+      "cgpa": {
+        "value": "8",
+        "status": "invalid",
+        "stage2_value": "8",
+        "readings": [
+          "Sa2",
+          "8"
+        ],
+        "reasons": [
+          "'8': cgpa '8' is not written with exactly 2 decimal places, as GPAs are on the card",
+          "'Sa2': cgpa 'Sa2' is not written with exactly 2 decimal places, as GPAs are on the card"
+        ],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "CE201",
+        "status": "ok",
+        "stage2_value": "CE201",
+        "readings": [
+          "CE201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Structural Analysis",
+        "status": "ok",
+        "stage2_value": "Structural Analysis",
+        "readings": [
+          "Structural Analysis"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "CS105",
+        "status": "ok",
+        "stage2_value": "CS105",
+        "readings": [
+          "CS105"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Computer Graphics",
+        "status": "ok",
+        "stage2_value": "Computer Graphics",
+        "readings": [
+          "Computer Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "EE101",
+        "status": "ok",
+        "stage2_value": "EE101",
+        "readings": [
+          "EE101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "MA204",
+        "status": "ok",
+        "stage2_value": "MA204",
+        "readings": [
+          "MA204"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Probability and Statistics",
+        "status": "ok",
+        "stage2_value": "Probability and Statistics",
+        "readings": [
+          "Probability and Statistics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "CH191",
+        "status": "ok",
+        "stage2_value": "CH191",
+        "readings": [
+          "CH191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Chemistry Laboratory",
+        "status": "ok",
+        "stage2_value": "Chemistry Laboratory",
+        "readings": [
+          "Chemistry Laboratory"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [
+      "sgpa_matches_courses"
+    ],
+    "has_record": false
+  },
+  "dev_11": {
+    "fields": {
+      "institute_name": {
+        "value": "Sample National Institute of Engineering",
+        "status": "ok",
+        "stage2_value": "Sample National Institute of Engineering",
+        "readings": [
+          "Sample National Institute of Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Anika Malhotra",
+        "status": "ok",
+        "stage2_value": "Anika Malhotra",
+        "readings": [
+          "Anika Malhotra"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U23CE065",
+        "status": "ok",
+        "stage2_value": "U23CE065",
+        "readings": [
+          "U23CE065"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Civil Engineering",
+        "status": "ok",
+        "stage2_value": "B.Tech. Civil Engineering",
+        "readings": [
+          "B.Tech. Civil Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2024",
+        "status": "ok",
+        "stage2_value": "NOV 2024",
+        "readings": [
+          "NOV 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "17",
+        "status": "ok",
+        "stage2_value": "17",
+        "readings": [
+          "17"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "9.00",
+        "status": "ok",
+        "stage2_value": "9.00",
+        "readings": [
+          "9.00"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.66",
+        "status": "ok",
+        "stage2_value": "8.66",
+        "readings": [
+          "8.66"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "HSS-101",
+        "status": "ok",
+        "stage2_value": "HSS-101",
+        "readings": [
+          "HSS-101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Technical Communication",
+        "status": "ok",
+        "stage2_value": "Technical Communication",
+        "readings": [
+          "Technical Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "EE-101",
+        "status": "ok",
+        "stage2_value": "EE-101",
+        "readings": [
+          "EE-101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "MA-102",
+        "status": "ok",
+        "stage2_value": "MA-102",
+        "readings": [
+          "MA-102"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Engineering Mathematics II",
+        "status": "ok",
+        "stage2_value": "Engineering Mathematics II",
+        "readings": [
+          "Engineering Mathematics II"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "EC-202",
+        "status": "ok",
+        "stage2_value": "EC-202",
+        "readings": [
+          "EC-202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Signals and Systems",
+        "status": "ok",
+        "stage2_value": "Signals and Systems",
+        "readings": [
+          "Signals and Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "MA-108",
+        "status": "ok",
+        "stage2_value": "MA-108",
+        "readings": [
+          "MA-108"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Applied Calculus",
+        "status": "ok",
+        "stage2_value": "Applied Calculus",
+        "readings": [
+          "Applied Calculus"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_12": {
+    "fields": {
+      "institute_name": {
+        "value": "Demo University of Technology",
+        "status": "ok",
+        "stage2_value": "Demo University of Technology",
+        "readings": [
+          "Demo University of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Pooja Sharma",
+        "status": "ok",
+        "stage2_value": "Pooja Sharma",
+        "readings": [
+          "Pooja Sharma"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U24EC146",
+        "status": "ok",
+        "stage2_value": "U24EC146",
+        "readings": [
+          "U24EC146"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electronics and Communication",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electronics and Communication",
+        "readings": [
+          "B.Tech. Electronics and Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2024",
+        "status": "ok",
+        "stage2_value": "NOV 2024",
+        "readings": [
+          "NOV 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "28",
+        "status": "ok",
+        "stage2_value": "28",
+        "readings": [
+          "28"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "8.68",
+        "status": "ok",
+        "stage2_value": "8.68",
+        "readings": [
+          "8.68"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.68",
+        "status": "ok",
+        "stage2_value": "8.68",
+        "readings": [
+          "8.68"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "CS101",
+        "status": "ok",
+        "stage2_value": "CS101",
+        "readings": [
+          "CS101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Programming Fundamentals",
+        "status": "ok",
+        "stage2_value": "Programming Fundamentals",
+        "readings": [
+          "Programming Fundamentals"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "MA301",
+        "status": "ok",
+        "stage2_value": "MA301",
+        "readings": [
+          "MA301"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Numerical Methods",
+        "status": "ok",
+        "stage2_value": "Numerical Methods",
+        "readings": [
+          "Numerical Methods"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "CE201",
+        "status": "ok",
+        "stage2_value": "CE201",
+        "readings": [
+          "CE201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Structural Analysis",
+        "status": "ok",
+        "stage2_value": "Structural Analysis",
+        "readings": [
+          "Structural Analysis"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "CH101",
+        "status": "ok",
+        "stage2_value": "CH101",
+        "readings": [
+          "CH101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Engineering Chemistry",
+        "status": "ok",
+        "stage2_value": "Engineering Chemistry",
+        "readings": [
+          "Engineering Chemistry"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "MA108",
+        "status": "ok",
+        "stage2_value": "MA108",
+        "readings": [
+          "MA108"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Applied Calculus",
+        "status": "ok",
+        "stage2_value": "Applied Calculus",
+        "readings": [
+          "Applied Calculus"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CS302",
+        "status": "ok",
+        "stage2_value": "CS302",
+        "readings": [
+          "CS302"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Database Systems",
+        "status": "ok",
+        "stage2_value": "Database Systems",
+        "readings": [
+          "Database Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "CS105",
+        "status": "ok",
+        "stage2_value": "CS105",
+        "readings": [
+          "CS105"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Computer Graphics",
+        "status": "ok",
+        "stage2_value": "Computer Graphics",
+        "readings": [
+          "Computer Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].course_code": {
+        "value": "EE201",
+        "status": "ok",
+        "stage2_value": "EE201",
+        "readings": [
+          "EE201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].course_title": {
+        "value": "Electrical Machines",
+        "status": "ok",
+        "stage2_value": "Electrical Machines",
+        "readings": [
+          "Electrical Machines"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_13": {
+    "fields": {
+      "institute_name": {
+        "value": "Example Institute of Technology",
+        "status": "ok",
+        "stage2_value": "Example Institute of Technology",
+        "readings": [
+          "Example Institute of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "ANANYA PATEL",
+        "status": "ok",
+        "stage2_value": "ANANYA PATEL",
+        "readings": [
+          "ANANYA PATEL"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U24EC149",
+        "status": "ok",
+        "stage2_value": "U24EC149",
+        "readings": [
+          "U24EC149"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electronics and Communication",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electronics and Communication",
+        "readings": [
+          "B.Tech. Electronics and Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2025",
+        "status": "ok",
+        "stage2_value": "NOV 2025",
+        "readings": [
+          "NOV 2025"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "17",
+        "status": "ok",
+        "stage2_value": "17",
+        "readings": [
+          "17"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "7.29",
+        "status": "ok",
+        "stage2_value": "7.29",
+        "readings": [
+          "7.29"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": null,
+        "status": "missing",
+        "stage2_value": null,
+        "readings": [],
+        "reasons": [
+          "nothing was read"
+        ],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "ME101",
+        "status": "ok",
+        "stage2_value": "ME101",
+        "readings": [
+          "ME101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Engineering Mechanics",
+        "status": "ok",
+        "stage2_value": "Engineering Mechanics",
+        "readings": [
+          "Engineering Mechanics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "PH101",
+        "status": "ok",
+        "stage2_value": "PH101",
+        "readings": [
+          "PH101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Engineering Physics",
+        "status": "ok",
+        "stage2_value": "Engineering Physics",
+        "readings": [
+          "Engineering Physics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "CD",
+        "status": "ok",
+        "stage2_value": "CD",
+        "readings": [
+          "CD"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "CS105",
+        "status": "ambiguous",
+        "stage2_value": "CS105",
+        "readings": [
+          "CsS105",
+          "CS105"
+        ],
+        "reasons": [
+          "two different valid readings: 'CS105', 'CSS105'"
+        ],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Computer Graphics",
+        "status": "ok",
+        "stage2_value": "Computer Graphics",
+        "readings": [
+          "Computer Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "CC",
+        "status": "normalized",
+        "stage2_value": "CC",
+        "readings": [
+          "cc",
+          "CC"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "CS304",
+        "status": "ok",
+        "stage2_value": "CS304",
+        "readings": [
+          "CS304"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Design of Algorithms",
+        "status": "ok",
+        "stage2_value": "Design of Algorithms",
+        "readings": [
+          "Design of Algorithms"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "MA301",
+        "status": "ok",
+        "stage2_value": "MA301",
+        "readings": [
+          "MA301"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Numerical Methods",
+        "status": "ok",
+        "stage2_value": "Numerical Methods",
+        "readings": [
+          "Numerical Methods"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CH191",
+        "status": "ok",
+        "stage2_value": "CH191",
+        "readings": [
+          "CH191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Chemistry Laboratory",
+        "status": "ok",
+        "stage2_value": "Chemistry Laboratory",
+        "readings": [
+          "Chemistry Laboratory"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [
+      "no_duplicate_courses"
+    ],
+    "has_record": false
+  },
+  "dev_14": {
+    "fields": {
+      "institute_name": {
+        "value": "Example Institute of Technology",
+        "status": "ok",
+        "stage2_value": "Example Institute of Technology",
+        "readings": [
+          "Example Institute of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "NEEL SHARMA",
+        "status": "ok",
+        "stage2_value": "NEEL SHARMA",
+        "readings": [
+          "NEEL SHARMA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U22EC074",
+        "status": "resolved_by_rules",
+        "stage2_value": "U22EC074",
+        "readings": [
+          "U22ECO74",
+          "U22EC074"
+        ],
+        "reasons": [
+          "'U22ECO74': enrollment_no 'U22ECO74' does not match the expected pattern"
+        ],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electronics and Communication",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electronics and Communication",
+        "readings": [
+          "B.Tech. Electronics and Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "4",
+        "status": "resolved_by_rules",
+        "stage2_value": "A",
+        "readings": [
+          "A",
+          "4"
+        ],
+        "reasons": [
+          "'A': Input should be a valid integer, unable to parse string as an integer"
+        ],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "APR 2024",
+        "status": "ok",
+        "stage2_value": "APR 2024",
+        "readings": [
+          "APR 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "23",
+        "status": "ok",
+        "stage2_value": "23",
+        "readings": [
+          "23"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "7.58",
+        "status": "ok",
+        "stage2_value": "7.58",
+        "readings": [
+          "7.58"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.09",
+        "status": "ok",
+        "stage2_value": "8.09",
+        "readings": [
+          "8.09"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "MA203",
+        "status": "ok",
+        "stage2_value": "MA203",
+        "readings": [
+          "MA203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Discrete Mathematics",
+        "status": "ok",
+        "stage2_value": "Discrete Mathematics",
+        "readings": [
+          "Discrete Mathematics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "CC",
+        "status": "ok",
+        "stage2_value": "CC",
+        "readings": [
+          "CC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "CS304",
+        "status": "ok",
+        "stage2_value": "CS304",
+        "readings": [
+          "CS304"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Design of Algorithms",
+        "status": "ok",
+        "stage2_value": "Design of Algorithms",
+        "readings": [
+          "Design of Algorithms"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "CS201",
+        "status": "ok",
+        "stage2_value": "CS201",
+        "readings": [
+          "CS201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Data Structures",
+        "status": "ok",
+        "stage2_value": "Data Structures",
+        "readings": [
+          "Data Structures"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "HSS101",
+        "status": "ok",
+        "stage2_value": "HSS101",
+        "readings": [
+          "HSS101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Technical Communication",
+        "status": "ok",
+        "stage2_value": "Technical Communication",
+        "readings": [
+          "Technical Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "EC201",
+        "status": "ok",
+        "stage2_value": "EC201",
+        "readings": [
+          "EC201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Digital Electronics",
+        "status": "ok",
+        "stage2_value": "Digital Electronics",
+        "readings": [
+          "Digital Electronics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "EC203",
+        "status": "ok",
+        "stage2_value": "EC203",
+        "readings": [
+          "EC203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Analog Circuits",
+        "status": "ok",
+        "stage2_value": "Analog Circuits",
+        "readings": [
+          "Analog Circuits"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "CE201",
+        "status": "ok",
+        "stage2_value": "CE201",
+        "readings": [
+          "CE201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Structural Analysis",
+        "status": "ok",
+        "stage2_value": "Structural Analysis",
+        "readings": [
+          "Structural Analysis"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [
+      {
+        "rule": "sgpa_matches_courses",
+        "scope": "within_card",
+        "fields": [
+          "sgpa",
+          "courses[0].credits",
+          "courses[1].credits",
+          "courses[2].credits",
+          "courses[3].credits",
+          "courses[4].credits",
+          "courses[5].credits",
+          "courses[6].credits",
+          "courses[0].grade",
+          "courses[1].grade",
+          "courses[2].grade",
+          "courses[3].grade",
+          "courses[4].grade",
+          "courses[5].grade",
+          "courses[6].grade"
+        ],
+        "cards": [],
+        "message": "printed SGPA is 7.58, but the courses give 8.39",
+        "likely_cause": "document"
+      }
+    ],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_15": {
+    "fields": {
+      "institute_name": {
+        "value": "Example Institute of Technology",
+        "status": "ok",
+        "stage2_value": "Example Institute of Technology",
+        "readings": [
+          "Example Institute of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "SNEHA PANDYA",
+        "status": "ok",
+        "stage2_value": "SNEHA PANDYA",
+        "readings": [
+          "SNEHA PANDYA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U21CE145",
+        "status": "ok",
+        "stage2_value": "U21CE145",
+        "readings": [
+          "U21CE145"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Civil Engineering",
+        "status": "ok",
+        "stage2_value": "B.Tech. Civil Engineering",
+        "readings": [
+          "B.Tech. Civil Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2021",
+        "status": "ok",
+        "stage2_value": "NOV 2021",
+        "readings": [
+          "NOV 2021"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "17",
+        "status": "ok",
+        "stage2_value": "17",
+        "readings": [
+          "17"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "8.50",
+        "status": "ok",
+        "stage2_value": "8.50",
+        "readings": [
+          "8.50"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.50",
+        "status": "ok",
+        "stage2_value": "8.50",
+        "readings": [
+          "8.50"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "EC202",
+        "status": "ok",
+        "stage2_value": "EC202",
+        "readings": [
+          "EC202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Signals and Systems",
+        "status": "ok",
+        "stage2_value": "Signals and Systems",
+        "readings": [
+          "Signals and Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "CS201",
+        "status": "normalized",
+        "stage2_value": "CS201",
+        "readings": [
+          "cs201",
+          "CS201"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Data Structures",
+        "status": "ok",
+        "stage2_value": "Data Structures",
+        "readings": [
+          "Data Structures"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "CH191",
+        "status": "ok",
+        "stage2_value": "CH191",
+        "readings": [
+          "CH191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Chemistry Laboratory",
+        "status": "ok",
+        "stage2_value": "Chemistry Laboratory",
+        "readings": [
+          "Chemistry Laboratory"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "WS101",
+        "status": "normalized",
+        "stage2_value": "WS101",
+        "readings": [
+          "ws101",
+          "WS101"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Workshop Practice",
+        "status": "ok",
+        "stage2_value": "Workshop Practice",
+        "readings": [
+          "Workshop Practice"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "EC201",
+        "status": "ok",
+        "stage2_value": "EC201",
+        "readings": [
+          "EC201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Digital Electronics",
+        "status": "ok",
+        "stage2_value": "Digital Electronics",
+        "readings": [
+          "Digital Electronics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CS303",
+        "status": "ok",
+        "stage2_value": "CS303",
+        "readings": [
+          "CS303"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Computer Networks",
+        "status": "ok",
+        "stage2_value": "Computer Networks",
+        "readings": [
+          "Computer Networks"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "MA205",
+        "status": "ok",
+        "stage2_value": "MA205",
+        "readings": [
+          "MA205"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Linear Algebra",
+        "status": "ok",
+        "stage2_value": "Linear Algebra",
+        "readings": [
+          "Linear Algebra"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [
+      {
+        "rule": "total_credits_match_courses",
+        "scope": "within_card",
+        "fields": [
+          "total_credits",
+          "courses[0].credits",
+          "courses[1].credits",
+          "courses[2].credits",
+          "courses[3].credits",
+          "courses[4].credits",
+          "courses[5].credits",
+          "courses[6].credits"
+        ],
+        "cards": [],
+        "message": "printed total credits are 17, but the courses add up to 20",
+        "likely_cause": "document"
+      }
+    ],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_16": {
+    "fields": {
+      "institute_name": {
+        "value": "Example Institute of Technology",
+        "status": "ok",
+        "stage2_value": "Example Institute of Technology",
+        "readings": [
+          "Example Institute of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "DIYA JAIN",
+        "status": "ok",
+        "stage2_value": "DIYA JAIN",
+        "readings": [
+          "DIYA JAIN"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U23EE010",
+        "status": "ok",
+        "stage2_value": "U23EE010",
+        "readings": [
+          "U23EE010"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electrical Engineering",
+        "readings": [
+          "B.Tech. Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "APR 2024",
+        "status": "ok",
+        "stage2_value": "APR 2024",
+        "readings": [
+          "APR 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "23",
+        "status": "ok",
+        "stage2_value": "23",
+        "readings": [
+          "23"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "7.96",
+        "status": "ok",
+        "stage2_value": "7.96",
+        "readings": [
+          "7.96"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "7.66",
+        "status": "ok",
+        "stage2_value": "7.66",
+        "readings": [
+          "7.66"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "MA102",
+        "status": "ok",
+        "stage2_value": "MA102",
+        "readings": [
+          "MA102"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Engineering Mathematics II",
+        "status": "ok",
+        "stage2_value": "Engineering Mathematics II",
+        "readings": [
+          "Engineering Mathematics II"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "CC",
+        "status": "ok",
+        "stage2_value": "CC",
+        "readings": [
+          "CC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "CS105",
+        "status": "ok",
+        "stage2_value": "CS105",
+        "readings": [
+          "CS105"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Computer Graphics",
+        "status": "ok",
+        "stage2_value": "Computer Graphics",
+        "readings": [
+          "Computer Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "MA205",
+        "status": "ok",
+        "stage2_value": "MA205",
+        "readings": [
+          "MA205"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Linear Algebra",
+        "status": "ok",
+        "stage2_value": "Linear Algebra",
+        "readings": [
+          "Linear Algebra"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "WS101",
+        "status": "ok",
+        "stage2_value": "WS101",
+        "readings": [
+          "WS101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Workshop Practice",
+        "status": "ok",
+        "stage2_value": "Workshop Practice",
+        "readings": [
+          "Workshop Practice"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "CC",
+        "status": "ok",
+        "stage2_value": "CC",
+        "readings": [
+          "CC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "EC203",
+        "status": "ok",
+        "stage2_value": "EC203",
+        "readings": [
+          "EC203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Analog Circuits",
+        "status": "ok",
+        "stage2_value": "Analog Circuits",
+        "readings": [
+          "Analog Circuits"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "CC",
+        "status": "ok",
+        "stage2_value": "CC",
+        "readings": [
+          "CC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "ME191",
+        "status": "ok",
+        "stage2_value": "ME191",
+        "readings": [
+          "ME191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Engineering Graphics",
+        "status": "ok",
+        "stage2_value": "Engineering Graphics",
+        "readings": [
+          "Engineering Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "EE101",
+        "status": "ok",
+        "stage2_value": "EE101",
+        "readings": [
+          "EE101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].course_code": {
+        "value": "MA203",
+        "status": "ok",
+        "stage2_value": "MA203",
+        "readings": [
+          "MA203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].course_title": {
+        "value": "Discrete Mathematics",
+        "status": "ok",
+        "stage2_value": "Discrete Mathematics",
+        "readings": [
+          "Discrete Mathematics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_17": {
+    "fields": {
+      "institute_name": {
+        "value": "Example Institute of Technology",
+        "status": "ok",
+        "stage2_value": "Example Institute of Technology",
+        "readings": [
+          "Example Institute of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "DIYA JAIN",
+        "status": "ok",
+        "stage2_value": "DIYA JAIN",
+        "readings": [
+          "DIYA JAIN"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U23EE010",
+        "status": "ok",
+        "stage2_value": "U23EE010",
+        "readings": [
+          "U23EE010"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electrical Engincering",
+        "status": "ambiguous",
+        "stage2_value": "B.Tech. Electrical Engincering",
+        "readings": [
+          "B.Tech. Electrical Engineering",
+          "B.Tech. Electrical Engincering"
+        ],
+        "reasons": [
+          "two different valid readings: 'B.Tech. Electrical Engincering', 'B.Tech. Electrical Engineering'"
+        ],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "APR 2024",
+        "status": "ok",
+        "stage2_value": "APR 2024",
+        "readings": [
+          "APR 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "23",
+        "status": "ok",
+        "stage2_value": "23",
+        "readings": [
+          "23"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "8.35",
+        "status": "ok",
+        "stage2_value": "8.35",
+        "readings": [
+          "8.35"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "7.85",
+        "status": "ok",
+        "stage2_value": "7.85",
+        "readings": [
+          "7.85"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "MA102",
+        "status": "ok",
+        "stage2_value": "MA102",
+        "readings": [
+          "MA102"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Engineering Mathematics II",
+        "status": "ok",
+        "stage2_value": "Engineering Mathematics II",
+        "readings": [
+          "Engineering Mathematics II"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "CC",
+        "status": "normalized",
+        "stage2_value": "cc",
+        "readings": [
+          "cc",
+          "CC"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "CS105",
+        "status": "ok",
+        "stage2_value": "CS105",
+        "readings": [
+          "CS105"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Computer Graphics",
+        "status": "ok",
+        "stage2_value": "Computer Graphics",
+        "readings": [
+          "Computer Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "MA205",
+        "status": "ok",
+        "stage2_value": "MA205",
+        "readings": [
+          "MA205"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Linear Algebra",
+        "status": "ok",
+        "stage2_value": "Linear Algebra",
+        "readings": [
+          "Linear Algebra"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "WS101",
+        "status": "ok",
+        "stage2_value": "WS101",
+        "readings": [
+          "WS101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Workshop Practice",
+        "status": "ok",
+        "stage2_value": "Workshop Practice",
+        "readings": [
+          "Workshop Practice"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "CC",
+        "status": "normalized",
+        "stage2_value": "cc",
+        "readings": [
+          "cc",
+          "cC"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "EC203",
+        "status": "ok",
+        "stage2_value": "EC203",
+        "readings": [
+          "EC203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Analog Circuits",
+        "status": "ok",
+        "stage2_value": "Analog Circuits",
+        "readings": [
+          "Analog Circuits"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "ME191",
+        "status": "ok",
+        "stage2_value": "ME191",
+        "readings": [
+          "ME191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Engineering Graphics",
+        "status": "ok",
+        "stage2_value": "Engineering Graphics",
+        "readings": [
+          "Engineering Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "EE101",
+        "status": "ok",
+        "stage2_value": "EE101",
+        "readings": [
+          "EE101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "AA",
+        "status": "resolved_by_rules",
+        "stage2_value": "AA",
+        "readings": [
+          "AA",
+          "MA"
+        ],
+        "reasons": [
+          "'MA': grade 'MA' is not in the grade scale"
+        ],
+        "suggestion": null
+      },
+      "courses[7].course_code": {
+        "value": "MA203",
+        "status": "ok",
+        "stage2_value": "MA203",
+        "readings": [
+          "MA203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].course_title": {
+        "value": "Discrete Mathematics",
+        "status": "ok",
+        "stage2_value": "Discrete Mathematics",
+        "readings": [
+          "Discrete Mathematics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].grade": {
+        "value": "AA",
+        "status": "resolved_by_rules",
+        "stage2_value": "AA",
+        "readings": [
+          "AA",
+          "MA"
+        ],
+        "reasons": [
+          "'MA': grade 'MA' is not in the grade scale"
+        ],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": false
+  },
+  "dev_18": {
+    "fields": {
+      "institute_name": {
+        "value": "Demo University of Technology",
+        "status": "ok",
+        "stage2_value": "Demo University of Technology",
+        "readings": [
+          "Demo University of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Yash Mishra",
+        "status": "ok",
+        "stage2_value": "Yash Mishra",
+        "readings": [
+          "Yash Mishra"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U24EE107",
+        "status": "ok",
+        "stage2_value": "U24EE107",
+        "readings": [
+          "U24EE107"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electrical Engineering",
+        "readings": [
+          "B.Tech. Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2024",
+        "status": "ok",
+        "stage2_value": "NOV 2024",
+        "readings": [
+          "NOV 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "21",
+        "status": "ok",
+        "stage2_value": "21",
+        "readings": [
+          "21"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "6.95",
+        "status": "ok",
+        "stage2_value": "6.95",
+        "readings": [
+          "6.95"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "6.95",
+        "status": "ok",
+        "stage2_value": "6.95",
+        "readings": [
+          "6.95"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "ME191",
+        "status": "ok",
+        "stage2_value": "ME191",
+        "readings": [
+          "ME191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Engineering Graphics",
+        "status": "ok",
+        "stage2_value": "Engineering Graphics",
+        "readings": [
+          "Engineering Graphics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "ME101",
+        "status": "ok",
+        "stage2_value": "ME101",
+        "readings": [
+          "ME101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Engineering Mechanics",
+        "status": "ok",
+        "stage2_value": "Engineering Mechanics",
+        "readings": [
+          "Engineering Mechanics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "CS301",
+        "status": "ok",
+        "stage2_value": "CS301",
+        "readings": [
+          "CS301"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Operating Systems",
+        "status": "ok",
+        "stage2_value": "Operating Systems",
+        "readings": [
+          "Operating Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "CD",
+        "status": "ok",
+        "stage2_value": "CD",
+        "readings": [
+          "CD"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "MA101",
+        "status": "ok",
+        "stage2_value": "MA101",
+        "readings": [
+          "MA101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Engineering Mathematics I",
+        "status": "ambiguous",
+        "stage2_value": "Engineering Mathematics I",
+        "readings": [
+          "Engineering Mathematics",
+          "Engineering Mathematics I"
+        ],
+        "reasons": [
+          "two different valid readings: 'Engineering Mathematics I', 'Engineering Mathematics'"
+        ],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "MA301",
+        "status": "ok",
+        "stage2_value": "MA301",
+        "readings": [
+          "MA301"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Numerical Methods",
+        "status": "ok",
+        "stage2_value": "Numerical Methods",
+        "readings": [
+          "Numerical Methods"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "CC",
+        "status": "normalized",
+        "stage2_value": "CC",
+        "readings": [
+          "cc",
+          "CC"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CS303",
+        "status": "ok",
+        "stage2_value": "CS303",
+        "readings": [
+          "CS303"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Computer Networks",
+        "status": "ok",
+        "stage2_value": "Computer Networks",
+        "readings": [
+          "Computer Networks"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "HSS101",
+        "status": "ok",
+        "stage2_value": "HSS101",
+        "readings": [
+          "HSS101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Technical Communication",
+        "status": "ok",
+        "stage2_value": "Technical Communication",
+        "readings": [
+          "Technical Communication"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "CC",
+        "status": "normalized",
+        "stage2_value": "CC",
+        "readings": [
+          "cc",
+          "CC"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": false
+  },
+  "dev_19": {
+    "fields": {
+      "institute_name": {
+        "value": "Demo University of Technology",
+        "status": "ok",
+        "stage2_value": "Demo University of Technology",
+        "readings": [
+          "Demo University of Technology"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Yash Mishra",
+        "status": "ok",
+        "stage2_value": "Yash Mishra",
+        "readings": [
+          "Yash Mishra"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U24EE107",
+        "status": "ok",
+        "stage2_value": "U24EE107",
+        "readings": [
+          "U24EE107"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "B.Tech. Electrical Engineering",
+        "readings": [
+          "B.Tech. Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "APR 2025",
+        "status": "ok",
+        "stage2_value": "APR 2025",
+        "readings": [
+          "APR 2025"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "23",
+        "status": "ok",
+        "stage2_value": "23",
+        "readings": [
+          "23"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "8.70",
+        "status": "ok",
+        "stage2_value": "8.70",
+        "readings": [
+          "8.70"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "7.56",
+        "status": "ok",
+        "stage2_value": "7.56",
+        "readings": [
+          "7.56"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "CS305",
+        "status": "ok",
+        "stage2_value": "CS305",
+        "readings": [
+          "CS305"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Software Engineering",
+        "status": "ok",
+        "stage2_value": "Software Engineering",
+        "readings": [
+          "Software Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "EC202",
+        "status": "ok",
+        "stage2_value": "EC202",
+        "readings": [
+          "EC202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Signals and Systems",
+        "status": "ok",
+        "stage2_value": "Signals and Systems",
+        "readings": [
+          "Signals and Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "CS101",
+        "status": "normalized",
+        "stage2_value": "CS101",
+        "readings": [
+          "cs101",
+          "CS101"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Programming Fundamentals",
+        "status": "ok",
+        "stage2_value": "Programming Fundamentals",
+        "readings": [
+          "Programming Fundamentals"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "MA205",
+        "status": "ok",
+        "stage2_value": "MA205",
+        "readings": [
+          "MA205"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Linear Algebra",
+        "status": "ok",
+        "stage2_value": "Linear Algebra",
+        "readings": [
+          "Linear Algebra"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "EE101",
+        "status": "ok",
+        "stage2_value": "EE101",
+        "readings": [
+          "EE101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "BC",
+        "status": "ok",
+        "stage2_value": "BC",
+        "readings": [
+          "BC"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "HSS102",
+        "status": "ok",
+        "stage2_value": "HSS102",
+        "readings": [
+          "HSS102"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Environmental Studies",
+        "status": "ok",
+        "stage2_value": "Environmental Studies",
+        "readings": [
+          "Environmental Studies"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_code": {
+        "value": "CH191",
+        "status": "ok",
+        "stage2_value": "CH191",
+        "readings": [
+          "CH191"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].course_title": {
+        "value": "Chemistry Laboratory",
+        "status": "ok",
+        "stage2_value": "Chemistry Laboratory",
+        "readings": [
+          "Chemistry Laboratory"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].credits": {
+        "value": "1",
+        "status": "ok",
+        "stage2_value": "1",
+        "readings": [
+          "1"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[6].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].course_code": {
+        "value": "CS302",
+        "status": "ok",
+        "stage2_value": "CS302",
+        "readings": [
+          "CS302"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].course_title": {
+        "value": "Database Systems",
+        "status": "ok",
+        "stage2_value": "Database Systems",
+        "readings": [
+          "Database Systems"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[7].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": true
+  },
+  "dev_20": {
+    "fields": {
+      "institute_name": {
+        "value": "Sample National Institute of Engineering",
+        "status": "ok",
+        "stage2_value": "Sample National Institute of Engineering",
+        "readings": [
+          "Sample National Institute of Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Meera Kapoor",
+        "status": "ok",
+        "stage2_value": "Meera Kapoor",
+        "readings": [
+          "Meera Kapoor"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U23CS126",
+        "status": "normalized",
+        "stage2_value": "U23Cs126",
+        "readings": [
+          "U23CS126",
+          "U23Cs126"
+        ],
+        "reasons": [
+          "tidied without losing anything (capital letters or spacing)"
+        ],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Computer Science",
+        "status": "ok",
+        "stage2_value": "B.Tech. Computer Science",
+        "readings": [
+          "B.Tech. Computer Science"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2024",
+        "status": "ok",
+        "stage2_value": "NOV 2024",
+        "readings": [
+          "NOV 2024"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "18",
+        "status": "ok",
+        "stage2_value": "18",
+        "readings": [
+          "18"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "9.44",
+        "status": "ok",
+        "stage2_value": "9.44",
+        "readings": [
+          "9.44"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.71",
+        "status": "ok",
+        "stage2_value": "8.71",
+        "readings": [
+          "8.71"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "HSS-201",
+        "status": "ok",
+        "stage2_value": "HSS-201",
+        "readings": [
+          "HSS-201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Economics for Engineers",
+        "status": "ok",
+        "stage2_value": "Economics for Engineers",
+        "readings": [
+          "Economics for Engineers"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "MA-101",
+        "status": "ok",
+        "stage2_value": "MA-101",
+        "readings": [
+          "MA-101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Engineering Mathematics I",
+        "status": "ambiguous",
+        "stage2_value": "Engineering Mathematics I",
+        "readings": [
+          "Engineering Mathematics",
+          "Engineering Mathematics I"
+        ],
+        "reasons": [
+          "two different valid readings: 'Engineering Mathematics I', 'Engineering Mathematics'"
+        ],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "MA-204",
+        "status": "ok",
+        "stage2_value": "MA-204",
+        "readings": [
+          "MA-204"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Probability and Statistics",
+        "status": "ok",
+        "stage2_value": "Probability and Statistics",
+        "readings": [
+          "Probability and Statistics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "EC-203",
+        "status": "ok",
+        "stage2_value": "EC-203",
+        "readings": [
+          "EC-203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Analog Circuits",
+        "status": "ok",
+        "stage2_value": "Analog Circuits",
+        "readings": [
+          "Analog Circuits"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "EE-101",
+        "status": "ok",
+        "stage2_value": "EE-101",
+        "readings": [
+          "EE-101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CS-202",
+        "status": "ok",
+        "stage2_value": "CS-202",
+        "readings": [
+          "CS-202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Computer Organization",
+        "status": "ok",
+        "stage2_value": "Computer Organization",
+        "readings": [
+          "Computer Organization"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": false
+  },
+  "dev_21": {
+    "fields": {
+      "institute_name": {
+        "value": "Sample National Institute of Engineering",
+        "status": "ok",
+        "stage2_value": "Sample National Institute of Engineering",
+        "readings": [
+          "Sample National Institute of Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "student_name": {
+        "value": "Meera Kapoor",
+        "status": "ok",
+        "stage2_value": "Meera Kapoor",
+        "readings": [
+          "Meera Kapoor"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "enrollment_no": {
+        "value": "U23CS126",
+        "status": "ok",
+        "stage2_value": "U23CS126",
+        "readings": [
+          "U23CS126"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "programme": {
+        "value": "B.Tech. Computer Science",
+        "status": "ok",
+        "stage2_value": "B.Tech. Computer Science",
+        "readings": [
+          "B.Tech. Computer Science"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "semester": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "exam_session": {
+        "value": "NOV 2024",
+        "status": "normalized",
+        "stage2_value": "NoV 2024",
+        "readings": [
+          "NOV 2024",
+          "NoV 2024"
+        ],
+        "reasons": [
+          "the readings differ only in capital letters"
+        ],
+        "suggestion": null
+      },
+      "total_credits": {
+        "value": "18",
+        "status": "ok",
+        "stage2_value": "18",
+        "readings": [
+          "18"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "sgpa": {
+        "value": "9.44",
+        "status": "ok",
+        "stage2_value": "9.44",
+        "readings": [
+          "9.44"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "cgpa": {
+        "value": "8.71",
+        "status": "ok",
+        "stage2_value": "8.71",
+        "readings": [
+          "8.71"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_code": {
+        "value": "HSS-201",
+        "status": "ok",
+        "stage2_value": "HSS-201",
+        "readings": [
+          "HSS-201"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].course_title": {
+        "value": "Economics for Engineers",
+        "status": "ok",
+        "stage2_value": "Economics for Engineers",
+        "readings": [
+          "Economics for Engineers"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].credits": {
+        "value": "2",
+        "status": "ok",
+        "stage2_value": "2",
+        "readings": [
+          "2"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[0].grade": {
+        "value": "BB",
+        "status": "ok",
+        "stage2_value": "BB",
+        "readings": [
+          "BB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_code": {
+        "value": "MA-101",
+        "status": "ok",
+        "stage2_value": "MA-101",
+        "readings": [
+          "MA-101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].course_title": {
+        "value": "Engineering Mathematics I",
+        "status": "ambiguous",
+        "stage2_value": "Engineering Mathematics I",
+        "readings": [
+          "Engineering Mathematics",
+          "Engineering Mathematics I"
+        ],
+        "reasons": [
+          "two different valid readings: 'Engineering Mathematics I', 'Engineering Mathematics'"
+        ],
+        "suggestion": null
+      },
+      "courses[1].credits": {
+        "value": "4",
+        "status": "ok",
+        "stage2_value": "4",
+        "readings": [
+          "4"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[1].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_code": {
+        "value": "MA-204",
+        "status": "ok",
+        "stage2_value": "MA-204",
+        "readings": [
+          "MA-204"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].course_title": {
+        "value": "Probability and Statistics",
+        "status": "ok",
+        "stage2_value": "Probability and Statistics",
+        "readings": [
+          "Probability and Statistics"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[2].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_code": {
+        "value": "EC-203",
+        "status": "ok",
+        "stage2_value": "EC-203",
+        "readings": [
+          "EC-203"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].course_title": {
+        "value": "Analog Circuits",
+        "status": "ok",
+        "stage2_value": "Analog Circuits",
+        "readings": [
+          "Analog Circuits"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[3].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_code": {
+        "value": "EE-101",
+        "status": "ok",
+        "stage2_value": "EE-101",
+        "readings": [
+          "EE-101"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].course_title": {
+        "value": "Basic Electrical Engineering",
+        "status": "ok",
+        "stage2_value": "Basic Electrical Engineering",
+        "readings": [
+          "Basic Electrical Engineering"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[4].grade": {
+        "value": "AA",
+        "status": "ok",
+        "stage2_value": "AA",
+        "readings": [
+          "AA"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_code": {
+        "value": "CS-202",
+        "status": "ok",
+        "stage2_value": "CS-202",
+        "readings": [
+          "CS-202"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].course_title": {
+        "value": "Computer Organization",
+        "status": "ok",
+        "stage2_value": "Computer Organization",
+        "readings": [
+          "Computer Organization"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].credits": {
+        "value": "3",
+        "status": "ok",
+        "stage2_value": "3",
+        "readings": [
+          "3"
+        ],
+        "reasons": [],
+        "suggestion": null
+      },
+      "courses[5].grade": {
+        "value": "AB",
+        "status": "ok",
+        "stage2_value": "AB",
+        "readings": [
+          "AB"
+        ],
+        "reasons": [],
+        "suggestion": null
+      }
+    },
+    "issues": [],
+    "skipped_rules": [],
+    "has_record": false
+  },
+  "_cross_card_issues": [
+    {
+      "rule": "same_semester_agrees",
+      "cards": [
+        "dev_16",
+        "dev_17"
+      ],
+      "fields": [
+        "dev_16:courses[4].grade",
+        "dev_16:sgpa",
+        "dev_16:cgpa",
+        "dev_17:courses[4].grade",
+        "dev_17:sgpa",
+        "dev_17:cgpa"
+      ],
+      "cause": "document",
+      "message": "course EC203: grade CC against AB; SGPA 7.96 against 8.35; CGPA 7.66 against 7.85"
+    },
+    {
+      "rule": "cgpa_follows_history",
+      "cards": [
+        "dev_18",
+        "dev_19"
+      ],
+      "fields": [
+        "dev_19:cgpa"
+      ],
+      "cause": "reading",
+      "message": "printed CGPA is 7.56, but the courses of semesters 1 to 2 give 7.86"
+    }
+  ]
+}
