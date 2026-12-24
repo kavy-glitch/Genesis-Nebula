@@ -38,13 +38,23 @@ requirements:
       - id: R1.3
         text: "Stage 3 validates the fields with independent rules and schemas"
         phases: [4]
-        status: not_started
-        evidence: []
+        status: done
+        evidence:
+          - src/nebula/validation/card.py
+          - src/nebula/validation/fields.py
+          - src/nebula/schema.py
+          - tests/test_validation.py
+          - reports/validation_dev_scores.json
       - id: R1.4
         text: "Confidence is measured and calibrated against real accuracy on labelled data"
         phases: [5]
-        status: not_started
-        evidence: []
+        status: done
+        evidence:
+          - src/nebula/evaluation/calibration.py
+          - src/nebula/routing/calibrate.py
+          - config/calibration.json
+          - reports/calibration_dev.json
+          - tests/test_calibration.py
 
   R2:
     title: "Conflict detection and an automation boundary"
@@ -52,23 +62,37 @@ requirements:
       - id: R2.1
         text: "Conflicts inside one card are detected and flagged"
         phases: [4]
-        status: not_started
-        evidence: []
+        status: done
+        evidence:
+          - src/nebula/validation/rules.py
+          - src/nebula/validation/card.py
+          - tests/test_validation.py
+          - reports/validation_dev_scores.json
       - id: R2.2
         text: "Conflicts between cards of the same student are detected and flagged (first to be cut if the schedule slips)"
         phases: [4]
-        status: not_started
-        evidence: []
+        status: done
+        evidence:
+          - src/nebula/validation/crosscard.py
+          - tests/test_validation.py
+          - reports/validation_dev_scores.json
       - id: R2.3
         text: "One clear rule decides what is accepted automatically and what goes to a human"
         phases: [5]
-        status: not_started
-        evidence: []
+        status: done
+        evidence:
+          - src/nebula/routing/boundary.py
+          - config/automation.yaml
+          - tests/test_routing.py
       - id: R2.4
         text: "The rule is justified with evidence from the labelled test set"
         phases: [5]
-        status: not_started
-        evidence: []
+        # justified on the dev split of the labelled set; checked on the sealed test split in Phase 7 (R4.3)
+        status: done
+        evidence:
+          - reports/routing_dev_scores.json
+          - reports/calibration_dev.json
+          - tests/test_routing.py
 
   R3:
     title: "Review app (Streamlit or Gradio)"

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "fitted_on": "dev",
+    "cards": 21,
+    "fields": 737
+  },
+  "classes": {
+    "agreed": {
+      "right": 699,
+      "total": 699
+    },
+    "ambiguous": {
+      "right": 6,
+      "total": 7
+    },
+    "invalid": {
+      "right": 0,
+      "total": 2
+    },
+    "missing": {
+      "right": 0,
+      "total": 1
+    },
+    "normalized": {
+      "right": 16,
+      "total": 16
+    },
+    "ok_flagged": {
+      "right": 2,
+      "total": 2
+    },
+    "resolved_by_rules": {
+      "right": 10,
+      "total": 10
+    }
+  }
+}

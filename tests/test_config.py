@@ -25,6 +25,11 @@ def test_default_config_loads_the_expected_scale():
     assert len(config.grade_scale) == 8
 
 
+def test_gpa_formatting_and_tolerance_have_sensible_defaults():
+    config = load_grading()
+    assert config.gpa_decimals == 2 and config.gpa_tolerance == 0.01
+
+
 def test_every_grade_point_is_inside_the_gpa_range():
     config = load_grading()
     low, high = config.gpa_range

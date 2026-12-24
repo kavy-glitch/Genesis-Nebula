@@ -1,0 +1,190 @@
+{
+  "policy": {
+    "target_error_rate": 0.01,
+    "confidence_level": 0.95
+  },
+  "raw_confidence": {
+    "reliability": [
+      {
+        "from": 0.0,
+        "to": 0.2,
+        "fields": 10,
+        "mean_confidence": 0.0132,
+        "accuracy": 0.4
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "fields": 12,
+        "mean_confidence": 0.2912,
+        "accuracy": 0.8333
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "fields": 16,
+        "mean_confidence": 0.4505,
+        "accuracy": 0.75
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "fields": 8,
+        "mean_confidence": 0.7497,
+        "accuracy": 1.0
+      },
+      {
+        "from": 0.8,
+        "to": 0.9,
+        "fields": 27,
+        "mean_confidence": 0.8743,
+        "accuracy": 1.0
+      },
+      {
+        "from": 0.9,
+        "to": 1.0,
+        "fields": 664,
+        "mean_confidence": 0.9694,
+        "accuracy": 1.0
+      }
+    ],
+    "brier": 0.0209,
+    "ece": 0.0555
+  },
+  "classes": [
+    {
+      "class": "agreed",
+      "fields": 699,
+      "right": 699,
+      "interval": [
+        0.9945,
+        1.0
+      ],
+      "probability": 0.9986,
+      "automatic": true
+    },
+    {
+      "class": "normalized",
+      "fields": 16,
+      "right": 16,
+      "interval": [
+        0.8064,
+        1.0
+      ],
+      "probability": 0.9444,
+      "automatic": false
+    },
+    {
+      "class": "resolved_by_rules",
+      "fields": 10,
+      "right": 10,
+      "interval": [
+        0.7225,
+        1.0
+      ],
+      "probability": 0.9167,
+      "automatic": false
+    },
+    {
+      "class": "ambiguous",
+      "fields": 7,
+      "right": 6,
+      "interval": [
+        0.4869,
+        0.9743
+      ],
+      "probability": 0.7778,
+      "automatic": false
+    },
+    {
+      "class": "ok_flagged",
+      "fields": 2,
+      "right": 2,
+      "interval": [
+        0.3424,
+        1.0
+      ],
+      "probability": 0.75,
+      "automatic": false
+    },
+    {
+      "class": "invalid",
+      "fields": 2,
+      "right": 0,
+      "interval": [
+        0.0,
+        0.6576
+      ],
+      "probability": 0.25,
+      "automatic": false
+    },
+    {
+      "class": "missing",
+      "fields": 1,
+      "right": 0,
+      "interval": [
+        0.0,
+        0.7935
+      ],
+      "probability": 0.3333,
+      "automatic": false
+    }
+  ],
+  "leave_one_card_out": {
+    "raw": {
+      "brier": 0.0266,
+      "ece": 0.0663
+    },
+    "calibrated": {
+      "brier": 0.0031,
+      "ece": 0.0094
+    }
+  },
+  "sensitivity": [
+    {
+      "target_error_rate": 0.2,
+      "classes": [
+        "agreed",
+        "normalized"
+      ],
+      "auto_fields": 715,
+      "wrong": 0
+    },
+    {
+      "target_error_rate": 0.05,
+      "classes": [
+        "agreed"
+      ],
+      "auto_fields": 699,
+      "wrong": 0
+    },
+    {
+      "target_error_rate": 0.02,
+      "classes": [
+        "agreed"
+      ],
+      "auto_fields": 699,
+      "wrong": 0
+    },
+    {
+      "target_error_rate": 0.01,
+      "classes": [
+        "agreed"
+      ],
+      "auto_fields": 699,
+      "wrong": 0
+    },
+    {
+      "target_error_rate": 0.005,
+      "classes": [],
+      "auto_fields": 0,
+      "wrong": 0
+    },
+    {
+      "target_error_rate": 0.001,
+      "classes": [],
+      "auto_fields": 0,
+      "wrong": 0
+    }
+  ]
+}

@@ -61,6 +61,23 @@ class ExtractedCard:
     def confidences(self) -> Dict[str, float]:
         return {key: reading.confidence for key, reading in self.fields.items()}
 
+    @classmethod
+    def from_dict(cls, data: dict) -> "ExtractedCard":
+        """Rebuild a card from to_dict() output. The engines' separate readings (per_engine) are not kept."""
+        fields = {
+            key: FieldReading(
+                key=key,
+                value=item["value"],
+                confidence=float(item["confidence"]),
+                box=tuple(item["box"]) if item.get("box") else None,
+                engines=dict(item["engines"]),
+                flags=list(item.get("flags", [])),
+            )
+            for key, item in data.items()
+        }
+        rows = [int(key[len("courses[") : key.index("]")]) for key in fields if key.startswith("courses[")]
+        return cls(fields, (max(rows) + 1) if rows else 0, {})
+
     def to_dict(self) -> dict:
         return {
             key: {
