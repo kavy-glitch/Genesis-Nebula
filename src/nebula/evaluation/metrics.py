@@ -67,6 +67,7 @@ class FieldResult:
     predicted: Optional[str]
     truth: str
     confidence: Optional[float] = None  # the system's confidence in this field, when it has one
+    predicted_key: Optional[str] = None  # the key of the predicted field that was lined up with this true field
 
     @property
     def group(self) -> str:
@@ -123,7 +124,7 @@ def score_card(
     predicted = predicted or {}
     results: List[FieldResult] = []
 
-    def add(key: str, name: str, predicted_value: Any, truth_value: Any, confidence: Optional[float] = None) -> None:
+    def add(key: str, name: str, predicted_value: Any, truth_value: Any, confidence: Optional[float] = None, predicted_key: Optional[str] = None) -> None:
         results.append(
             FieldResult(
                 key=key,
@@ -132,11 +133,12 @@ def score_card(
                 predicted=None if predicted_value is None else _squash(predicted_value),
                 truth=_squash(truth_value),
                 confidence=confidence,
+                predicted_key=predicted_key,
             )
         )
 
     for name in HEADER_FIELDS + SUMMARY_FIELDS:
-        add(name, name, predicted.get(name), getattr(truth, name), None if confidences is None else confidences.get(name, 0.0))
+        add(name, name, predicted.get(name), getattr(truth, name), None if confidences is None else confidences.get(name, 0.0), name)
 
     predicted_rows = predicted.get("courses") or []
     pairs = align_rows(predicted_rows, truth.courses)
@@ -146,7 +148,8 @@ def score_card(
             confidence = None
             if confidences is not None:
                 confidence = confidences.get(course_field_key(pairs[index], name), 0.0) if index in pairs else 0.0
-            add(course_field_key(index, name), name, predicted_row.get(name), getattr(truth_row, name), confidence)
+            predicted_key = course_field_key(pairs[index], name) if index in pairs else None
+            add(course_field_key(index, name), name, predicted_row.get(name), getattr(truth_row, name), confidence, predicted_key)
 
     missing = len(truth.courses) - len(pairs)
     spurious = len(predicted_rows) - len(pairs)

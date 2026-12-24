@@ -8,15 +8,15 @@ Built for **Genesis 2.0** (CEV × ACM SVNIT), Data & AI track, Problem Statement
 
 ## Status
 
-Phase 3 is complete.
+Phase 5 is complete.
 
 | Component | Status |
 |---|---|
 | Labelled test set and baseline | ✅ Done |
 | Stage 1: image cleaning | ✅ Done |
 | Stage 2: text extraction | ✅ Done |
-| Validation | ⏳ Planned |
-| Confidence routing | ⏳ Planned |
+| Stage 3: validation | ✅ Done |
+| Confidence routing | ✅ Done |
 | Human review | ⏳ Planned |
 
 ## Quick start
@@ -74,6 +74,9 @@ python -m pytest -q
 | Try extraction on a few cards | `python -m nebula.extraction.run --split dev --only dev_01,dev_02` |
 | Check the baseline runs on the test split (no scores) | `python -m nebula.evaluation.run_baseline --split test --check` |
 | Rebuild the frozen test set | `python -m nebula.dataset.build --force` |
+| Run validation on saved extraction results | `python -m nebula.validation.run --split dev` |
+| Calibrate confidence | `python -m nebula.routing.calibrate` |
+| Apply the automation boundary | `python -m nebula.routing.run` |
 
 ## Data
 

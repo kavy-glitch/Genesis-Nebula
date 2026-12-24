@@ -29,6 +29,8 @@ class GradingConfig(BaseModel):
     semester_range: Tuple[int, int]
     credits_per_course_range: Tuple[float, float]
     gpa_range: Tuple[float, float]
+    gpa_decimals: int = 2  # SGPA and CGPA are printed with this many decimal places
+    gpa_tolerance: float = 0.01  # how far a printed GPA may be from the recomputed one (rounding conventions differ)
 
     @field_validator("grade_scale")
     @classmethod

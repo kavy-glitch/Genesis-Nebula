@@ -2,6 +2,7 @@
 import pytest
 from pydantic import ValidationError
 
+from nebula.schema import validate_field
 from nebula.schema import (
     COURSE_FIELDS,
     HEADER_FIELDS,
@@ -103,3 +104,55 @@ def test_unknown_field_is_rejected():
 def test_scope_lists_match_the_models():
     assert set(HEADER_FIELDS) | set(SUMMARY_FIELDS) | {"courses"} == set(GradeCardRecord.model_fields)
     assert set(COURSE_FIELDS) == set(CourseRow.model_fields)
+
+
+@pytest.mark.parametrize(
+    "name, value",
+    [
+        ("student_name", "Asha Verma"),
+        ("student_name", "A. Kumar"),
+        ("student_name", "Mary-Anne O'Neil"),
+        ("institute_name", "Example Institute of Technology"),
+        ("programme", "B.Tech. Electronics and Communication"),
+        ("exam_session", "NOV 2025"),
+        ("exam_session", "Nov-Dec 2025"),
+        ("course_title", "Engineering Mathematics I"),
+        ("semester", "3"),
+        ("sgpa", "9.14"),
+        ("grade", "AA"),
+    ],
+)
+def test_real_values_pass_the_single_field_check(name, value):
+    validate_field(name, value)
+
+
+@pytest.mark.parametrize(
+    "name, value",
+    [
+        ("student_name", "Rohan 'Trivedi"),  # a stray apostrophe
+        ("student_name", "Asha V3rma"),  # a digit inside a name
+        ("institute_name", "Sample Institute ~<"),  # logo junk
+        ("programme", "B.Tech. Civil|"),
+        ("exam_session", "NOV 2O25"),  # a letter O in the year
+        ("exam_session", "2025"),
+        ("semester", "A"),
+        ("sgpa", "8.6O"),
+        ("sgpa", "8"),  # GPAs are printed with two decimals
+        ("grade", "cc"),
+        ("enrollment_no", "U22Mc003"),
+        ("course_title", "Data ~ Structures"),
+    ],
+)
+def test_typical_misreads_fail_the_single_field_check(name, value):
+    with pytest.raises(ValueError):
+        validate_field(name, value)
+
+
+def test_a_valid_value_comes_back_as_its_proper_type_and_a_rejection_says_why():
+    assert validate_field("sgpa", "9.14") == 9.14 and validate_field("semester", "3") == 3
+    with pytest.raises(ValueError, match="not in the grade scale"):
+        validate_field("grade", "ZZ")
+
+
+def test_the_record_still_accepts_a_gpa_given_as_a_number():
+    assert GradeCardRecord(**make_record(cgpa=8.0)).cgpa == 8.0  # the decimals rule applies to printed text, not to numbers

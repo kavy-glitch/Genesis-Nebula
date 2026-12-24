@@ -19,3 +19,5 @@ course_code_pattern: '^[A-Z]{2,4}-?\d{3}$'        # shape, e.g. CS201 or MA-203
 semester_range: [1, 10]
 credits_per_course_range: [0, 10]
 gpa_range: [0, 10]
+gpa_decimals: 2        # SGPA and CGPA are printed with exactly this many decimal places
+gpa_tolerance: 0.01   # printed SGPA/CGPA may differ from the recomputed value by this much (rounding conventions differ)

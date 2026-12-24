@@ -63,3 +63,35 @@ Every open decision gets one entry: what we chose and why, in one or two lines. 
 **D30 (Phase 3): Stage 2's confidence deliberately ignores formats and arithmetic.** Whether an ID matches its pattern, or an SGPA matches the course table, is Stage 3's business. Stage 3 must stay independent of how the values were read.
 
 **D31 (Phase 3): Known limits.** Both engines read the same Stage 1 picture, so a Stage 1 mistake (an erased stroke) can be shared by both. Two engines can agree on a wrong value (none did on dev, but 21 cards cannot show how rare that is). When the engines disagree, the more confident engine's value was right in 24 of 35 dev cases, which is why Stage 3 arbitrates instead of trusting that default.
+
+**D32 (Phase 4): Stage 3 judges values, not readings.** It uses one definition of each field (the types in `schema.py`, shared with the labels), the arithmetic rules and the cross-card rules. It never looks at Stage 2's confidence (a test checks that), and it may choose between the two engines' candidate readings but never invents characters.
+
+**D33 (Phase 4): Every field ends with one status.** `ok`: one valid reading, or both engines gave the same valid value. `normalized`: valid after a lossless tidy-up. `resolved_by_rules`: the engines differed and the rules left exactly one valid choice. `ambiguous`: two different valid readings, and the rules cannot choose. `invalid`: every reading breaks the rules. `missing`: nothing was read. Only the first three leave exactly one valid value.
+
+**D34 (Phase 4): Only lossless tidy-ups.** Extra spaces; capital letters for fields whose schema is capitals only (enrollment number, course code, grade); and, when two valid readings differ only in capitals, the regularly capitalised one ("NOV", not "NoV"). A letter O in place of a zero is not repaired, because repairing would be guessing.
+
+**D35 (Phase 4): New format rules.** GPAs are printed with exactly two decimals (configurable, `gpa_decimals`). This was added after dev showed a CGPA read as "8" passing as a valid number. Names, institute, programme, course titles and exam sessions also have shape rules, which catch a stray apostrophe, logo junk and a letter O in a year.
+
+**D36 (Phase 4): Arithmetic can break ties.** When a grade, credit figure, SGPA or total has two valid readings, every combination of candidates is tried against the card's own sums. If exactly one combination makes the card add up it wins (an accidental fit is unlikely); with none or several it stays ambiguous. More than 64 combinations are left to a human.
+
+**D37 (Phase 4): Rules inside one card.** SGPA equals the credit-weighted grade points rounded half-up (tolerance 0.01, `gpa_tolerance`, since institutes round differently); total credits equal the sum; CGPA equals SGPA in semester 1; no course is listed twice. A rule whose inputs are not valid is listed as skipped, never as passed. The rule code is separate from the data generator's SGPA code on purpose, so one shared bug cannot hide itself.
+
+**D38 (Phase 4): Rules across cards (settles D5 b).** Cards are grouped by enrollment number. They must show the same name, programme and institute; two cards for one semester must agree (the same card scanned twice is fine); and when the cards for semesters 1 to s are all present, the CGPA on semester s must follow from all their courses. Only fields with one valid value are compared. A card whose enrollment number is uncertain is not grouped, which is a known limit.
+
+**D39 (Phase 4): Every issue says whether it looks like a document problem or a reading problem.** 'Document' means every involved field was read cleanly (status ok, no Stage 2 flag); otherwise 'reading'. It is a hint for the reviewer, not a verdict.
+
+**D40 (Phase 4): Suggestions, never fills.** A missing or unusable SGPA, credit total or semester-1 CGPA gets a value worked out from the other fields, for a human to confirm. It is shown, not applied.
+
+**D41 (Phase 4): Reference lists are not built.** Lists of known institutes, programmes or a course catalogue (code to title to credits) would settle the ambiguous text fields that remain. They are left out because real lists differ per institute, and building them from the synthetic generator's own pools would flatter the results. Ambiguous fields go to a human instead.
+
+**D42 (Phase 5): Trust classes, not a fitted curve.** Errors are too rare on dev (a handful) to fit a detailed score-to-probability curve without fitting noise. Fields are grouped by Stage 3 status and Stage 2 flags (`agreed`, `ok_flagged`, `normalized`, `resolved_by_rules`, `ambiguous`, `invalid`, `missing`) and each group's record is counted.
+
+**D43 (Phase 5): Calibrated probability** is (right + 1) / (total + 2) for the field's class, fitted on dev and saved in `config/calibration.json`. Checked leave-one-card-out: calibration error 0.009 and Brier 0.003, against 0.066 and 0.027 for the raw Stage 2 score.
+
+**D44 (Phase 5): The boundary** (see plan section 10): one valid value, a proven class (95% lower bound on accuracy of at least 99%), and no rule flag. A card is automatic only if all its fields are and no cross-card conflict involves it.
+
+**D45 (Phase 5): Why 1% errors at 95% certainty.** 699 error-free `agreed` fields put the worst-case error rate near 0.55%, so a 1% target can be shown and a 0.5% target cannot. A stricter target would automate nothing until more labelled data exist. After adding data, refit with `python -m nebula.routing.calibrate`; a class graduates to automatic only when its own record proves it.
+
+**D46 (Phase 5): The raw Stage 2 score is not part of the rule.** It is measured and its miscalibration reported, and it acts through the flags. With no wrong `agreed` field on dev there is nothing to show that a score cut-off inside that class would help (lowest 0.67, median 0.98).
+
+**D47 (Phase 5): The sealed test split is not used to set the boundary.** Phase 7 applies the dev-fitted boundary to the test split. If the error rate among automatic fields exceeds the target there, that goes in the "What Failed" report rather than into a quiet retune.

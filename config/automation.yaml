@@ -1,0 +1,8 @@
+# The automation boundary: how sure we must be before a value is accepted without a human.
+#
+# A group of fields (a "trust class", see docs/DECISIONS.md D42) is accepted automatically only when the labelled data
+# show, with confidence_level certainty, that its error rate is at most target_error_rate.
+# Tighten target_error_rate for stricter automation; it only takes effect as fast as evidence accumulates.
+
+target_error_rate: 0.01   # at most 1 in 100 automatically accepted values may be wrong ...
+confidence_level: 0.95    # ... and we must be 95% sure of that, given the labelled evidence

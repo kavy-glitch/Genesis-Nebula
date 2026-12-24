@@ -154,6 +154,16 @@ def test_confidences_follow_the_row_alignment():
     assert all(item.confidence is None for item in score_card(predicted, TRUTH)[0])  # no confidences given
 
 
+def test_each_true_field_remembers_which_predicted_field_it_was_lined_up_with():
+    predicted = perfect_prediction()
+    del predicted["courses"][0]
+    fields, _, _ = score_card(predicted, TRUTH)
+    by_key = {item.key: item.predicted_key for item in fields}
+    assert by_key["sgpa"] == "sgpa"
+    assert by_key["courses[1].grade"] == "courses[0].grade"  # the second true row is the first predicted row
+    assert by_key["courses[0].grade"] is None  # the skipped row has nothing to line up with
+
+
 def test_field_key_helpers():
     keys = field_keys(TRUTH)
     assert len(keys) == 17
