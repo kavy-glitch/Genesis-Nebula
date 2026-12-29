@@ -170,8 +170,9 @@ requirements:
       - id: R5.2
         text: "Every module is reviewed by a teammate who did not write it, and the review is recorded"
         phases: [2, 3, 4, 5, 6]
-        status: not_started
-        evidence: []
+        status: in_progress
+        evidence:
+          - CHECKS.md
       - id: R5.3
         text: "The pipeline holds up when another team tries to break it (swap-repos session)"
         phases: [8]
