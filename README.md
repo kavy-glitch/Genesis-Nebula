@@ -85,8 +85,6 @@ The frozen set contains 47 synthetic grade cards, each with a JSON label. The **
 
 ## Project structure
 
-## Project structure
-
 ```text
 ├── assets/fonts/     Bundled fonts
 ├── config/           Grade scale, format patterns, calibration and automation policy
