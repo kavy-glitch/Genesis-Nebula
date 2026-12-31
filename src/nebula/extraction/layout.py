@@ -19,7 +19,7 @@ import re
 import statistics
 from dataclasses import dataclass, field
 from difflib import SequenceMatcher
-from typing import Dict, List, Optional, Sequence, Tuple
+from typing import Dict, FrozenSet, List, Mapping, Optional, Sequence, Tuple
 
 from nebula.extraction.engines import Box, Word
 from nebula.schema import COURSE_FIELDS, HEADER_FIELDS, SUMMARY_FIELDS
@@ -42,9 +42,23 @@ SINGLE_WORD_FIELDS = {"enrollment_no", "semester", "total_credits", "sgpa", "cgp
 SHAPES = {"semester": r"\d", "total_credits": r"\d", "sgpa": r"\d", "cgpa": r"\d", "enrollment_no": r"[A-Za-z]\d"}
 SEPARATORS = ":;="
 EDGE_JUNK = " :;=|*>_~[]<"  # characters that are never part of a value's edge (stray ink, borders, colons)
+MAX_LABEL_WORDS = 4  # the longest label, in words
 LABEL_MATCH = 0.85  # how closely a word must match a label (one wrong character is fine in a long label)
 HEADER_WORDS = {"code", "title", "subject", "credits", "grade"}
 FOOTER_WORDS = ("gradepoints", "dateofissue", "controller", "computergenerated")
+
+
+@dataclass(frozen=True)
+class LayoutSpec:
+    """What changes from one card format to another. Everything else in this parser is shared by all formats."""
+
+    labels: Mapping[str, Tuple[str, ...]]  # field -> accepted spellings, lower case, no spaces or punctuation
+    header_words: FrozenSet[str]  # a line with two or more of these is the table's header row
+    columns: Tuple[str, ...]  # table columns left to right: course fields, or "skip" (e.g. a serial number)
+    footer_words: Tuple[str, ...] = FOOTER_WORDS
+
+
+STANDARD_LAYOUT = LayoutSpec(LABELS, frozenset(HEADER_WORDS), COURSE_FIELDS)
 
 
 @dataclass
@@ -108,12 +122,12 @@ def _mean(values: Sequence[float]) -> float:
     return sum(values) / len(values) if values else 0.0
 
 
-def split_glued(words: Sequence[Word]) -> List[Word]:
+def split_glued(words: Sequence[Word], spec: LayoutSpec = STANDARD_LAYOUT) -> List[Word]:
     """Split a word such as 'CGPA:8.49' into 'CGPA:' and '8.49', when the first part is a known label."""
     result: List[Word] = []
     for word in words:
         match = re.fullmatch(r"([^:;=]+[:;=])([^:;=]+)", word.text)
-        if match and find_labels([Word(match.group(1), word.box, word.confidence)]):
+        if match and find_labels([Word(match.group(1), word.box, word.confidence)], spec):
             left_text, right_text = match.groups()
             left, top, right, bottom = word.box
             cut = left + (right - left) * len(left_text) / len(word.text)
@@ -142,22 +156,22 @@ def group_lines(words: Sequence[Word]) -> List[Line]:
     return [Line(sorted(group, key=lambda word: word.box[0])) for group in lines]
 
 
-def find_labels(words: Sequence[Word]) -> List[Tuple[int, int, str]]:
+def find_labels(words: Sequence[Word], spec: LayoutSpec = STANDARD_LAYOUT) -> List[Tuple[int, int, str]]:
     """Label words in a line as (first word, one past the last word, field), left to right, never overlapping."""
     norms = [_norm(word.text) for word in words]
     found = []
-    for name, spellings in LABELS.items():
+    for name, spellings in spec.labels.items():
         for spelling in spellings:
             for start in range(len(words)):
                 joined = ""
-                for end in range(start, min(start + 4, len(words))):
+                for end in range(start, min(start + MAX_LABEL_WORDS, len(words))):
                     joined += norms[end]
                     if joined and SequenceMatcher(None, joined, spelling).ratio() >= LABEL_MATCH:
                         ratio = SequenceMatcher(None, joined, spelling).ratio()
-                        found.append((ratio, -(end - start), start, end + 1, name))
-    found.sort(reverse=True)  # best match first; among equals, the shorter one
+                        found.append((ratio, len(spelling), -(end - start), start, end + 1, name))
+    found.sort(reverse=True)  # best match, then the longer label ("Term Index" over "Term"), then the fewer words
     chosen, used = [], set()
-    for _, _, start, end, name in found:
+    for _, _, _, start, end, name in found:
         if not used.intersection(range(start, end)):
             chosen.append((start, end, name))
             used.update(range(start, end))
@@ -183,9 +197,9 @@ class _Candidate:
     order: int
 
 
-def _candidates(line: Line, order: int) -> List[_Candidate]:
+def _candidates(line: Line, order: int, spec: LayoutSpec) -> List[_Candidate]:
     words = line.words
-    matches = find_labels(words)
+    matches = find_labels(words, spec)
     found = []
     for index, (start, end, name) in enumerate(matches):
         stop = matches[index + 1][0] if index + 1 < len(matches) else len(words)
@@ -242,60 +256,54 @@ def _institute(lines: Sequence[Line], details_top: float) -> Reading:
     return Reading(" ".join(text for _, text in kept), _mean([word.confidence for word, _ in kept]), _union([word.box for word, _ in kept]))
 
 
-def _is_header(line: Line) -> bool:
-    return len({_norm(word.text) for word in line.words} & HEADER_WORDS) >= 2
+def _is_header(line: Line, spec: LayoutSpec) -> bool:
+    return len({_norm(word.text) for word in line.words} & spec.header_words) >= 2
 
 
-def _ends_the_table(line: Line) -> bool:
-    if any(name in SUMMARY_LABELS for _, _, name in find_labels(line.words)):
+def _ends_the_table(line: Line, spec: LayoutSpec) -> bool:
+    if any(name in SUMMARY_LABELS for _, _, name in find_labels(line.words, spec)):
         return True
     squashed = _norm(line.words and " ".join(word.text for word in line.words))
-    return any(marker in squashed for marker in FOOTER_WORDS)
+    return any(marker in squashed for marker in spec.footer_words)
 
 
-def _rows(lines: Sequence[Line], details_bottom: float) -> List[RowReading]:
+def _rows(lines: Sequence[Line], details_bottom: float, spec: LayoutSpec) -> List[RowReading]:
     """Table rows: every line between the table header and the totals that has a code, a title, credits and a grade."""
-    start = next((i for i, line in enumerate(lines) if line.top >= details_bottom and _is_header(line)), None)
+    start = next((i for i, line in enumerate(lines) if line.top >= details_bottom and _is_header(line, spec)), None)
     if start is None:  # no header found: begin right after the details block
         start = next((i for i, line in enumerate(lines) if line.top >= details_bottom), len(lines)) - 1
+    title_at = spec.columns.index("course_title")  # the only column that may hold several words
+    before, after = spec.columns[:title_at], spec.columns[title_at + 1 :]
     rows = []
     for line in lines[start + 1 :]:
-        if _ends_the_table(line):
+        if _ends_the_table(line, spec):
             break
-        if _is_header(line):
+        if _is_header(line, spec):
             continue
         tokens = _kept(line.words)
-        if len(tokens) < 4:
-            continue  # too few words to tell code, title, credits and grade apart
-        (code_word, code), (credit_word, credits), (grade_word, grade) = tokens[0], tokens[-2], tokens[-1]
-        title = tokens[1:-2]
+        if len(tokens) < len(spec.columns):
+            continue  # too few words to tell the columns apart
+        title = tokens[len(before) : len(tokens) - len(after)]
 
         def cell(text: str, words: Sequence[Word]) -> Reading:
             return Reading(text, _mean([word.confidence for word in words]), _union([word.box for word in words]))
 
-        rows.append(
-            RowReading(
-                centre=line.centre,
-                height=line.height,
-                cells={
-                    "course_code": cell(code, [code_word]),
-                    "course_title": cell(" ".join(text for _, text in title), [word for word, _ in title]),
-                    "credits": cell(credits, [credit_word]),
-                    "grade": cell(grade, [grade_word]),
-                },
-            )
-        )
+        cells = {"course_title": cell(" ".join(text for _, text in title), [word for word, _ in title])}
+        for name, (word, text) in list(zip(before, tokens)) + list(zip(after, tokens[len(tokens) - len(after) :])):
+            if name in COURSE_FIELDS:
+                cells[name] = cell(text, [word])
+        rows.append(RowReading(centre=line.centre, height=line.height, cells=cells))
     return rows
 
 
-def parse_card(words: Sequence[Word]) -> ParsedCard:
+def parse_card(words: Sequence[Word], spec: LayoutSpec = STANDARD_LAYOUT) -> ParsedCard:
     """Read every in-scope field from one engine's words."""
-    lines = group_lines(split_glued(words))
+    lines = group_lines(split_glued(words, spec))
     candidates: List[_Candidate] = []
     detail_lines = []
     for order, line in enumerate(lines):
-        candidates.extend(_candidates(line, order))
-        if any(name in DETAIL_FIELDS for _, _, name in find_labels(line.words)):
+        candidates.extend(_candidates(line, order, spec))
+        if any(name in DETAIL_FIELDS for _, _, name in find_labels(line.words, spec)):
             detail_lines.append(line)
 
     fields = {name: Reading(None, 0.0) for name in HEADER_FIELDS + SUMMARY_FIELDS}
@@ -304,4 +312,4 @@ def parse_card(words: Sequence[Word]) -> ParsedCard:
     details_bottom = max((line.bottom for line in detail_lines), default=0.0)
     if lines:
         fields["institute_name"] = _institute(lines, details_top)
-    return ParsedCard(fields, _rows(lines, details_bottom))
+    return ParsedCard(fields, _rows(lines, details_bottom, spec))

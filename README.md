@@ -8,7 +8,7 @@ Built for **Genesis 2.0** (CEV × ACM SVNIT), Data & AI track, Problem Statement
 
 ## Status
 
-Phase 5 is complete.
+Phase 5 and the Week 3 code (routing, storage, batch, templates) are complete. The LLM step has been tested with a stand-in only, not yet with a real model.
 
 | Component | Status |
 |---|---|
@@ -17,7 +17,9 @@ Phase 5 is complete.
 | Stage 2: text extraction | ✅ Done |
 | Stage 3: validation | ✅ Done |
 | Confidence routing | ✅ Done |
-| Human review | ⏳ Planned |
+| Routing, SQLite storage and batch processing | ✅ Done |
+| Templates for new formats (local LLM + approval) | ✅ Code done, real model untested |
+| Human review app | ⏳ Planned (Week 4) |
 
 ## Quick start
 
@@ -79,6 +81,33 @@ python -m pytest -q
 | Apply the automation boundary | `python -m nebula.routing.run` |
 | Run full pipeline live on one or more unseen images | `python -m nebula.inspect path/to/card1.png [card2.png] --json` |
 
+## Batch processing (Week 3)
+
+```bash
+python -m nebula.dataset.bulk --count 500 --out data/bulk --broken 5   # fictional test files
+python batch.py data/bulk --workers 4 --summary reports/batch_500.json
+```
+
+- Every record gets `AUTO_ACCEPT` or `HUMAN_REVIEW` with reasons, and is stored in `nebula.db`. Review records have `review_status = PENDING`.
+- One bad file is marked `FAILED` and the rest continue. After an interruption, run the same command again. `--retry-failed` tries failed files again.
+- A file with the same bytes as a stored one is counted as a duplicate. A second scan of the same card is a separate record.
+- In the summary, `accepted` and `review` count this run; `database_accepted` and `database_review` count everything stored.
+- Do not run the batch on `data/samples` while the test split is sealed: it holds the test cards too.
+
+## New formats (local LLM)
+
+Install [Ollama](https://ollama.com), then `ollama pull phi3.5` (MIT licence). Set `NEBULA_LLM_MODEL` to use another model. `--no-llm` switches it off; known formats work without it.
+
+1. The batch meets an unknown format, saves one `DRAFT` template and sends those records to review.
+2. `python approve.py` lists drafts. `python approve.py <id> --by YourName` shows what the draft reads on documents of that format and asks you to approve it (`--reject` throws it away). To correct a draft, edit `config/templates/<id>.json`.
+3. Run the batch again on the same folder. If Ollama was off, add `--recheck-templates`.
+
+A template changes labels and column order only. The fields, grade scale and validation rules stay the same.
+
+## Listing errors
+
+`python -m nebula.evaluation.errors --split dev` writes every wrong field to `reports/errors_dev.csv`, with empty category columns for the team to fill. `--split all --final` includes the sealed test split. `--folder path` scores your own images, each with a `.json` truth file of the same name.
+
 ## Data
 
 The frozen set contains 47 synthetic grade cards, each with a JSON label. The **test split stays sealed until Phase 7**, so use the dev split while developing.
@@ -100,6 +129,12 @@ The frozen set contains 47 synthetic grade cards, each with a JSON label. The **
 │   ├── validation/   Stage 3: independent rules and conflict detection
 │   ├── routing/      Phase 5: confidence calibration and automation boundary
 │   ├── review/       Human review app (planned)
+│   ├── pipeline.py   process_record(): one file in, routed record out
+│   ├── batch.py      Folder processing
+│   ├── store.py      SQLite storage and cross-card re-check
+│   ├── templates.py  Template matching and draft checks
+│   ├── llm.py        Local LLM client (Ollama)
+│   ├── approve.py    Template approval
 │   ├── evaluation/   Baseline and metrics
 │   ├── inspect.py    Live CLI for single or multiple unseen images
 │   └── schema.py     Target record
@@ -115,6 +150,7 @@ The frozen set contains 47 synthetic grade cards, each with a JSON label. The **
 
 ## Documentation
 
+- [Architecture diagram](docs/ARCHITECTURE.md)
 - [Implementation plan](docs/IMPLEMENTATION_PLAN.md)
 - [Design decisions](docs/DECISIONS.md)
 - [Requirements](docs/requirements.yaml)
