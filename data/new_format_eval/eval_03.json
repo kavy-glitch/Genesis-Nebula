@@ -1,0 +1,45 @@
+{
+  "record": {
+    "institute_name": "Horizon Institute of Engineering",
+    "student_name": "Tanya Saxena",
+    "enrollment_no": "U24MC303",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": 4,
+    "exam_session": "APR 2026",
+    "courses": [
+      {
+        "course_code": "CS301",
+        "course_title": "Operating Systems",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CS304",
+        "course_title": "Design of Algorithms",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA301",
+        "course_title": "Numerical Methods",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS303",
+        "course_title": "Computer Networks",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS201",
+        "course_title": "Economics for Engineers",
+        "credits": 2.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 16.0,
+    "sgpa": 9.19,
+    "cgpa": 8.95
+  }
+}

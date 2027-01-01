@@ -94,3 +94,47 @@ Independent testing of NEBULA modules by a teammate who did not build them. Expe
 - **Expected Result:** Clean card validates with 0 issues; uncertain field on the noisy card is flagged instead of guessed.
 - **Actual Result:** `test_01.png` had 0 flagged fields and 0 issues; `test_07.jpg` flagged `courses[1].course_code` as `ambiguous` (`CS105` vs `CCS105`, confidence `0.4545`) and placed `no_duplicate_courses` in `skipped_rules`.
 - **Fix:** None.
+
+---
+
+# Buddy Checks — Week 3 Verification Report
+
+Independent testing of Week 3 modules (routing, SQLite storage, batch processing, and dynamic LLM templates) by a teammate who did not write them. Expected results were written before running each batch.
+
+- **Checker:** Vivek
+- **Date:** 2027-01-01
+- **Scope:** `pipeline.py`, `store.py`, `batch.py`, `templates.py`, `llm.py`, `approve.py`
+- **Automated Test Suite:** 235 passed (`python -m pytest -q`), including 21/21 in `tests/test_week3.py`
+
+---
+
+## Check 9 — Real Local LLM Template Creation, Guardrail Verification & Approval
+- **Checker:** Vivek
+- **Date:** 2027-01-01
+- **Module:** `llm.py` + `templates.py` + `approve.py`
+- **Input:** 3 unseen-layout cards (`data/new_format_draft/new_01.png`–`new_03.png`) with new headings (`Candidate`, `Roll Number`, `Degree`, `Term`, `Held In`, `Paper / Subject / Units / Letter`, `Credit Sum`, `Term Index`, `Overall Index`), followed by 5 held-out labelled cards (`data/new_format_eval/eval_01.png`–`eval_05.png`) run with `--no-llm`.
+- **Expected Result:** Local LLM proposes 1 valid `DRAFT` template on the first card; code guardrail rejects any hallucinated/digit-containing labels; after human approval via `approve.py`, the 5 held-out cards run with `--no-llm` at high accuracy.
+- **Actual Result:** Initial zero-shot prompts with `phi3.5` and `qwen2.5:3b` returned student values (e.g., `'U24CS201'`, `'Term: 1'`) or invented table headers (`'Course Code'`, `'Subject Title'`, `'Grade'`); `templates.check_draft()` caught and rejected every invalid proposal safely. After adding a dummy-label example and constraining `reply_schema()` table headings with document-derived `enum`s in `src/nebula/llm.py`, `qwen2.5:3b` generated a valid draft (`format_9b76805a`) on `new_01.png` in 1 LLM call (26.7s for 3 cards). After approval (`--by Vivek`), running `data/new_format_eval` with `--no-llm` achieved **99.31% field accuracy (144/145 fields; 4 AUTO_ACCEPT, 1 HUMAN_REVIEW)**; 1 error slipped into an auto-accepted card (`reports/errors_new_format_eval.csv`), confirming D55 that new layouts should be checked before relying on auto-accept.
+- **Fix:** Updated `src/nebula/llm.py` to add `SYSTEM_PROMPT`, a dummy-label example, and document-derived `enum` constraints in `reply_schema()` for `table_header_line` and `table_columns`; saved approved `config/templates/format_9b76805a.json`.
+
+---
+
+## Check 10 — Mixed Batch Folder (Known Formats, Duplicate, Conflict, Corrupted File & Approved New Format)
+- **Checker:** Vivek
+- **Date:** 2027-01-01
+- **Module:** `batch.py` + `pipeline.py` + `store.py`
+- **Input:** 7-file mixed folder (`01_clean.png`, byte-duplicate `02_duplicate.png`, wrong-SGPA `03_wrong_sgpa.png`, conflicting reissue pair `04_reissue_a.png` + `05_reissue_b.png`, corrupted `06_corrupted.png`, and new-format `07_new_format.png`) run with `--no-llm`.
+- **Expected Result:** `01_clean` auto-accepts; `02_duplicate` is skipped via SHA-256 with 0 duplicate DB rows; `03_wrong_sgpa` goes to `HUMAN_REVIEW` (`PENDING`) naming `sgpa_matches_courses`; `04_reissue_a` and `05_reissue_b` both end in `HUMAN_REVIEW` (`PENDING`) via cross-card conflict; `06_corrupted` is marked `FAILED` without stopping the batch; `07_new_format` runs via approved `format_9b76805a` with 0 LLM calls.
+- **Actual Result:** Matched expected in 28.8s (`files: 7, accepted: 1, review: 4, failed: 1, duplicates: 1, moved_to_review_by_conflicts: 1, records_in_database: 5`). `04_reissue_a.png` initially auto-accepted and was retroactively moved to `HUMAN_REVIEW` (`PENDING`) when `05_reissue_b.png` arrived. `07_new_format.png` (`eval_01.png`) matched `format_9b76805a` with `--no-llm` and conservatively routed to `HUMAN_REVIEW` (`PENDING`) due to `uncertain_field: courses[0].course_code`.
+- **Fix:** None.
+
+---
+
+## Check 11 — Batch Idempotency & Resume Verification
+- **Checker:** Vivek
+- **Date:** 2027-01-01
+- **Module:** `batch.py` + `store.py`
+- **Input:** Re-running the exact same `python batch.py buddy_week3 --db buddy_week3.db --no-llm --workers 0` command immediately after Check 10.
+- **Expected Result:** All 6 finished files (`DONE`) and 1 failed file (`FAILED`) are skipped with 0 reprocessing and 0 duplicate database rows.
+- **Actual Result:** Matched expected in `0.0s` (`skipped_done: 6, skipped_failed: 1, accepted: 0, review: 0, failed: 0, duplicates: 0, records_in_database: 5`).
+- **Fix:** None.

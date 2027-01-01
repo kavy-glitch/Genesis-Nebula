@@ -1,0 +1,45 @@
+{
+  "record": {
+    "institute_name": "Horizon Institute of Engineering",
+    "student_name": "Pranav Iyer",
+    "enrollment_no": "U24CE304",
+    "programme": "B.Tech. Civil Engineering",
+    "semester": 1,
+    "exam_session": "NOV 2024",
+    "courses": [
+      {
+        "course_code": "CE201",
+        "course_title": "Structural Analysis",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "MA108",
+        "course_title": "Applied Calculus",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "ME202",
+        "course_title": "Fluid Mechanics",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CH191",
+        "course_title": "Chemistry Laboratory",
+        "credits": 1.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": 2.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 15.0,
+    "sgpa": 8.27,
+    "cgpa": 8.27
+  }
+}

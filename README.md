@@ -8,7 +8,7 @@ Built for **Genesis 2.0** (CEV × ACM SVNIT), Data & AI track, Problem Statement
 
 ## Status
 
-Phase 5 and the Week 3 code (routing, storage, batch, templates) are complete. The LLM step has been tested with a stand-in only, not yet with a real model.
+Phase 5 and the Week 3 code (routing, storage, batch, templates) are complete.The LLM step has been verified locally with Ollama (qwen2.5:3b), with one approved new-format template (format_9b76805a) scoring 99.31% on 5 held-out cards.
 
 | Component | Status |
 |---|---|
@@ -18,7 +18,7 @@ Phase 5 and the Week 3 code (routing, storage, batch, templates) are complete. T
 | Stage 3: validation | ✅ Done |
 | Confidence routing | ✅ Done |
 | Routing, SQLite storage and batch processing | ✅ Done |
-| Templates for new formats (local LLM + approval) | ✅ Code done, real model untested |
+| Templates for new formats (local LLM + approval) | ✅ Done (format_9b76805a approved) |
 | Human review app | ⏳ Planned (Week 4) |
 
 ## Quick start
