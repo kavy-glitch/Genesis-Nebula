@@ -1,5 +1,7 @@
 """Week 3: routing, storage, batch and templates. Each row of the task sheet's test table has a test here."""
 import shutil
+from concurrent.futures import Future
+from concurrent.futures.process import BrokenProcessPool
 
 import pytest
 
@@ -246,3 +248,28 @@ def test_without_the_llm_known_formats_still_work(tmp_path, registry):
 def test_the_real_client_reports_that_ollama_is_not_running():
     with pytest.raises(LLMUnavailable):
         OllamaDrafter(url="http://127.0.0.1:9", timeout=2).propose(["x"])
+
+
+def test_no_file_is_lost_if_the_pool_breaks_while_a_file_is_being_submitted(monkeypatch):
+    """A worker can die between two submits; the file being handed over must still be read."""
+    pools = []
+
+    class Pool:
+        def __init__(self, *args):
+            pools.append(self)
+            self.submitted = 0
+
+        def submit(self, function, *args):
+            self.submitted += 1
+            if self is pools[0] and self.submitted == 2:
+                raise BrokenProcessPool("a worker died")
+            job = Future()
+            job.set_result(function(*args))
+            return job
+
+        def shutdown(self, **kwargs):
+            pass
+
+    monkeypatch.setattr("nebula.batch.ProcessPoolExecutor", Pool)
+    results = [path for path, _, _ in read_all(["1", "2", "3", "4"], 2, lambda path: {})]
+    assert sorted(results) == ["1", "2", "3", "4"]

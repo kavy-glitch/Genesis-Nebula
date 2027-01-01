@@ -58,8 +58,9 @@ def read_all(paths: List[str], workers: int, reader: Callable = read_document) -
         try:
             while source or jobs:
                 while source and len(jobs) < size:
-                    path = source.pop(0)
-                    jobs[pool.submit(_safe_read, reader, path)] = path
+                    # submit() raises if a worker has just died, so take the path off the list only after it succeeds
+                    jobs[pool.submit(_safe_read, reader, source[0])] = source[0]
+                    source.pop(0)
                 done, _ = wait(jobs, return_when=FIRST_COMPLETED)
                 for job in done:
                     result = job.result()  # raises BrokenProcessPool before the job is forgotten
