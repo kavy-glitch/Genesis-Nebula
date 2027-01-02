@@ -1,0 +1,45 @@
+{
+  "record": {
+    "institute_name": "Horizon Institute of Engineering",
+    "student_name": "Meera Nair",
+    "enrollment_no": "U24EC307",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 1,
+    "exam_session": "NOV 2024",
+    "courses": [
+      {
+        "course_code": "MA101",
+        "course_title": "Engineering Mathematics I",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "PH101",
+        "course_title": "Engineering Physics",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EE101",
+        "course_title": "Basic Electrical Engineering",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS101",
+        "course_title": "Programming Fundamentals",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "ME191",
+        "course_title": "Engineering Graphics",
+        "credits": 2.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 16.0,
+    "sgpa": 9.25,
+    "cgpa": 9.25
+  }
+}

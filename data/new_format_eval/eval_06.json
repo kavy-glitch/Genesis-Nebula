@@ -1,0 +1,45 @@
+{
+  "record": {
+    "institute_name": "Horizon Institute of Engineering",
+    "student_name": "Ishan Kulkarni",
+    "enrollment_no": "U24CS306",
+    "programme": "B.Tech. Computer Science",
+    "semester": 3,
+    "exam_session": "NOV 2025",
+    "courses": [
+      {
+        "course_code": "CS201",
+        "course_title": "Data Structures",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS202",
+        "course_title": "Computer Organization",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA203",
+        "course_title": "Discrete Mathematics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": 2.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 15.0,
+    "sgpa": 9.2,
+    "cgpa": 8.92
+  }
+}

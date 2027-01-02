@@ -8,7 +8,7 @@ Built for **Genesis 2.0** (CEV × ACM SVNIT), Data & AI track, Problem Statement
 
 ## Status
 
-Phase 5 and the Week 3 code (routing, storage, batch, templates) are complete.The LLM step has been verified locally with Ollama (qwen2.5:3b), with one approved new-format template (format_9b76805a) scoring 99.31% on 5 held-out cards.
+Phase 5 and all Week 3 deliverables (routing, storage, batch, local LLM templates, error analysis, and What Failed report) are complete.
 
 | Component | Status |
 |---|---|
@@ -18,7 +18,7 @@ Phase 5 and the Week 3 code (routing, storage, batch, templates) are complete.Th
 | Stage 3: validation | ✅ Done |
 | Confidence routing | ✅ Done |
 | Routing, SQLite storage and batch processing | ✅ Done |
-| Templates for new formats (local LLM + approval) | ✅ Done (format_9b76805a approved) |
+| Templates for new formats (local LLM + approval) | ✅ Done (format_9b76805a approved,99.31% on 10 held-out cards) |
 | Human review app | ⏳ Planned (Week 4) |
 
 ## Quick start
@@ -155,3 +155,5 @@ The frozen set contains 47 synthetic grade cards, each with a JSON label. The **
 - [Design decisions](docs/DECISIONS.md)
 - [Requirements](docs/requirements.yaml)
 - [Buddy checks](CHECKS.md)
+- [Error analysis (Week 3)](docs/ERROR_ANALYSIS.md)
+- [What Failed report (Week 3)](docs/WHAT_FAILED.md)

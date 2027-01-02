@@ -111,3 +111,5 @@ Every open decision gets one entry: what we chose and why, in one or two lines. 
 **D54 (Week 3): Default model phi3.5 through Ollama.** Free, runs locally, MIT licence, so no document leaves the machine.
 
 **D55 (Week 3): Automatic acceptance in a new format is not separately calibrated.** The trust classes were measured on the two standard layouts. Score labelled documents of each new format and check them before relying on it.
+
+**D56 (Week 3): Constrained LLM table schema and person-name casing check.** Real tests with `phi3.5` and `qwen2.5:3b` showed small local models hallucinating table column headers when given an unconstrained array schema, and both OCR engines agreeing on sans-serif `I` → `l` misreads (`Pranav lyer` at 0.95 confidence). `src/nebula/llm.py` now constrains `table_header_line` and `table_columns` with document-derived `enum`s, and `_check_person_name()` in `src/nebula/schema.py` rejects unexpected lowercase words inside capitalised names (excluding standard particles like `van`, `de`).

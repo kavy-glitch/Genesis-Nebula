@@ -1,0 +1,45 @@
+{
+  "record": {
+    "institute_name": "Horizon Institute of Engineering",
+    "student_name": "Ananya Iyer",
+    "enrollment_no": "U24MC309",
+    "programme": "B.Tech. Mathematics and Computing",
+    "semester": 2,
+    "exam_session": "APR 2025",
+    "courses": [
+      {
+        "course_code": "MA102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "MA205",
+        "course_title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "CH101",
+        "course_title": "Engineering Chemistry",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "WS101",
+        "course_title": "Workshop Practice",
+        "credits": 2.0,
+        "grade": "AB"
+      }
+    ],
+    "total_credits": 15.0,
+    "sgpa": 9.27,
+    "cgpa": 9.04
+  }
+}

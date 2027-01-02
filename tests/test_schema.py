@@ -156,3 +156,12 @@ def test_a_valid_value_comes_back_as_its_proper_type_and_a_rejection_says_why():
 
 def test_the_record_still_accepts_a_gpa_given_as_a_number():
     assert GradeCardRecord(**make_record(cgpa=8.0)).cgpa == 8.0  # the decimals rule applies to printed text, not to numbers
+
+
+def test_person_name_catches_lowercase_word_in_capitalised_name():
+    
+    assert validate_field("student_name", "Pranav Iyer") == "Pranav Iyer"
+    assert validate_field("student_name", "PRANAV IYER") == "PRANAV IYER"
+    assert validate_field("student_name", "Ludwig van Beethoven") == "Ludwig van Beethoven"
+    with pytest.raises(ValueError, match="lower-case"):
+        validate_field("student_name", "Pranav lyer")
