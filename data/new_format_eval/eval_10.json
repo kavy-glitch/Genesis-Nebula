@@ -1,0 +1,45 @@
+{
+  "record": {
+    "institute_name": "Horizon Institute of Engineering",
+    "student_name": "Siddharth Menon",
+    "enrollment_no": "U24EE310",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": 3,
+    "exam_session": "NOV 2025",
+    "courses": [
+      {
+        "course_code": "EE201",
+        "course_title": "Electrical Machines",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "CS302",
+        "course_title": "Database Systems",
+        "credits": 3.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "PH191",
+        "course_title": "Physics Laboratory",
+        "credits": 1.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 15.0,
+    "sgpa": 8.6,
+    "cgpa": 8.4
+  }
+}

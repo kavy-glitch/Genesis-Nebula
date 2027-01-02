@@ -26,7 +26,7 @@ from typing import Dict, List, Optional, Sequence, Tuple, Union
 
 from nebula.cleaning import CleaningResult, clean_file
 from nebula.extraction.engines import Box, Word, read_rapidocr, read_tesseract
-from nebula.extraction.layout import ParsedCard, Reading, RowReading, parse_card
+from nebula.extraction.layout import STANDARD_LAYOUT, LayoutSpec, Reading, RowReading, parse_card
 from nebula.schema import COURSE_FIELDS, HEADER_FIELDS, SUMMARY_FIELDS, course_field_key
 
 ENGINES = ("tesseract", "rapidocr")
@@ -166,9 +166,10 @@ def extract_words(
     tesseract_words: Sequence[Word],
     rapidocr_words: Sequence[Word],
     dark_blobs: Sequence[Box] = (),
+    spec: LayoutSpec = STANDARD_LAYOUT,
 ) -> ExtractedCard:
     """The pure part of Stage 2: two engines' words in, fields with confidences out (no OCR is run here)."""
-    first, second = parse_card(tesseract_words), parse_card(rapidocr_words)
+    first, second = parse_card(tesseract_words, spec), parse_card(rapidocr_words, spec)
     fields: Dict[str, FieldReading] = {}
     for name in HEADER_FIELDS + SUMMARY_FIELDS:
         fields[name] = _field(name, first.fields.get(name), second.fields.get(name), dark_blobs)
@@ -180,12 +181,17 @@ def extract_words(
     return ExtractedCard(fields, len(pairs), {ENGINES[0]: first.values(), ENGINES[1]: second.values()})
 
 
-def extract_cleaned(cleaned: CleaningResult) -> ExtractedCard:
-    """Run both readers on a page that Stage 1 has cleaned, then merge."""
+def read_words(cleaned: CleaningResult) -> Tuple[List[Word], List[Word]]:
+    """Run both OCR readers on a cleaned page: the slow part of Stage 2, which does not depend on the card's format."""
     with ThreadPoolExecutor(max_workers=2) as pool:
         tesseract_job = pool.submit(read_tesseract, cleaned.image)
         rapidocr_job = pool.submit(read_rapidocr, cleaned.image)
-        tesseract_words, rapidocr_words = tesseract_job.result(), rapidocr_job.result()
+        return tesseract_job.result(), rapidocr_job.result()
+
+
+def extract_cleaned(cleaned: CleaningResult) -> ExtractedCard:
+    """Run both readers on a page that Stage 1 has cleaned, then merge."""
+    tesseract_words, rapidocr_words = read_words(cleaned)
     return extract_words(tesseract_words, rapidocr_words, cleaned.notes.dark_blobs)
 
 

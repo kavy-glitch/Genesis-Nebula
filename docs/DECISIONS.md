@@ -95,3 +95,21 @@ Every open decision gets one entry: what we chose and why, in one or two lines. 
 **D46 (Phase 5): The raw Stage 2 score is not part of the rule.** It is measured and its miscalibration reported, and it acts through the flags. With no wrong `agreed` field on dev there is nothing to show that a score cut-off inside that class would help (lowest 0.67, median 0.98).
 
 **D47 (Phase 5): The sealed test split is not used to set the boundary.** Phase 7 applies the dev-fitted boundary to the test split. If the error rate among automatic fields exceeds the target there, that goes in the "What Failed" report rather than into a quiet retune.
+
+**D48 (Week 3): Routing adds to the Phase 5 boundary, it does not replace it.** A record is reviewed for any failed rule, conflict, missing, invalid, ambiguous or unproven field, a table with no rows, or a format problem. All reasons are listed.
+
+**D49 (Week 3): A record is identified by the SHA-256 of its file.** The same file cannot be stored twice. A second scan is a separate record.
+
+**D50 (Week 3): Workers only read; one process decides and writes.** This gives one SQLite writer and one current list of templates, so many files of one new format make one draft.
+
+**D51 (Week 3): Later files can change earlier routes.** Each save re-checks all records with that enrollment number in the same transaction. A reviewer's decision is never overwritten.
+
+**D52 (Week 3): Template matching.** A template matches when at least 80% of its labels are printed. Two close matches are ambiguous. A template with every label beats one with some missing. A required field with neither value nor label means the template does not fit.
+
+**D53 (Week 3): The LLM proposes labels and column order only.** Code checks them against the document and the schema types; a person approves. A rejected format is tried at most three times. Known limits: a format with the same labels but another column order is not detected as new (its rules fail and it goes to review), and a different grade scale is not supported.
+
+**D54 (Week 3): Default model phi3.5 through Ollama.** Free, runs locally, MIT licence, so no document leaves the machine.
+
+**D55 (Week 3): Automatic acceptance in a new format is not separately calibrated.** The trust classes were measured on the two standard layouts. Score labelled documents of each new format and check them before relying on it.
+
+**D56 (Week 3): Constrained LLM table schema and person-name casing check.** Real tests with `phi3.5` and `qwen2.5:3b` showed small local models hallucinating table column headers when given an unconstrained array schema, and both OCR engines agreeing on sans-serif `I` → `l` misreads (`Pranav lyer` at 0.95 confidence). `src/nebula/llm.py` now constrains `table_header_line` and `table_columns` with document-derived `enum`s, and `_check_person_name()` in `src/nebula/schema.py` rejects unexpected lowercase words inside capitalised names (excluding standard particles like `van`, `de`).

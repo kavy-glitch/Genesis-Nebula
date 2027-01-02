@@ -42,9 +42,20 @@ def _matches(pattern: re.Pattern, value: str, what: str) -> str:
     return value
 
 
-def _check_person_name(value: str) -> str:
-    return _matches(_NAME, value, "name")
+# Standard lowercase surname particles allowed inside a capitalised name.
+_NAME_PARTICLES = frozenset({"al", "bin", "binti", "da", "de", "del", "della", "di", "du", "el", "la", "le", "van", "von"})
 
+
+def _check_person_name(value: str) -> str:
+    _matches(_NAME, value, "name")
+    words = value.split()
+    # If any word is capitalised, every other non-particle word must start with a capital too
+    # (catches sans-serif I->l OCR confusions like "Pranav lyer" even when both engines agree).
+    if any(word[0].isupper() for word in words):
+        bad = [word for word in words if word[0].islower() and word.rstrip(".").lower() not in _NAME_PARTICLES]
+        if bad:
+            raise ValueError(f"name {value!r} has an unexpectedly lower-case word {bad[0]!r}")
+    return value
 
 def _check_text(value: str) -> str:
     return _matches(_TEXT, value, "text")

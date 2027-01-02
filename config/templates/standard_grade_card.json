@@ -1,0 +1,30 @@
+{
+  "template_id": "standard_grade_card",
+  "version": 1,
+  "status": "ACTIVE",
+  "match_labels": [
+    ["Name of Student", "Student Name"],
+    ["Enrollment No", "Enrolment No"],
+    ["Programme"],
+    ["Semester"],
+    ["Examination Session", "Exam Session"],
+    ["Total Credits"],
+    ["SGPA"],
+    ["CGPA"]
+  ],
+  "fields": {
+    "student_name": {"label": ["Name of Student", "Student Name"], "type": "name", "rule": "right_of_label"},
+    "enrollment_no": {"label": ["Enrollment No", "Enrolment No"], "type": "id", "rule": "right_of_label"},
+    "programme": {"label": ["Programme"], "type": "text", "rule": "right_of_label"},
+    "semester": {"label": ["Semester"], "type": "integer", "rule": "right_of_label"},
+    "exam_session": {"label": ["Examination Session", "Exam Session"], "type": "session", "rule": "right_of_label"},
+    "total_credits": {"label": ["Total Credits"], "type": "number", "rule": "right_of_label"},
+    "sgpa": {"label": ["SGPA"], "type": "gpa", "rule": "right_of_label"},
+    "cgpa": {"label": ["CGPA"], "type": "gpa", "rule": "right_of_label"}
+  },
+  "table": {
+    "header": ["Code", "Title", "Subject", "Credits", "Grade"],
+    "columns": ["course_code", "course_title", "credits", "grade"]
+  },
+  "approved_by": "built-in"
+}

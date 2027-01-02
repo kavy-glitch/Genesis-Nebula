@@ -1,0 +1,3 @@
+sample,field,expected,actual,confidence,caught,route,category,original_cause,notes
+eval_04,student_name,Pranav Iyer,Pranav lyer,0.9499,yes,HUMAN_REVIEW,Recognition,Both OCR engines confused sans-serif 'I' with lowercase 'l',"Before fix: Missed by checks (AUTO_ACCEPT at 0.9499 conf). After tightening _check_person_name() in schema.py: caught directly as invalid_field: student_name and routed to HUMAN_REVIEW."
+eval_09,student_name,Ananya Iyer,Ananya lyer,0.9569,yes,HUMAN_REVIEW,Recognition,Both OCR engines confused sans-serif 'I' with lowercase 'l',"Before fix: student_name passed field checks and card only reached review via courses[4].course_code. After fix: caught directly as invalid_field: student_name."

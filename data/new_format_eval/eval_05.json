@@ -1,0 +1,45 @@
+{
+  "record": {
+    "institute_name": "Horizon Institute of Engineering",
+    "student_name": "Ishita Verma",
+    "enrollment_no": "U24EC305",
+    "programme": "B.Tech. Electronics and Communication",
+    "semester": 2,
+    "exam_session": "APR 2025",
+    "courses": [
+      {
+        "course_code": "EC202",
+        "course_title": "Signals and Systems",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC201",
+        "course_title": "Digital Electronics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS105",
+        "course_title": "Computer Graphics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA102",
+        "course_title": "Engineering Mathematics II",
+        "credits": 4.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "HSS101",
+        "course_title": "Technical Communication",
+        "credits": 2.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 16.0,
+    "sgpa": 8.69,
+    "cgpa": 8.31
+  }
+}

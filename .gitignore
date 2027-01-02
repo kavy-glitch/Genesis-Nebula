@@ -250,3 +250,8 @@ __marimo__/
 __pycache__/
 .venv/
 .pytest_cache/
+
+# NEBULA batch output
+*.db
+data/bulk/
+config/templates/rejected_*.json

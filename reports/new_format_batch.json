@@ -1,0 +1,14 @@
+{
+  "files": 10,
+  "accepted": 4,
+  "review": 1,
+  "failed": 5,
+  "duplicates": 0,
+  "skipped_done": 0,
+  "skipped_failed": 0,
+  "moved_to_review_by_conflicts": 0,
+  "database_accepted": 4,
+  "database_review": 1,
+  "records_in_database": 5,
+  "seconds": 22.4
+}

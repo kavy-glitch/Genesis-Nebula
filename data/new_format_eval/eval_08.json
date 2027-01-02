@@ -1,0 +1,45 @@
+{
+  "record": {
+    "institute_name": "Horizon Institute of Engineering",
+    "student_name": "Rohan Deshpande",
+    "enrollment_no": "U24ME308",
+    "programme": "B.Tech. Mechanical Engineering",
+    "semester": 4,
+    "exam_session": "APR 2026",
+    "courses": [
+      {
+        "course_code": "ME201",
+        "course_title": "Thermodynamics",
+        "credits": 4.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "ME202",
+        "course_title": "Fluid Mechanics",
+        "credits": 4.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "ME203",
+        "course_title": "Strength of Materials",
+        "credits": 3.0,
+        "grade": "BC"
+      },
+      {
+        "course_code": "MA204",
+        "course_title": "Probability and Statistics",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "HSS201",
+        "course_title": "Economics for Engineers",
+        "credits": 2.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 16.0,
+    "sgpa": 8.5,
+    "cgpa": 8.18
+  }
+}

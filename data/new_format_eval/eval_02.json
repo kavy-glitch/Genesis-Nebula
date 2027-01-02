@@ -1,0 +1,45 @@
+{
+  "record": {
+    "institute_name": "Horizon Institute of Engineering",
+    "student_name": "Devansh Joshi",
+    "enrollment_no": "U24EE302",
+    "programme": "B.Tech. Electrical Engineering",
+    "semester": 3,
+    "exam_session": "NOV 2025",
+    "courses": [
+      {
+        "course_code": "EE201",
+        "course_title": "Electrical Machines",
+        "credits": 4.0,
+        "grade": "AA"
+      },
+      {
+        "course_code": "EC203",
+        "course_title": "Analog Circuits",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "MA204",
+        "course_title": "Probability and Statistics",
+        "credits": 3.0,
+        "grade": "BB"
+      },
+      {
+        "course_code": "CS302",
+        "course_title": "Database Systems",
+        "credits": 3.0,
+        "grade": "AB"
+      },
+      {
+        "course_code": "PH191",
+        "course_title": "Physics Laboratory",
+        "credits": 1.0,
+        "grade": "AA"
+      }
+    ],
+    "total_credits": 14.0,
+    "sgpa": 9.14,
+    "cgpa": 8.8
+  }
+}

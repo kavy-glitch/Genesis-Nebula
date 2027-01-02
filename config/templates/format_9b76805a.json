@@ -1,0 +1,139 @@
+{
+  "template_id": "format_9b76805a",
+  "version": 1,
+  "status": "ACTIVE",
+  "match_labels": [
+    [
+      "Candidate"
+    ],
+    [
+      "Roll Number"
+    ],
+    [
+      "Degree"
+    ],
+    [
+      "Term"
+    ],
+    [
+      "Held In"
+    ],
+    [
+      "Credit Sum"
+    ],
+    [
+      "Term Index"
+    ],
+    [
+      "Overall Index"
+    ]
+  ],
+  "fields": {
+    "student_name": {
+      "label": [
+        "Candidate"
+      ],
+      "type": "name",
+      "rule": "right_of_label"
+    },
+    "enrollment_no": {
+      "label": [
+        "Roll Number"
+      ],
+      "type": "id",
+      "rule": "right_of_label"
+    },
+    "programme": {
+      "label": [
+        "Degree"
+      ],
+      "type": "text",
+      "rule": "right_of_label"
+    },
+    "semester": {
+      "label": [
+        "Term"
+      ],
+      "type": "integer",
+      "rule": "right_of_label"
+    },
+    "exam_session": {
+      "label": [
+        "Held In"
+      ],
+      "type": "session",
+      "rule": "right_of_label"
+    },
+    "total_credits": {
+      "label": [
+        "Credit Sum"
+      ],
+      "type": "number",
+      "rule": "right_of_label"
+    },
+    "sgpa": {
+      "label": [
+        "Term Index"
+      ],
+      "type": "gpa",
+      "rule": "right_of_label"
+    },
+    "cgpa": {
+      "label": [
+        "Overall Index"
+      ],
+      "type": "gpa",
+      "rule": "right_of_label"
+    }
+  },
+  "table": {
+    "header": [
+      "Paper",
+      "Subject",
+      "Units",
+      "Letter"
+    ],
+    "columns": [
+      "course_code",
+      "course_title",
+      "credits",
+      "grade"
+    ]
+  },
+  "approved_by": "Vivek",
+  "fingerprint": [
+    "09f5ffef28",
+    "12886f9d00",
+    "15467b2056",
+    "1bc04b5291",
+    "2c3bbd231b",
+    "3165df34fc",
+    "382635c932",
+    "4726a1bce9",
+    "4a9a3dfd31",
+    "4e3214e5a7",
+    "57eb5aedb4",
+    "599f770354",
+    "64a3f18ab4",
+    "70c6457068",
+    "742b274549",
+    "790fad4744",
+    "8c85b6639e",
+    "a9491f4c1b",
+    "aa97302150",
+    "ab2620f9b7",
+    "acfe1fecda",
+    "b308a7f43b",
+    "b4267ce93c",
+    "c1deb3268b",
+    "c20dea4d87",
+    "c981a30c0e",
+    "dda18a0e21",
+    "ecc4873a16",
+    "ed157486b8",
+    "f80105efab",
+    "fbb7b5bf4c"
+  ],
+  "attempts": 1,
+  "problems": []
+}
